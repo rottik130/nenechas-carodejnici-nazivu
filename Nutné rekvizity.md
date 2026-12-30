@@ -107,7 +107,7 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Plyšová kočka k pitvě, plastový skalpel, náplň **[S]**
 - [ ] Černá barva kočky a vlasec na škubnutí tlapkou **[N]**
 - [ ] Vytištěný deník alchymisty, jeden výtisk navíc
-- [ ] Dopis katovi
+- [ ] Vytištěný dopis katovi (04-dopis-katovi.pdf)
 - [ ] Rozpracovaný protokol
 - [ ] Podnos pod kočku, který nepropouští vlhkost a schová pod sebou deník, dopis i protokol **[N]**
 - [ ] Miska na vnitřnosti z kočky, jednorázové rukavice pro hráče **[S]** a utěrky
