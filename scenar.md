@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:50
+Stav k 30. 12. 2026, 21:59
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -285,20 +285,26 @@ Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vej
 
 Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijdou pro víno a najdou vévodkyni, která měla být mrtvá.
 
-1. Průvodce rozsvítí schody a hráči sejdou. Teprve dole světlo zeslábne.
-2. Bedna s vínem je zamčená a striga není vidět. Je slyšet jen škrábání drápů.
-3. Striga se ukáže a dá hádanku. Za správnou odpověď vydá klíč od zámečku s ptáčky.
-4. Během toho hráči skládají obrazec z kuřecích kostiček podle obrázku z vejce. Hotový obrazec je chrání.
+1. Průvodce rozsvítí schody a hráči sejdou do kotelny. Teprve dole světlo zeslábne.
+2. Bedna s vínem je zamčená a striga není vidět, čeká vedle ve skladu uhlí. Je slyšet jen škrábání drápů.
+3. Striga vyjde ze skladu uhlí a dá hádanku. Za správnou odpověď vydá klíč od zámečku s ptáčky.
+4. Během toho hráči skládají obrazec z kuřecích kostiček podle obrázku z vejce. Hotový obrazec strigu zažene a striga se schová zpátky do skladu uhlí. Ke klíči obrazec potřeba není.
 5. Když si odběhnou pro nápovědu, striga jim kostičky rozhází. Tom odpověď neprozradí, jen napoví.
-6. Odnesou víno. K nalezení je lékařský záznam a prkno s vyrytým nápisem.
+6. Odnesou víno. K nalezení je lékařský záznam a prkno s vyrytým nápisem. Pro děj nejsou nutné, takže když je hráči přehlédnou, nikdo je na ně neupozorní.
 
 ### Instrukce pro herce
+
+**Dvě místnosti:** sklep tvoří kotelna a sklad uhlí. Striga patří do skladu, vychází z něj k hráčům a po složení obrazce se tam zase schová.
+
+**Návrh:** bedna s vínem i kostičky jsou v kotelně, bedna naproti průchodu do skladu. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
+
+**Světlo a zvuk:** světlo na schodech ovládá průvodce. Kdo bude ovládat zvuk, se teprve rozhodne.
 
 **Návrh, proč striga mluví:** říká jen to, co si pamatuje z doby, kdy byla člověkem. Mluví v útržcích, broukne ukolébavku a uprostřed věty zapomene, kam mířila. Před alchymistou vždy mlčela.
 
 **Hádanky strigy se teprve domyslí.** Podklady jejich znění neobsahují a nesmí narušovat děj.
 
-**Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
+**Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Pokud je v kotelně skutečný kotel, hráči k němu ani k horkým trubkám nesmějí mít přístup. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
 
 ### Repliky
 
@@ -319,7 +325,7 @@ Podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s
 
 ### Lekačka
 
-Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga celou dobu sedí nehybně pod plachtou na opačné straně. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
+Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga zatím nehybně čeká ve tmě skladu uhlí, v průchodu za jejich zády. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
 
 ### Nápověda
 

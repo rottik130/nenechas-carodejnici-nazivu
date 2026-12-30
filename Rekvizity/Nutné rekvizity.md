@@ -145,7 +145,8 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Lahev „vína“ s hroznovým džusem **[S]**
 - [ ] Vyvařené a vysušené kuřecí kostičky na skládačku, nebo plastové
 - [ ] Měkké dlouhé drápy pro strigu
-- [ ] Plachta, pod kterou striga sedí **[N]**
+- [ ] Světlo na schody do sklepa, které průvodce ovládá shora
+- [ ] Zábrana ke kotli a horkým trubkám, pokud je v kotelně skutečný kotel **[N]**
 - [ ] Prkno s vyrytým nápisem
 - [ ] Lékařský záznam pacientky
 - [ ] Reproduktor na podprahovou hudbu
