@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:06
+Stav k 30. 12. 2026, 19:20
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -63,16 +63,31 @@ V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve 
 - **Průvodci:** jsou potřeba dva, jeden na skupinu po celou cestu.
 - **Příprava po odchodu skupiny:** herec vrátí místnost do původního stavu sám. Vejce, provaz, lahvičky, kostičky, panenky a důkaz v hrobě mají náhradní sadu po ruce.
 
-## Nápovědy na chodbě
+## Plánek 1. patra
 
-Nápovědy mají vlastní místo na chodbě. Postavy v místnostech jen lehce postrčí větou z podkladů, a když to nestačí, průvodce odvede skupinu tam.
+V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schody. Vedou z ní dveře k vévodovi, naproti k dceři, do komory na jednom konci a k alchymistovi na druhém. Sklad s přízrakem má jediné dveře, a to do laboratoře.
+
+**Trasa:** schody, vévoda, přes chodbu dcera, chodbou k alchymistovi, sklad a zpátky, po schodech dolů do kuchyně.
+
+**Co z plánku plyne, návrh**
+
+- **V patře je vždy jen jedna skupina.** Druhá tam přijde, až když je první u milenky, takže se na chodbě nepotkají. Patro musí být prázdné, než průvodce další skupinu pustí po schodech nahoru.
+- **Prsten v komoře:** komoda s vážkou a hlavolamem se přesune ze zástěny do komory. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
+- **Průvodce na chodbě:** když hráči odcházejí od dcery, stojí mezi jejími dveřmi a schody, aby nikdo vyděšený neběžel dolů.
+- **Sklad:** hráč z něj uteče vždy do laboratoře, nikdy ke schodům. Cesta od skladu přes laboratoř na chodbu proto musí zůstat volná a obě dveře odemčené, i kvůli Elišce.
+- **Tenká stěna:** pokoj dcery sousedí se skladem. Dokud jsou hráči u dcery, je přízrak potichu.
+- **Pískání na chodbě:** alchymista si píská ukolébavku při otevřených dveřích, dokud k němu hráči nepřijdou. Nemusí se s nikým sladit a hráči melodii poznají dřív než jeho.
+
+## Nápovědy v přízemí
+
+Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. Postavy v místnostech jen lehce postrčí větou z podkladů, a když to nestačí, průvodce odvede skupinu tam.
 
 **Návrh, jak to má běžet**
 
-- **Místo:** jinde než zástěna s komodou, kde se hledá prsten. Podle podkladů byla nápověda minule právě tam.
-- **Kdo napovídá:** Tom, který podle podkladů napovídá i ke sklepu.
+- **Místo:** herec zůstává na svém místě celou hru. Prsten se hledá nahoře u vévody, takže se s nápovědou nekříží.
+- **Kdo napovídá:** nabízí se Tom, protože podle podkladů napovídá ke sklepu.
 - **Jedna skupina najednou:** rozsvícená lucerna znamená obsazeno. Druhý průvodce se před příchodem ozve a případně počká se skupinou v místnosti.
-- **Přednost má prsten:** dokud hráč od vévody hledá na chodbě, druhá skupina k nápovědě nechodí. Nejčastěji to hrozí, když je první skupina v mučírně a druhá u vévody.
+- **Schody:** z patra je to k nápovědě dál. Na schodech je vždy jen jedna skupina, svítí se tam a nikdo tam hráče neleká. Průvodci si průchod hlásí předem, hlavně když je druhá skupina u brány, v kuchyni nebo jde do sklepa.
 - **Tři stupně:** kam se dívat, co s tím udělat a teprve nakonec řešení. Vždy jen jeden stupeň na jednu návštěvu.
 - **Bez prozrazení děje:** nápověda pomáhá s úkolem, nikdy neříká, kdo je viník.
 
@@ -85,7 +100,7 @@ Nápovědy mají vlastní místo na chodbě. Postavy v místnostech jen lehce po
 | 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
 | 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
 
-U brány, v lese a u soudu napovídá přímo průvodce nebo soudce, protože chodba je odtamtud daleko. V mučírně nápověda není potřeba, hráči se tam jen ptají.
+Návrh pro les a soud: odtamtud se hráči nevracejí. Průvodce se herce zeptá vysílačkou nebo telefonem a nápovědu jim předá. Než skupina od alchymisty odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 
@@ -119,10 +134,10 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a jednoho hráče pošle za zástěnu na chodbu.
-3. Hráč na chodbě najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
+2. Zasteskne se mu po prstenu a jednoho hráče pošle na chodbu. Návrh podle plánku: komoda stojí v komoře, zástěna není potřeba.
+3. Hráč najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
 4. Hráč u vévody hledá bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
-5. Slovo otevře hlavolam v komodě na chodbě a v něm je prsten.
+5. Slovo otevře hlavolam v komodě a v něm je prsten.
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
@@ -137,11 +152,11 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 - „Když tu doktor byl poprvé…“ Zarazí se. „Chci říct, když přijel.“
 - Když hráči nahlas přečtou STRIGA: „To slovo se v tomhle domě neříká.“
 
-**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
+**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Na plánku ale vévoda vlastní komůrku nemá, proto navrhuju dát truhlu přímo do jeho pokoje, aby na hráče viděl. Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 **Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
-**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V komůrce nesmí být nic ostrého.
+**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle ani v komoře nesmí být nic ostrého.
 
 ## 3. Dcera (Ela)
 
