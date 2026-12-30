@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 20:20
+Stav k 30. 12. 2026, 20:49
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -17,7 +17,7 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 5. Služka, která od covenu odešla, chce vévodkyni pustit ven. Vévoda jí v tom zabrání.
 6. Onemocní dcera a lékaři nepomohou. **Schváleno:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
 7. Služka chodí tajně za dcerou a kuchařka jí každou noc dává bylinkový odvar, který proměnu zpomaluje.
-8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Návrh:** dítě zabil sirup, který rodičům poslal alchymista. Služka to zjistila a přišla pozdě.
+8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Schváleno:** dítě zabil sirup, který rodičům poslal alchymista. **Návrh:** služka to zjistila a přišla pozdě.
 9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí.
 10. Přijíždějí hráči.
 
@@ -33,7 +33,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 | Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Schváleno: alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
 | Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
 | Alchymistův znak je na ampulce i na mašli, od něj samotného mají kámen. | Znak na cizí věci ukazuje, na co sáhl. Jeho vlastní věc je kámen. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
-| Není jasné, kdo zabil dítě z první scény. | Sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
+| Není jasné, kdo zabil dítě z první scény. | Schváleno: sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
 
 ## Pravidla pro všechny scény
 
@@ -135,8 +135,8 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 
 1. Adél drží mrtvé dítě a pláče. Tonda ji utěšuje a prosí hráče o spravedlnost, protože vévoda je odmítá přijmout.
 2. Ukážou kresbu služky a černé kočičí chlupy z parapetu.
-3. **Návrh:** Tonda mimochodem zmíní sirup. Hráči tomu teď nemají přikládat váhu, vrátí se jim to v laboratoři.
-4. Hráči hledají mezi kříži ten s vážkou.
+3. **Schváleno:** Tonda mimochodem zmíní sirup od doktora a ukáže prázdnou lahvičku s doktorovým znakem, kterou mají v dečce. Hráči tomu teď nemají přikládat váhu, vrátí se jim to v laboratoři.
+4. Hráči hledají mezi kříži ten s vážkou. Schváleno: kříže visí na zdi a nechali je tu ti, které vévoda odmítl. Na ostatních jsou obrázky bez křídel, třeba ryba, had a klas.
 5. Za dveřmi je v kleci vesničan a bez správného kříže je dál nepustí.
 
 **Repliky z podkladů**
@@ -146,13 +146,13 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 
 **Repliky, návrh**
 
-- Tonda: „Den předtím nám pan doktor ze zámku poslal sirup. Hodný člověk. Ani si nevzal peníze.“
-- Adél, při odchodu hráčů: „Slibte mi, že bude hořet.“
+- Tonda: „Den předtím nám pan doktor ze zámku poslal sirup. Pan doktor je hodný člověk, ani si nevzal peníze.“ (schváleno)
+- Adél, při příchodu hráčů: „Pst. Naše malé spí.“ Při jejich odchodu: „Slibte mi, že ta čarodějnice bude hořet.“ (obojí schváleno)
 - Vesničan u špatného kříže: „Tenhle nosí každej! Já chci ten, co má křídla!“
 
 **Lekačka:** vesničan mlčí schoulený pod dekou a vypadá jako hromada hadrů. Když se hráči přiblíží na dva metry, vrhne se na mříž.
 
-**Atmosféra:** jedna lucerna, vítr z reproduktoru, tichá ukolébavka, kterou si Adél brouká. Stejnou melodii později uslyší ve sklepě.
+**Atmosféra:** jedna lucerna, vítr z reproduktoru, tichá ukolébavka, kterou si Adél brouká (schváleno). Stejnou melodii si píská alchymista a hráči ji uslyší i ve sklepě, takže se na ní herci musí domluvit.
 
 **Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Drží ji západka, kterou Jarda zevnitř kdykoli otevře, ale která se nepovolí, když se na mříž vrhne. Uvnitř má podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
 
@@ -190,11 +190,11 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 První velký strach večera. Hráči mají odejít s pocitem, že dívka je oběť, i když se jí bojí.
 
 1. Dcera leží v posteli, vnímá je a mluví normálně. Za kotník je přivázaná provazem.
-2. Upadne do transu a šeptá.
-3. Světla zhasnou, pod postelí se rozsvítí znak a nastane úplné ticho.
+2. Upadne do transu a šeptá. Schváleno: třikrát pomalu přejede nehty po rámu postele.
+3. Světla zhasnou, pod postelí se rozsvítí znak a nastane úplné ticho. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
 4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
 5. Hráči odsunou postel a obkreslují znak z podlahy. Za tmy se dcera blíží, za světla uskočí.
-6. **Návrh:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
+6. **Schváleno:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
 7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Na stole je lékařský záznam se znakem alchymisty.
 
 **Repliky z podkladů**
@@ -205,9 +205,9 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 **Repliky, návrh**
 
 - „Mám hlad. Ale jídlo mi nechutná.“
-- Ve tmě, těsně u hráčů: „Voníš jako naše kuchařka.“
+- Ve tmě, těsně u hráčů: „Voníš jako naše kuchařka.“ (schváleno)
 
-**Lekačka:** první dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb. Návrh podle plánku: po třetím zhasnutí je postel prázdná, provaz vede za příčku do šatny a teprve po chvíli se odtamtud ozve dech. Ela stojí v průchodu.
+**Lekačka:** první dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb. Obojí je schválené: po třetím zhasnutí je postel prázdná, provaz vede za příčku do šatny a teprve po chvíli se odtamtud ozve dech. Ela stojí v průchodu.
 
 **Atmosféra:** zatuchlá místnost, zakryté zrcadlo a pomalé kapání. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
 
@@ -572,7 +572,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 
 ## Co zbývá rozhodnout
 
-- [ ] Platí pět oprav děje z tabulky nahoře?
+- [ ] Platí zbylé tři opravy děje z tabulky nahoře? Dva příjezdy alchymisty a sirup už jsou schválené.
 - [ ] Je lesní čarodějnice matkou milenky?
 - [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
