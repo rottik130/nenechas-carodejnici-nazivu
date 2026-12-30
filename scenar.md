@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:15
+Stav k 30. 12. 2026, 22:16
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -549,6 +549,8 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Cesta od kůlny k soudu je rovná, bez kamenů a kabelů a osvětlená. Hráči stojí alespoň dva metry stranou.
 - Když Anička dvakrát stiskne pohunkovi ruku, oba hned zastaví. Stop slovo platí i tady. Před hrou to jednou projděte pomalu a za světla.
 
+**Lynčující dav (rozhodnuto):** dav křičí před začátkem soudu a po jeho konci. Během soudu dav mlčí. **Návrh:** na konci dav začne křičet, až dozní nahrávka nebo až služka domluví, aby je nepřekřičel.
+
 **Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy artefakt spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná.
 
 | Nahrávka | Co zazní | Kdy mluví služka |
@@ -580,7 +582,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 ### Atmosféra
 
-**Schváleno:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba, takže je slyšet každý krok.
+**Schváleno:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba. Dav křičí jen před začátkem soudu a po jeho konci, během soudu je ticho a je slyšet každý krok.
 
 ### Lekačka
 

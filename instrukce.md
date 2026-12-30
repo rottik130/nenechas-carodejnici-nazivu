@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 22:15
+Stav k 30. 12. 2026, 22:16
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -159,7 +159,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
 - [ ] Hraje hasič u soudu pohunka, nebo součást lynčujícího davu?
-- [ ] Lynčující dav u soudu je nový. Kdo v něm je a co dělá?
+- [ ] Kdo je v lynčujícím davu u soudu?
 - [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
 - [ ] Kdo bude ve sklepě ovládat zvuk škrábání?
 - [ ] Je znakem covenu vážka? A proč ji služka používá jako protikletbu? Michal to probere s kolegy, texty kolem vážky se do té doby nemění.
