@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 21:59
+Stav k 30. 12. 2026, 22:06
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -14,7 +14,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 | --- | --- | --- |
 | Striga ve sklepě mluví, ale podle deníku „pravděpodobně není schopna lidské řeči“. | Striga mlčí jen před alchymistou. Jeho protokol přiznává, že si subjekt „zachoval vzpomínky“, takže se v deníku zkrátka spletl. Slovo „pravděpodobně“ (změna od Michala) ukazuje, že si nebyl jistý. | Připsat do deníku: „Mlčí. Nebo mlčí jen přede mnou?“ |
 | Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Schváleno: alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
-| Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
+| Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Schváleno: soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
 | Alchymistův znak je na ampulce i na mašli, od něj samotného mají kámen. | Znak na cizí věci ukazuje, na co sáhl. Jeho vlastní věc je kámen. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
 | Není jasné, kdo zabil dítě z první scény. | Schváleno: sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
 
@@ -154,7 +154,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 
 ## Co zbývá rozhodnout
 
-- [ ] Platí zbylé tři opravy děje z tabulky nahoře? Dva příjezdy alchymisty a sirup už jsou schválené.
+- [ ] Platí zbylé dvě opravy děje z tabulky nahoře (mlčení strigy a znak na kameni)? Dva příjezdy alchymisty, sirup a otázka soudce už jsou schválené.
 - [ ] Je lesní čarodějnice matkou milenky?
 - [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.

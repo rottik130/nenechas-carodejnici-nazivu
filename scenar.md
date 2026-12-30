@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:05
+Stav k 30. 12. 2026, 22:06
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -516,7 +516,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soud začíná.
 2. Hráči musí nakreslit znak zpod postele, který má sedm cípů, a do každého cípu položit jeden ze sedmi artefaktů (rozhodnuto).
 3. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
-4. Hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
+4. Než se hráči rozhodnou, soudce jim vždy položí svou otázku (schváleno, celé znění je v Replikách). Potom hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
 
 **Konce**
 
@@ -567,7 +567,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 ### Repliky
 
-**Návrh, přesná otázka soudce:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
+**Otázka soudce, schváleno. Musí zaznít vždy, dřív než se hráči rozhodnou:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
 
 **Návrh**
 
