@@ -49,6 +49,7 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Černé kočičí chlupy (umělá kožešina)
 - [ ] Několik křížů, jeden s vážkou
 - [ ] Tmavý závěs do průchodu mezi vchodem a předsíní, aby klec nebyla vidět předem **[N]**
+- [ ] Druhý tmavý závěs do chodbičky za katovnou, aby nebyl vidět východ na zahradu **[N]**
 - [ ] Klec pro vesničana s mříží místo dveří, podložka a voda
 - [ ] Západka na mříž, kterou jde zevnitř hned otevřít a která vydrží náraz **[N]**
 - [ ] Lucerna

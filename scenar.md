@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:40
+Stav k 30. 12. 2026, 19:41
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -87,7 +87,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 
 ## Plánek přízemí
 
-Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Vpravo je chodbička s WC a komorou a z ní se odchází na zahradu, kde je les i soud.
+Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Doprava předsíň volně pokračuje chodbičkou kolem WC a komory k východu na zahradu, kde je les i soud.
 
 **Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, zahrada s lesem a soudem.
 
@@ -102,10 +102,8 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesnič
 - **Nápověda na konci chodby** neleží nikomu v cestě, společný je jen kousek chodby u schodů. Potkat se tam může jen druhá skupina, která jde z patra pro nápovědu, s první, která odchází od milenky. Průvodce v patře se proto nejdřív ozve a počká, dokud první skupina není v mučírně nebo nezůstává u milenky za zavřenými dveřmi.
 - **Nápověda potichu:** dveře do kuchyně i k milence jsou hned vedle. Herec proto podá kartičku s nápovědou a nahlas mluví co nejméně. Oboje dveře jsou zavřené a milence hraje gramofon.
 - **Vstup do sklepa pod schody:** dveře jsou zavřené, dokud do sklepa nejde skupina s průvodcem. Nízký strop nad schodištěm označte a obalte pěnou.
-
-**Zatím není jasné**
-
-- Kudy se jde z předsíně do chodbičky k zahradě. Na plánku je mezi nimi plná zeď.
+- **Východ schovaný za závěsem:** chodbička je z předsíně vidět hned od začátku. Tmavý závěs za dveřmi katovny schová východ i znak covenu a kněz ho odhrne až po mučírně. Závěs jde snadno odsunout, nic za ním nestojí a dveře ven jsou odemčené, protože je to nejkratší cesta ven v nouzi.
+- **Čekání na zahradu:** když je první skupina ještě u soudu, druhá počká s knězem v chodbičce za závěsem.
 
 ## Nápovědy v přízemí
 
