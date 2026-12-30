@@ -84,8 +84,8 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Postel s filcem pod nohama
 - [ ] Svíticí znak pod postel
 - [ ] Žárovka nebo zásuvka na dálkové ovládání
-- [ ] Malý ovladač k žárovce, který se Ele vejde do dlaně **[N]**
-- [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny **[N]**
+- [ ] Malý ovladač k žárovce, který se Ele vejde do dlaně
+- [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny
 - [ ] Tmavý závěs do hloubky šatny dcery, průchod zůstane volný **[N]**
 - [ ] Papír a tužka na obkreslení znaku **[S]**
 - [ ] Seznam přísad, poslední neškrtnutá položka „ampulka s krví“

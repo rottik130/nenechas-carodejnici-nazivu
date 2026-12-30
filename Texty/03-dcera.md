@@ -6,7 +6,7 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 ## Tahák
 
-Číslované body říká nebo hraje Ela. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [03-dcera-tahak.pdf](03-dcera-tahak.pdf).
+Číslované body říká nebo hraje Ela. Kurzíva popisuje, co kdo dělá mezi nimi. Verze k tisku na jednu stranu A4: [03-dcera-tahak.pdf](03-dcera-tahak.pdf).
 
 **Kam s tahákem:** Ela tahák pověsí v šatně na vnitřní stranu příčky, do výšky očí. Hráči do šatny nechodí a Ela tam za světla uskakuje, takže se na tahák podívá. Z postele Ela tahák neuvidí a ve tmě ho nepřečte. Body 1 až 5 proto Ela umí zpaměti a zbytek si pamatuje jako pět slov:
 
@@ -24,13 +24,13 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 **3. Trans (Ela šeptá):** „Ona byla hodná, chovala se ke mně mile… když přišel on, přinášel jen bolest.“ „V noci slyším zvuky ze sklepa… jako by mě volaly.“
 
-*„Ona“ je služka, „on“ je alchymista. Ela ale hráčům neřekne, koho myslí. [N2] Ela třikrát přejede nehty po rámu postele a zmlkne. [N1] Ela zhasne ovladačem v dlani.*
+*„Ona“ je služka, „on“ je alchymista. Ela ale hráčům neřekne, koho myslí. Ela třikrát přejede nehty po rámu postele a zmlkne. Ela zhasne ovladačem v dlani.*
 
-**4. Tma 1 a 2:** Ela nic neříká. [N3] Ela se ani nehne.
+**4. Tma 1 a 2:** Ela nic neříká. Ela se ani nehne.
 
 *Pod postelí svítí znak. V pokoji je úplné ticho. Ela rozsvítí a leží stejně jako předtím. Hráči čekají, co přijde.*
 
-**5. Tma 3 (Ela mizí):** Ela potichu vstane a přejde podél příčky. [N4] Ela zůstane stát v průchodu do šatny, zkroucená, a nahlas dýchá.
+**5. Tma 3 (Ela mizí):** Ela potichu vstane a přejde podél příčky. Ela zůstane stát v průchodu do šatny, zkroucená, a nahlas dýchá.
 
 *Ela rozsvítí. Postel je prázdná a hráči Elu hledají. Až hráči Elu najdou, Ela couvne do šatny.*
 
@@ -38,11 +38,11 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 *Dva hráči odsouvají postel. Ela celou dobu nechá rozsvíceno a stojí v šatně. Hráči pak začnou obkreslovat znak.*
 
-**7. Další tmy (Ela se blíží):** Ve tmě jde Ela o krok blíž k hráčům, za světla Ela uskočí do šatny. Ela má od hráčů vždy aspoň metr. Jednou Ela zašeptá: [N5] „Voníš jako naše kuchařka.“
+**7. Další tmy (Ela se blíží):** Ve tmě jde Ela o krok blíž k hráčům, za světla Ela uskočí do šatny. Ela má od hráčů vždy aspoň metr. Jednou Ela zašeptá: „Voníš jako naše kuchařka.“
 
 *Ela střídá asi půl minuty světla a nejvýš osm sekund tmy, dokud hráči nemají znak hotový. Když hráči nekreslí, Ela řekne: „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“*
 
-**8. Poslední tma (Ela padá):** [N6] Ela trhne nohou a provaz povolí. Ela rozsvítí a stojí metr od hráčů. „Pomozte mi.“
+**8. Poslední tma (Ela padá):** Ela trhne nohou a provaz povolí. Ela rozsvítí a stojí metr od hráčů. „Pomozte mi.“
 
 *Ela klekne a sesune se na bok směrem do šatny. Od teď Ela nechá rozsvíceno. Možná vejde kněz a začne se modlit za smrt dcery.*
 
@@ -61,7 +61,6 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 - Odsazený text říká Ela nahlas. Ela ho nemusí umět slovo od slova, důležité je hlavně pořadí a smysl.
 - *Kurzíva* je pokyn, co kdo dělá.
 - **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
-- **[N]** s číslem je návrh, který Michal ještě neschválil. Přehled návrhů je na konci.
 
 ## Koho Ela hraje
 
@@ -116,23 +115,21 @@ Hráčům Ela jména neprozradí. Hráči si alchymistu mají spojit se znakem n
 
 *Zvuky dělá matka dcery, která je ve sklepě zavřená. Dcera to neví. Ela může obě věty opakovat a přeházet, dokud všichni hráči neztichnou.*
 
-*[N2] Ela třikrát pomalu přejede nehty po rámu postele. Stejný zvuk hráči později uslyší v kuchyni zpod podlahy a ve sklepě.*
+*Ela třikrát pomalu přejede nehty po rámu postele. Stejný zvuk hráči později uslyší v kuchyni zpod podlahy a ve sklepě.*
 
 ## 3. Zhasnutí
 
-*[N1] Ela ovládá světlo sama ovladačem v dlani, takže se nemusí s nikým sladit. Když bude mít ovladač někdo jiný, musí být v pokoji a znát stejné pořadí.*
+*Ela ovládá světlo sama ovladačem v dlani, takže se nemusí s nikým sladit.*
 
 | Zhasnutí | Co dělá Ela | Co hráči uvidí po rozsvícení |
 | --- | --- | --- |
-| 1. | Ela se vůbec nehne. **[N3]** | Ela leží stejně. Za tmy pod postelí svítil znak. |
-| 2. | Ela se zase nehne. **[N3]** | Ela leží stejně. |
-| 3. | Ela vstane a přejde podél příčky do průchodu do šatny. **[N4]** | Postel je prázdná. Provaz vede za příčku a hráči odtamtud slyší dech. |
+| 1. | Ela se vůbec nehne. | Ela leží stejně. Za tmy pod postelí svítil znak. |
+| 2. | Ela se zase nehne. | Ela leží stejně. |
+| 3. | Ela vstane a přejde podél příčky do průchodu do šatny. | Postel je prázdná. Provaz vede za příčku a hráči odtamtud slyší dech. |
 
 *Ela ve tmě v duchu počítá, nejdéle do osmi. Mezi zhasnutími nechá Ela aspoň pět sekund světlo a nikdy nebliká rychle za sebou.*
 
 *Až hráči Elu najdou, Ela stojí zkrouceně: rameno u ucha, hlava na stranu, zápěstí ohnuté dovnitř, špičky k sobě. Ela tak vydrží pár vteřin a couvne do šatny. Ela se zkroutí jen tak, aby ji to nebolelo.*
-
-*Když [N4] nebude platit, Ela si ve tmě stoupne k nohám postele na stranu u příčky. Zbytek scény je stejný.*
 
 ## 4. Postel a znak
 
@@ -143,7 +140,7 @@ Hráčům Ela jména neprozradí. Hráči si alchymistu mají spojit se znakem n
 - *Ve tmě se Ela o krok přiblíží k hráčům. Znak na podlaze svítí, takže Ela proti němu vidí obrysy hráčů. Ela má od hráčů vždy aspoň metr.*
 - *Hned po rozsvícení Ela zasyčí, zakryje si oči a uskočí zpátky do šatny.*
 
-*Jednou, když je Ela hráčům nejblíž, Ela zašeptá [N5]:*
+*Jednou, když je Ela hráčům nejblíž, Ela zašeptá:*
 
 > Voníš jako naše kuchařka.
 
@@ -177,15 +174,13 @@ Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dá
 
 ## 5. Přetržený provaz
 
-*Ela začne, až mají hráči celý znak na papíře. Ela naposledy zhasne. [N6] Ela ve tmě prudce trhne nohou a suchý zip hlasitě povolí. Ela zůstane stát metr od hráčů.*
+*Ela začne, až mají hráči celý znak na papíře. Ela naposledy zhasne. Ela ve tmě prudce trhne nohou a suchý zip hlasitě povolí. Ela zůstane stát metr od hráčů.*
 
 *Ela rozsvítí. Ela na hráče neskočí a nekřičí. Hráči čekají útok, ale Ela se jen podívá na svůj kotník a potom na hráče. Ela mluví zase svým hlasem a hráčům vyká:*
 
 > Pomozte mi.
 
 *Ela klekne na obě kolena a sesune se na bok na podložku, směrem do šatny. Ela už nezhasíná.*
-
-*Když [N6] nebude platit, provaz drží a Ela jen řekne „Pomozte mi.“*
 
 ## 6. Kněz a ampulka
 
@@ -257,14 +252,3 @@ Ela z pokoje neodchází ani mezi skupinami. V areálu jsou vždy dvě skupiny, 
 - [ ] Ela vyzkouší ovladač a zkontroluje baterku v šatně a podložku u průchodu.
 - [ ] Průvodce zvenku zavře dveře a rozhází zámek.
 - [ ] Ela se napije a protáhne. Ela si lehne, až když průvodce ohlásí, že další skupina je u vévody.
-
-## Neschválené návrhy
-
-| Značka | Návrh | Když návrh neplatí |
-| --- | --- | --- |
-| [N1] | Ela ovládá světlo sama ovladačem v dlani | Světlo ovládá někdo jiný, kdo je v pokoji |
-| [N2] | Ela škrábe nehty o postel | Ela škrábání vynechá |
-| [N3] | Při prvních dvou zhasnutích se Ela nehne | Ela se přemístí hned při prvním zhasnutí |
-| [N4] | Při třetím zhasnutí Ela zmizí z postele do průchodu do šatny | Ela stojí u nohou postele |
-| [N5] | Ela zašeptá „Voníš jako naše kuchařka.“ | Ela větu vynechá |
-| [N6] | Provaz při posledním zhasnutí povolí | Provaz drží, Ela řekne jen „Pomozte mi.“ |
