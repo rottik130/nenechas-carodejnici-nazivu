@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:41
+Stav k 30. 12. 2026, 19:46
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -87,9 +87,9 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 
 ## Plánek přízemí
 
-Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Doprava předsíň volně pokračuje chodbičkou kolem WC a komory k východu na zahradu, kde je les i soud.
+Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Doprava předsíň volně pokračuje chodbičkou kolem WC a komory k východu. Z domu hráči vlezou rovnou do tunelu, ten vede do lesa k čarodějnici a od ní se jde na zahradu domu. Tam je kůlna, ve které je zavřená obviněná služka, a soud.
 
-**Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, zahrada s lesem a soudem.
+**Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, tunel, les s čarodějnicí, zahrada s kůlnou, soud.
 
 **Co z plánku plyne, návrh**
 
@@ -97,7 +97,7 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesnič
 - **Klec za závěsem:** mezi vchodem a předsíní nejsou dveře. Závěs v průchodu schová vesničana, dokud hráči mluví s rodiči, jinak by lekačka u klece nefungovala.
 - **Mučírna sousedí s milenkou.** Dokud je skupina u milenky, kat i vězeňkyně jsou potichu.
 - **Vesničan po mučírně:** klec je hned naproti dveřím katovny, takže druhé setkání vyjde samo cestou ven.
-- **Na zahradě je vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
+- **V tunelu, v lese a na zahradě je dohromady vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
 - **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
 - **Nápověda na konci chodby** neleží nikomu v cestě, společný je jen kousek chodby u schodů. Potkat se tam může jen druhá skupina, která jde z patra pro nápovědu, s první, která odchází od milenky. Průvodce v patře se proto nejdřív ozve a počká, dokud první skupina není v mučírně nebo nezůstává u milenky za zavřenými dveřmi.
 - **Nápověda potichu:** dveře do kuchyně i k milence jsou hned vedle. Herec proto podá kartičku s nápovědou a nahlas mluví co nejméně. Oboje dveře jsou zavřené a milence hraje gramofon.
@@ -121,7 +121,7 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 | Zastávka | Kdy tam poslat | První stupeň, návrh |
 | --- | --- | --- |
 | 2. Vévoda | Nepomohly ani jeho tři věty | „Co mají společného křídla a svitek?“ |
-| 3. Dcera | Nenapadne je odsunout postel | „Odkud to světlo ve tmě vychází?“ |
+| 3. Dcera | Nenapadne je odsunout postel | „Co je pod postelí?“ |
 | 4. a 5. Lahvička | Hodiny doběhly podruhé | „Popisuj tvar, ne barvu. Ve tmě barva není.“ |
 | 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal alchymista?“ |
 | 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
@@ -211,7 +211,7 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 
 **Atmosféra:** zatuchlá místnost, zakryté zrcadlo a pomalé kapání. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
 
-**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš deset sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
+**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Když je přivázaný k noze postele, potřebuje rezervu na její odsunutí. Fosforeskující znak se sám nenabije, před každou skupinou ho Ela nasvítí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš deset sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
 
 ## 4. Alchymista (Tanyny)
 
@@ -440,7 +440,7 @@ Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou ve
 3. Najdou seznam jmen a k nim panenky se stejnými symboly. Vzadu na nich jsou části zprávy.
 4. Zpráva zní: „Tam, kde kořeny objímají mrtvé.“ Ukazuje na starý hrob se zlomeným náhrobkem.
 5. V hrobě je poslední důkaz. **Návrh:** je to krabička s útržkem zprávy, podivným dopisem a návodem na kletbu.
-6. Čarodějnice je najde a předvede své vystoupení. Hráči hledají cestu ven, kde je průvodce odpoutá. Jednu panenku si odnesou.
+6. Čarodějnice je najde a předvede své vystoupení. Hráči hledají cestu ven na zahradu domu, kde je průvodce odpoutá. Jednu panenku si odnesou.
 
 **Návrh, seznam covenu.** Ten samý list leží i u milenky. Vaše vtipná jména klidně nechte, důležitý je symbol a jedno škrtnuté jméno.
 
@@ -472,11 +472,19 @@ Pověste k nim ještě tři až čtyři falešné panenky se symboly, které v s
 
 Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
 
-1. Pohunci přitáhnou služku a hodí ji před soudce. Soud začíná.
+1. Pohunci přitáhnou služku z kůlny a hodí ji před soudce. Soud začíná.
 2. Hráči nakreslí znak zpod postele a do cípů položí sedm artefaktů.
 3. **Návrh:** u každého artefaktu řeknou jednou větou, komu patří a co dokazuje. Soudce jejich tvrzení zpochybňuje.
 4. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
 5. Hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
+
+**Kůlna jako cela, návrh**
+
+- Hráči jdou z lesa kolem kůlny. Ve škvírách je vidět slabé teplé světlo a služka si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
+- Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a vysílačku a jeden z pohunků je pořád na doslech.
+- Uvnitř má židli, deku, teplé oblečení pod kostýmem, termosku a ohřívací polštářky. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
+- Skutečný oheň u soudu, pokud bude, hoří daleko od kůlny.
+- Mezi skupinami se Anička vrací do kůlny, až když je zahrada prázdná.
 
 **Návrh, přesná otázka soudce:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
 

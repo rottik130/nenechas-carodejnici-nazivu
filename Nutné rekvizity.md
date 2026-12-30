@@ -176,6 +176,9 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 
 ## 12. Soud
 
+- [ ] Petlice na oko na kůlnu, zevnitř jde dveře vždy otevřít **[N]**
+- [ ] Do kůlny židle, deka, termoska a ohřívací polštářky pro služku **[N]**
+- [ ] Do kůlny teplé světlo na baterie a vysílačka **[N]**
 - [ ] Hnědý pečicí papír a silný fix na znak **[S]**
 - [ ] Kříž s LED páskem s efektem plamene
 - [ ] Papírové kartičky s pečetí sedmi artefaktů k pálení **[S] [N]**
