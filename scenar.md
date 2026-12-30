@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:41
+Stav k 30. 12. 2026, 21:44
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -195,7 +195,7 @@ Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na
 
 ### Instrukce pro herce
 
-**Návrh:** přízrak má vlastní prosbu. Ten, kdo se ho na něco zeptá, dostane stopu, že ho zabila vévodkyně.
+- Přízrak jen straší. Hráči nenapovídá, kde lahvička je, a na otázky neodpovídá.
 
 **Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, dostane slabou svítící tyčinku a hra pokračuje.
 
@@ -219,7 +219,7 @@ Přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví 
 
 ### Nápověda
 
-Nápověda je společná se zastávkou 4 a hráč se pro ni vrací do laboratoře ke kolegovi. **Schváleno:** když hráč dlouho bloudí, přízrak tiše ťukne o polici se správnou lahvičkou.
+Nápověda je společná se zastávkou 4 a dává ji jen herec v přízemí. Hráč se pro ni vrací do laboratoře ke kolegovi. Správnou lahvičku pozná podle kolegova popisu, a když přinese špatnou, alchymista ho pošle zpátky.
 
 ## 6. Kuchyně (Karol, Verča)
 
