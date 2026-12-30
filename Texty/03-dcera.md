@@ -6,7 +6,7 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 ## Tahák
 
-Číslované body říká nebo hraje Ela. Kurzíva popisuje, co kdo dělá mezi nimi. Verze k tisku na jednu stranu A4: [03-dcera-tahak.pdf](03-dcera-tahak.pdf).
+Číslované body říká nebo hraje Ela. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** a **[N2]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [03-dcera-tahak.pdf](03-dcera-tahak.pdf).
 
 **Kam s tahákem:** Ela tahák pověsí v šatně na vnitřní stranu příčky, do výšky očí. Hráči do šatny nechodí a Ela tam za světla uskakuje, takže se na tahák podívá. Z postele Ela tahák neuvidí a ve tmě ho nepřečte. Body 1 až 5 proto Ela umí zpaměti a zbytek si pamatuje jako pět slov:
 
@@ -28,7 +28,7 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 **4. Tma 1 a 2:** Ela nic neříká. Ela se ani nehne.
 
-*Pod postelí svítí znak. V pokoji je úplné ticho. Ela rozsvítí a leží stejně jako předtím. Hráči čekají, co přijde.*
+*Pod postelí svítí znak, vážka. V pokoji je úplné ticho. Ela rozsvítí a leží stejně jako předtím. Hráči čekají, co přijde.*
 
 **5. Tma 3 (Ela mizí):** Ela potichu vstane a přejde podél příčky. Ela zůstane stát v průchodu do šatny, zkroucená, a nahlas dýchá.
 
@@ -36,11 +36,11 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 **6. Postel:** Když hráče nenapadne postel odsunout, Ela řekne: „Pod mou postelí něco je. Cítím to i skrz matraci.“
 
-*Dva hráči odsouvají postel. Ela celou dobu nechá rozsvíceno a stojí v šatně. Hráči pak začnou obkreslovat znak.*
+*Dva hráči odsouvají postel. Ela celou dobu nechá rozsvíceno a stojí v šatně. Hráči pak začnou obkreslovat vážku z podlahy.*
 
 **7. Další tmy (Ela se blíží):** Ve tmě jde Ela o krok blíž k hráčům, za světla Ela uskočí do šatny. Ela má od hráčů vždy aspoň metr. Jednou Ela zašeptá: „Voníš jako naše kuchařka.“
 
-*Ela střídá asi půl minuty světla a nejvýš osm sekund tmy, dokud hráči nemají znak hotový. Když hráči nekreslí, Ela řekne: „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“*
+*Ela střídá asi půl minuty světla a nejvýš osm sekund tmy, dokud hráči nemají obkreslených všech sedm cípů. Když hráči nekreslí, Ela řekne: „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“ [N1] Vážka dceru chrání, a proto vadí strize, která se v dceři probouzí. Ela hráčům význam vážky neřekne.*
 
 **8. Poslední tma (Ela padá):** Ela trhne nohou a provaz povolí. Ela rozsvítí a stojí metr od hráčů. „Pomozte mi.“
 
@@ -61,6 +61,7 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 - Odsazený text říká Ela nahlas. Ela ho nemusí umět slovo od slova, důležité je hlavně pořadí a smysl.
 - *Kurzíva* je pokyn, co kdo dělá.
 - **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
+- **[N1]** a **[N2]** jsou návrhy, které Michal ještě neschválil. Přehled návrhů je na konci.
 
 ## Koho Ela hraje
 
@@ -79,7 +80,7 @@ Ela hraje nemocnou dívku, která ví, že se s ní něco děje, a nikdo jí ne�
 | „ona“, „ta, co mi nosila teplé pití“ | služku obviněnou z čarodějnictví |
 | „tatínek“ | vévodu |
 
-Hráčům Ela jména neprozradí. Hráči si alchymistu mají spojit se znakem na ampulce a na záznamu.
+Hráčům Ela tyhle osoby neprozradí. Hráči si alchymistu mají spojit se znakem na ampulce a na záznamu.
 
 ## 1. Příchod
 
@@ -123,7 +124,7 @@ Hráčům Ela jména neprozradí. Hráči si alchymistu mají spojit se znakem n
 
 | Zhasnutí | Co dělá Ela | Co hráči uvidí po rozsvícení |
 | --- | --- | --- |
-| 1. | Ela se vůbec nehne. | Ela leží stejně. Za tmy pod postelí svítil znak. |
+| 1. | Ela se vůbec nehne. | Ela leží stejně. Za tmy pod postelí svítila vážka. |
 | 2. | Ela se zase nehne. | Ela leží stejně. |
 | 3. | Ela vstane a přejde podél příčky do průchodu do šatny. | Postel je prázdná. Provaz vede za příčku a hráči odtamtud slyší dech. |
 
@@ -133,11 +134,15 @@ Hráčům Ela jména neprozradí. Hráči si alchymistu mají spojit se znakem n
 
 ## 4. Postel a znak
 
-*Hráči mají odsunout postel a obkreslit znak z podlahy. Dokud hráči hýbou postelí, Ela nechá rozsvíceno a stojí v šatně.*
+**Co je pod postelí:** na podlaze svítí vážka. Je to ochranný znak, který má dceru chránit. Hráči vážku znají z kříže u brány a z komody v komoře. Vážka má sedm cípů a hráči ji budou znovu kreslit u soudu, proto Ela počká, až hráči obkreslí všech sedm.
+
+**[N1] Proč Ela chce vážku pryč:** vážka chrání dceru, a proto vadí strize, která se v dceři probouzí. Když Ela řekne „Ať už ten znak není pode mnou“, mluví z ní striga. Ela na vážku nikdy nešlápne a ve tmě ji obchází. Ela hráčům neřekne, co vážka znamená ani že dceru chrání.
+
+*Hráči mají odsunout postel a obkreslit vážku z podlahy. Dokud hráči hýbou postelí, Ela nechá rozsvíceno a stojí v šatně.*
 
 *Když hráči začnou kreslit, Ela střídá asi půl minuty světla a nejvýš osm sekund tmy:*
 
-- *Ve tmě se Ela o krok přiblíží k hráčům. Znak na podlaze svítí, takže Ela proti němu vidí obrysy hráčů. Ela má od hráčů vždy aspoň metr.*
+- *Ve tmě se Ela o krok přiblíží k hráčům. Vážka na podlaze svítí, takže Ela proti ní vidí obrysy hráčů. Ela má od hráčů vždy aspoň metr.*
 - *Hned po rozsvícení Ela zasyčí, zakryje si oči a uskočí zpátky do šatny.*
 
 *Jednou, když je Ela hráčům nejblíž, Ela zašeptá:*
@@ -174,7 +179,7 @@ Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dá
 
 ## 5. Přetržený provaz
 
-*Ela začne, až mají hráči celý znak na papíře. Ela naposledy zhasne. Ela ve tmě prudce trhne nohou a suchý zip hlasitě povolí. Ela zůstane stát metr od hráčů.*
+*Ela začne, až mají hráči na papíře celou vážku se všemi sedmi cípy. Ela naposledy zhasne. Ela ve tmě prudce trhne nohou a suchý zip hlasitě povolí. Ela zůstane stát metr od hráčů.*
 
 *Ela rozsvítí. Ela na hráče neskočí a nekřičí. Hráči čekají útok, ale Ela se jen podívá na svůj kotník a potom na hráče. Ela mluví zase svým hlasem a hráčům vyká:*
 
@@ -219,6 +224,7 @@ Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dá
 | Co je ve sklepě? | „Tatínek říká, že víno.“ *Ela se odmlčí.* „Víno neškrábe.“ |
 | Proč jste přivázaná? | „Ráno jsem se probudila na schodech do sklepa. Od té doby mě tatínek nechává přivázanou.“ |
 | Co je to za znak? | „Já ten znak vidím, jen když zavřu oči.“ |
+| Proč je pod postelí vážka? | [N2] „To nevím. Ale špatně se mi nad tou vážkou leží.“ |
 | Co znamená striga? | „To slovo tatínek neříká. Tatínek se na mě jen tak dívá.“ |
 | Cokoli, co Ela neví | *Ela se zadívá skrz hráče.* „Slyšíte ty zvuky taky?“ |
 
@@ -226,29 +232,37 @@ Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dá
 
 - Že se dcera mění ve strigu. Hráčům to má dojít samo.
 - Že je ve sklepě matka dcery.
+- Že vážka dceru chrání. Význam vážky si mají hráči spojit sami.
 - Že „on“ a „ten, co chodí v noci“ je alchymista. Slova „doktor“ a „alchymista“ Ela neříká.
 - Slovo „světlo“ Ela ve scéně neříká, je to stop slovo. Ela říká „svíce“ nebo „lampa“.
 
 ## Bezpečí
 
 - **Provaz** drží na suchý zip a povolí tahem. Ela ho jednou vyzkouší, než hráči přijdou. Provaz leží podél příčky, kam hráči nechodí.
-- **Ve tmě** Ela sune nohy po zemi a nezvedá je, aby nezakopla o provaz a nešlápla hráči na ruku. Hráči u znaku klečí.
+- **Ve tmě** Ela sune nohy po zemi a nezvedá je, aby nezakopla o provaz a nešlápla hráči na ruku. Hráči u vážky klečí.
 - **Dveře** jsou hned vedle průchodu do šatny. Ela nikdy nestojí mezi hráči a dveřmi.
 - **Odstup:** Ela se hráčů nedotýká a má od nich aspoň metr.
 - **Postel** hráči odsouvají jen za světla a Ela u ní přitom nestojí.
 - **Baterku** má Ela v šatně hned u průchodu, kdyby lampa nebo ovladač selhaly.
 - **„SVĚTLO“** končí scénu hned, ať to řekne hráč, průvodce, kněz, nebo Ela.
 
-**Ela s průvodcem předem vyzkouší s postelí na místě:** jestli provaz stačí i po odsunutí postele, jestli odsunutá postel nezavazí u dveří a jestli Ela za tmy z průchodu vidí na znak.
+**Ela s průvodcem předem vyzkouší s postelí na místě:** jestli provaz stačí i po odsunutí postele, jestli odsunutá postel nezavazí u dveří a jestli Ela za tmy z průchodu vidí na vážku.
 
 ## Mezi skupinami
 
 Ela z pokoje neodchází ani mezi skupinami. V areálu jsou vždy dvě skupiny, takže Ela připraví všechno hned, jak první skupina odejde.
 
-- [ ] Ela dlouze nasvítí znak, pokud znak svítí jen po nasvícení. Pod postelí se znak sám nenabije.
-- [ ] Ela s průvodcem vrátí postel nad znak. Znak zpod postele není vidět.
+- [ ] Ela dlouze nasvítí vážku, pokud vážka svítí jen po nasvícení. Pod postelí se vážka sama nenabije.
+- [ ] Ela s průvodcem vrátí postel nad vážku. Vážka zpod postele není vidět.
 - [ ] Ela zapne suchý zip a položí provaz podél příčky.
 - [ ] Ela dá na stolek seznam přísad, záznam se znakem, novou ampulku s krví, čistý papír a tužku.
 - [ ] Ela vyzkouší ovladač a zkontroluje baterku v šatně a podložku u průchodu.
 - [ ] Průvodce zvenku zavře dveře a rozhází zámek.
 - [ ] Ela se napije a protáhne. Ela si lehne, až když průvodce ohlásí, že další skupina je u vévody.
+
+## Neschválené návrhy
+
+| Značka | Návrh | Když návrh neplatí |
+| --- | --- | --- |
+| [N1] | Vážka vadí strize v dceři, proto ji Ela chce pryč a nešlápne na ni | Ela větu „Ať už ten znak není pode mnou“ vynechá a řekne jen „Ten znak si vezměte s sebou.“ |
+| [N2] | „To nevím. Ale špatně se mi nad tou vážkou leží.“ | Ela řekne jen „To nevím.“ |
