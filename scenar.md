@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:19
+Stav k 30. 12. 2026, 21:29
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -387,14 +387,17 @@ Skupinu pošlete k herci v přízemí, když hráči nevědí, co je v hádance.
 
 Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. Falešná stopa proti služce je tu nejsilnější.
 
-1. Kat přivítá hráče a představí vězeňkyni. Položí jednu otázku a výslech předá jim.
-2. Hráči se ptají, kat mezitím mučí.
+1. Kat přivítá hráče a představí vězeňkyni. Vést výslech odmítne, to je práce hráčů.
+2. Ptají se jen hráči. Kat vězeňkyni u toho pouze mučí.
 3. Vězeňkyně se „prořekne“ a obviní služku. Obě nosí znak covenu.
 4. **Návrh:** když se hráči zeptají na muže z laboratoře nebo na dívku, změní tón a řekne pravdu. Odměna je tedy za dobrou otázku, ne za další bolest.
 5. K nalezení je účet za tři těla, záznam výslechu a výpověď vězeňkyně.
 6. **Návrh:** kůstku dá hráčům kat jako „pozornost podniku“. Je na ní cedulka s číslem dodávky z účtu. V podkladech kůstka je, ale chybí, jak se k ní dostanou.
 
 ### Instrukce pro herce
+
+- Kat výslech odmítá a pouze mučí. Vězeňkyni nepoloží ani jednu otázku a její odpovědi nehodnotí.
+- **Návrh:** když hráči mlčí, kat nástroj odloží, založí ruce a čeká. Pokračuje, až když se někdo z hráčů zeptá.
 
 **Vyříznutí jazyka** nechte až na úplný konec, zády k hráčům. Kat se otočí a hodí do misky želatinový jazyk. Hráči tak neuvidí trik a pochopí, že víc už se nedozvědí.
 
@@ -404,13 +407,14 @@ Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. 
 
 **Z podkladů**
 
-- Kat: „Proč to dělám já? Tohle je přece vaše práce.“
+- Kat, když odmítá vést výslech: „Proč to dělám já? Tohle je přece vaše práce.“
 - Vězeňkyně: „To celou dobu dělá ona! Spoléhá na to, že ji propustíte. Vždycky se chová tak mile a vždycky jí to projde!“
 - „Vždyť nosí stejné znamení jako já!“
 - „Služka byla jednou z nás. Ale už není. Ona se snažila dívku zachránit.“
 
 **Návrh**
 
+- Kat, když po něm hráči chtějí otázku: „Já se neptám. Já jen držím kleště.“
 - Kat: „Doktor platí dobře. A nikdy se neptá, jestli už nedýchali.“
 - Vězeňkyně, šeptem: „Slíbil nám ji celou. Teď si ji nechává pro sebe.“
 
