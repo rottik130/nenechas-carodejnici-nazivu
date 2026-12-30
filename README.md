@@ -13,6 +13,7 @@
 - [Text pro vévodu](Texty/02-vevoda.md): repliky a pokyny pro zastávku 2 od příchodu po odchod hráčů
 - [Text pro dceru](Texty/03-dcera.md): repliky a pokyny pro zastávku 3, [tahák k tisku](Texty/03-dcera-tahak.pdf)
 - [Text pro alchymistu](Texty/04-alchymista.md): repliky a pokyny pro zastávku 4, [tahák k tisku](Texty/04-alchymista-tahak.pdf)
+- [Text pro kuchařku a kuchtičku](Texty/06-kucharka.md): repliky a pokyny pro zastávku 6, [tahák k tisku](Texty/06-kucharka-tahak.pdf)
 - [Zvací dopis](zvaci-dopis.pdf): pozvánka pro hráče k tisku nebo rozeslání, posílejte jim soubor, ne odkaz sem
 - [Zvuky](Zvuky/README.md): nahrávky ke hře, kdy je pustit, autoři a licence
 - [Nutné rekvizity](Rekvizity/Nutn%C3%A9%20rekvizity.md): co sehnat, vyrobit a vytisknout, po místnostech
