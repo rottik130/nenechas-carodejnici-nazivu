@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:29
+Stav k 30. 12. 2026, 21:30
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -396,8 +396,7 @@ Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. 
 
 ### Instrukce pro herce
 
-- Kat výslech odmítá a pouze mučí. Vězeňkyni nepoloží ani jednu otázku a její odpovědi nehodnotí.
-- **Návrh:** když hráči mlčí, kat nástroj odloží, založí ruce a čeká. Pokračuje, až když se někdo z hráčů zeptá.
+- Kat výslech odmítá a pouze mučí, i když hráči mlčí. Vězeňkyni nepoloží ani jednu otázku a její odpovědi nehodnotí.
 
 **Vyříznutí jazyka** nechte až na úplný konec, zády k hráčům. Kat se otočí a hodí do misky želatinový jazyk. Hráči tak neuvidí trik a pochopí, že víc už se nedozvědí.
 
@@ -414,7 +413,7 @@ Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. 
 
 **Návrh**
 
-- Kat, když po něm hráči chtějí otázku: „Já se neptám. Já jen držím kleště.“
+- Kat, když po něm hráči chtějí otázku: „Já se neptám. Já jen držím kleště.“ (schváleno)
 - Kat: „Doktor platí dobře. A nikdy se neptá, jestli už nedýchali.“
 - Vězeňkyně, šeptem: „Slíbil nám ji celou. Teď si ji nechává pro sebe.“
 
