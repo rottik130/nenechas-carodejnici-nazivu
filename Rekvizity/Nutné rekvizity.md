@@ -145,14 +145,13 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Lahev „vína“ s hroznovým džusem **[S]**
 - [ ] Vyvařené a vysušené kuřecí kostičky na skládačku, nebo plastové
 - [ ] Měkké dlouhé drápy pro strigu
-- [ ] Plachta, pod kterou striga sedí **[N]**
 - [ ] Prkno s vyrytým nápisem
 - [ ] Lékařský záznam pacientky
 - [ ] Reproduktor na podprahovou hudbu
 - [ ] Deka, židle a termoska pro strigu
-- [ ] Malý reproduktor schovaný u bedny a nahrávka škrábání drápů **[N]**
+- [ ] Zakrytí kotle a horkých trubek v kotelně
 - [ ] Baterka pro strigu pro případ stop slova
-- [ ] Vytištěný tahák pro strigu, položit na židli pod deku
+- [ ] Vytištěný tahák pro strigu, položit ve skladu uhlí na židli pod deku
 
 ## 8. Milenka
 

@@ -4,25 +4,27 @@ Zastávka 7, sklep pod kuchyní. Strigu, tedy vévodkyni, hraje maminka Elišky,
 
 **Pozor, text prozrazuje děj.**
 
+Sklep má dvě místnosti, kotelnu a sklad uhlí. Hráči jsou v kotelně, kde stojí bedna s vínem, a striga se schovává ve skladu uhlí. Umístění bedny do kotelny je předpoklad.
+
 **Hádanka zatím chybí.** Na jejím místě je všude napsáno **[HÁDANKA SE DOPLNÍ]**.
 
 ## Tahák
 
-U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]** až **[N5]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [07-striga-tahak.pdf](07-striga-tahak.pdf).
+U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]**, **[N5]** a **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [07-striga-tahak.pdf](07-striga-tahak.pdf).
 
-**Kam s tahákem:** tahák leží na židli pod dekou, kde herečka mezi skupinami odpočívá. Ve sklepě je šero, proto herečka tahák čte hlavně mezi skupinami a při hře si pamatuje pět slov:
+**Kam s tahákem:** tahák leží ve skladu uhlí na židli pod dekou. Hráči do skladu uhlí nechodí, takže tahák nenajdou. Při hře si herečka pamatuje pět slov:
 
 **STRIGA: ČÍHÁ, VÍTÁ, ZKOUŠÍ, VZPOMÍNÁ, PROSÍ.**
 
-*Striga sedí nehybně pod plachtou naproti bedně s vínem. Průvodce rozsvítí schody a hráči sejdou dolů. Když poslední hráč stojí na rovné zemi, průvodce ztlumí lampu a pustí škrábání z reproduktoru u bedny [N1].*
+*Striga je schovaná ve skladu uhlí. Průvodce rozsvítí schody a hráči sejdou do kotelny. Když poslední hráč stojí na rovné zemi, průvodce světlo na schodech ztlumí.*
 
-**1. Číhá:** Striga mlčí a ani se nehne.
+**1. Číhá:** Striga mlčí a ve skladu uhlí pomalu škrábe drápy po podlaze [N1].
 
-*Hráči jdou za škrábáním k bedně. První hráč se dotkne zámečku.*
+*Hráči najdou bednu s vínem. Striga přestane škrábat a potichu se postaví do průchodu ze skladu uhlí. První hráč se dotkne zámečku.*
 
 **2. Lekačka:** Striga klidným hlasem za zády hráčů: „To je moje.“
 
-*Hráči se otočí. Striga pomalu shodí plachtu. Průvodce vypne reproduktor a dál škrábe drápy po podlaze sama striga.*
+*Hráči se otočí. Striga pomalu vyjde ze skladu uhlí a škrábe drápy po podlaze.*
 
 **3. Vítá:** „Konečně nové masíčko. No pojďte k mamince.“
 
@@ -42,24 +44,26 @@ U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi čí
 
 **7. Prsten:** „Ten prsten… mi dal můj muž, než mě můj muž zamkl.“
 
-*Hráči dokončí obrazec z kostiček. Striga couvne ke zdi a už se k hráčům nepřiblíží [N2].*
+*Hráči hádanku uhodnou, nebo dokončí obrazec. Na pořadí nezáleží:*
 
-**8. Klíč:** Striga mlčky položí klíč na zem a drápem klíč posune k hráčům. Striga vydá klíč, až když hráči uhodli hádanku a obrazec je hotový [N3].
+**8. Správná odpověď:** Striga mlčky položí klíč na zem a drápem klíč posune k hráčům. Hotový obrazec k vydání klíče není potřeba.
 
-*Hráči odemknou bednu a vezmou víno. Když si hráči nevšimli prkna a lékařského záznamu, striga na prkno a na záznam zaťuká drápem [N4].*
+**9. Hotový obrazec:** Striga zasyčí a schová se zpátky do skladu uhlí. Když hráči ještě neznají odpověď, striga hádanku zopakuje ze tmy. Po správné odpovědi striga vysune klíč po zemi z průchodu [N6].
 
-**9. Prosí:** Hráči jdou s vínem ke schodům. Striga potichu: „Neříkejte doktorovi, že já mluvím.“
+*Hráči odemknou bednu, vezmou víno a jdou ke schodům.*
 
-*Striga se schoulí ke zdi a mlčí, dokud hráči nejsou nahoře. Pak striga připraví sklep pro další skupinu.*
+**10. Prosí:** Striga potichu: „Neříkejte doktorovi, že já mluvím.“
 
-**Kdykoli kdokoli řekne „SVĚTLO“:** striga přestane hrát, zůstane stát a rozsvítí baterku. Průvodce rozsvítí celý sklep a sejde dolů.
+*Striga mlčí a nehýbe se, dokud hráči nejsou nahoře. Pak striga připraví sklep pro další skupinu.*
+
+**Kdykoli kdokoli řekne „SVĚTLO“:** striga přestane hrát, zůstane stát a rozsvítí baterku. Průvodce rozsvítí schody naplno a sejde dolů.
 
 ## Jak číst
 
 - Odsazený text říká striga nahlas. Herečka nemusí text umět slovo od slova, důležité je pořadí a smysl.
 - *Kurzíva* popisuje, co kdo dělá.
 - **(podklady)** označuje větu z původních podkladů, **(scénář)** repliku navrženou ve scénáři.
-- **[N1]** až **[N5]** jsou nové neschválené návrhy. Seznam návrhů je na konci i s tím, co hrát místo nich.
+- **[N1]**, **[N5]** a **[N6]** jsou nové neschválené návrhy. O návrzích s ostatními čísly už Michal rozhodl. Seznam návrhů je na konci i s tím, co hrát místo nich.
 
 ## Kdo je striga
 
@@ -75,21 +79,21 @@ Striga je vévodkyně, o které vévoda všem řekl, že zemřela. Hráči se ma
 
 ## 1. Příchod
 
-*Podprahová hudba hraje celou dobu, velmi hluboko a tiše. Striga sedí nehybně pod plachtou na opačné straně sklepa, než je bedna s vínem. Průvodce otevře dveře pod schody, rozsvítí schodiště a zůstane nahoře u otevřených dveří. Hráči sejdou dolů.*
+*Podprahová hudba hraje celou dobu, velmi hluboko a tiše. Striga je schovaná ve tmě ve skladu uhlí. Průvodce otevře dveře pod schody, rozsvítí schodiště a zůstane nahoře u otevřených dveří. Hráči sejdou do kotelny.*
 
-*Průvodce počká, až poslední hráč stojí na rovné zemi. Teprve potom průvodce ztlumí lampu a pustí škrábání z reproduktoru, který je schovaný u bedny [N1]. Striga se nehýbe a mlčí.*
+*Průvodce počká, až poslední hráč stojí na rovné zemi. Teprve potom průvodce světlo na schodech ztlumí. Striga mlčí a pomalu škrábe drápy po podlaze [N1], takže hráči slyší, že ve skladu uhlí něco je.*
 
 ## 2. Lekačka
 
-*Hráči se dívají na bednu, protože se od bedny ozývá škrábání. Bedna je zamčená zámečkem s ptáčky. Jakmile se první hráč dotkne zámečku, striga promluví za zády hráčů. Striga nekřičí, mluví úplně klidně:*
+*Hráči hledají víno a najdou bednu, která je zamčená zámečkem s ptáčky. Jakmile hráči stojí u bedny, striga přestane škrábat a potichu se postaví do průchodu ze skladu uhlí. První hráč se dotkne zámečku a striga promluví za zády hráčů. Striga nekřičí, mluví úplně klidně:*
 
 > To je moje. **(scénář)**
 
-*Hráči se otočí. Striga počká dvě vteřiny a pomalu ze sebe stáhne plachtu. Průvodce v tu chvíli vypne reproduktor. Striga přejede drápy po podlaze:*
+*Hráči se otočí. Striga dvě vteřiny jen stojí v průchodu. Pak striga pomalu vyjde do kotelny a přejede drápy po podlaze:*
 
 > Konečně nové masíčko. No pojďte k mamince. **(podklady)**
 
-*Když se žádný hráč zámečku nedotkne, striga řekne „To je moje“ ve chvíli, kdy první hráč stojí u bedny.*
+*Když se žádný hráč zámečku nedotkne, striga řekne „To je moje“ ve chvíli, kdy první hráč stojí u bedny. Když hráči zamíří rovnou do skladu uhlí, striga řekne „To je moje“ hned a vyjde do průchodu dřív, než hráči dojdou k průchodu.*
 
 ## 3. Hádanka
 
@@ -101,13 +105,13 @@ Striga je vévodkyně, o které vévoda všem řekl, že zemřela. Hráči se ma
 
 ## 4. Kostičky
 
-*Hráči přemýšlejí nad hádankou a zároveň skládají na podlaze obrazec z kuřecích kostiček podle obrázku, který hráči našli ve vejci. Hotový obrazec hráče před strigou chrání. Dokud obrazec není hotový, striga chodí dva metry od hráčů a škrábe drápy po podlaze. Když hráči dlouho mlčí nebo odpoví špatně, striga řekne:*
+*Hráči přemýšlejí nad hádankou a zároveň skládají na podlaze obrazec z kuřecích kostiček podle obrázku, který hráči našli ve vejci. Hotový obrazec strigu zažene, ke klíči ale hráči obrazec nepotřebují. Dokud obrazec není hotový, striga chodí dva metry od hráčů a škrábe drápy po podlaze. Když hráči dlouho mlčí nebo odpoví špatně, striga řekne:*
 
 > Tik ťak, tik ťak. **(podklady)**
 
 ### Když hráči hádanku neuhodnou
 
-*Průvodce odvede hráče k herci s nápovědou v přízemí. Striga sama hráčům s hádankou nepomáhá. Dokud jsou hráči pryč, striga kostičky rozhází **(podklady)**. Hráči se vrátí a skládají obrazec znovu. Striga hráče přivítá:*
+*Průvodce odvede hráče k herci s nápovědou v přízemí. Striga sama hráčům s hádankou nepomáhá. Dokud jsou hráči pryč, striga kostičky rozhází **(podklady)**, i když byl obrazec už hotový. Hráči se vrátí, striga na hráče čeká v kotelně a hráči skládají obrazec znovu. Striga hráče přivítá:*
 
 > Tik ťak, tik ťak. **(podklady)**
 
@@ -125,28 +129,40 @@ Text nápovědy se doplní, až bude hádanka.
 
 > Ten prsten… mi dal můj muž, než mě můj muž zamkl. **(scénář)**
 
-*Když hráči prsten neukážou, striga tuhle větu vynechá.*
+*Když hráči prsten neukážou, striga tuhle větu vynechá. Když je striga už schovaná ve skladu uhlí, brouká si a ptá se na holčičku ze tmy.*
 
-## 6. Klíč a víno
+## 6. Klíč, obrazec a víno
 
-*Hráči dokončí obrazec. Striga zasyčí, couvne ke zdi a dál už zůstane u zdi [N2].*
+*Hádanka a obrazec na sobě nezávisí a hráči můžou skončit s kterýmkoli dřív.*
 
-*Hráči uhodli hádanku a obrazec je hotový [N3]. Striga mlčky položí klíč na zem a drápem klíč posune k hráčům. Do ruky striga klíč hráčům nedává, protože se herci hráčů nedotýkají.*
+*Hráči uhodnou hádanku. Striga mlčky položí klíč na zem a drápem klíč posune k hráčům. Do ruky striga klíč hráčům nedává, protože se herci hráčů nedotýkají. Dokud hráči nemají hotový obrazec, striga dál chodí kolem hráčů.*
 
-*Hráči odemknou bednu a vezmou lahev vína. Ve sklepě si hráči můžou najít i dvě stopy:*
+*Hráči dokončí obrazec. Striga zasyčí, couvne a schová se zpátky do skladu uhlí.*
+
+### Když hráči dokončí obrazec dřív, než uhodnou hádanku [N6]
+
+*Striga zůstane schovaná ve skladu uhlí, ale hra o klíč běží dál. Striga ze tmy zopakuje hádanku:*
+
+> **[HÁDANKA SE DOPLNÍ]**
+
+*Hráči odpovídají z kotelny směrem ke skladu uhlí. Na špatnou odpověď striga ze tmy řekne „Tik ťak, tik ťak.“ Po správné odpovědi striga vysune klíč drápem po zemi z průchodu do kotelny a zase zmizí ve tmě.*
+
+### Víno a stopy
+
+*Hráči odemknou bednu a vezmou lahev vína. V kotelně si hráči můžou najít i dvě stopy:*
 
 - **lékařský záznam** o pacientce, která má stejné příznaky jako při posledním experimentu,
 - **dřevěné prkno**, do kterého striga vyryla: „On mě sem zavřel. Ona mě chtěla dostat ven. Ale on nechtěl, aby se někdo dozvěděl pravdu.“ „On“ je vévoda a „ona“ je služka.
 
-*Když si hráči stop nevšimnou, striga zaťuká drápem nejdřív na prkno a potom na lékařský záznam [N4].*
+*Když hráči stopy přehlédnou, striga ani průvodce hráče na stopy neupozorní. Stopy nejsou pro děj nutné.*
 
 ## 7. Odchod
 
-*Hráči jdou s vínem ke schodům. Striga hráče zastaví ještě na rovné zemi, dřív než první hráč vstoupí na schody. Striga poprvé mluví jako člověk:*
+*Hráči jdou s vínem ke schodům. Striga hráče zastaví ještě na rovné zemi, dřív než první hráč vstoupí na schody. Když hráči dokončili obrazec, mluví striga ze tmy ve skladu uhlí. Striga poprvé mluví jako člověk:*
 
 > Neříkejte doktorovi, že já mluvím. **(scénář)**
 
-*Striga se schoulí ke zdi. Průvodce rozsvítí schody a hráči odejdou. Dokud hráči stoupají po schodech, striga mlčí a nehýbe se, na schodech se nikdo leknout nesmí.*
+*Průvodce rozsvítí schody naplno a hráči odejdou. Dokud hráči stoupají po schodech, striga mlčí a nehýbe se, na schodech se nikdo leknout nesmí.*
 
 ## Na co se hráči můžou zeptat
 
@@ -155,9 +171,9 @@ Všechny odpovědi v tabulce jsou nové **[N5]**.
 | Hráč se zeptá | Odpověď strigy |
 | --- | --- |
 | Kdo jste? | „Já jsem maminka. Své jméno… své jméno jsem zapomněla.“ |
-| Kdo vás tu zavřel? | *Striga neodpoví a ukáže drápem na prkno.* |
+| Kdo vás tu zavřel? | „Můj muž zamkl dveře. Můj muž plakal.“ |
 | Jste vévodkyně? | *Striga se podívá na své drápy.* „Vévodkyně měla hezké ruce.“ |
-| Kdo vám to udělal? Znáte doktora? | *Striga zmlkne, schová se ke zdi a položí si dráp na ústa.* |
+| Kdo vám to udělal? Znáte doktora? | *Striga zmlkne, přikrčí se a položí si dráp na ústa.* |
 | Co víte o služce? | „Ta služka mi chtěla otevřít dveře.“ |
 | Pustíme vás ven? | „Ne. Já mám hlad.“ |
 | Vaše dcera je nahoře | „V noci svou holčičku slyším.“ |
@@ -172,12 +188,13 @@ Všechny odpovědi v tabulce jsou nové **[N5]**.
 
 ## Bezpečí
 
-- **Schody** mají při příchodu i odchodu hráčů rozsvíceno, zábradlí a svítící pásku. Lekačka přijde až na rovné zemi.
+- **Schody** mají při příchodu i odchodu hráčů rozsvíceno, zábradlí a svítící pásku. Světlo na schodech ovládá průvodce, během hry světlo jen ztlumí a nikdy úplně nezhasne. Lekačka přijde až na rovné zemi.
 - **Cesta ven:** striga nikdy nestojí mezi hráči a schody. Dveře nahoře zůstanou otevřené a průvodce stojí u dveří.
 - **Odstup:** striga se hráčů nedotýká a drží se dva metry od hráčů. Drápy jsou z pěny nebo z měkkého plastu.
 - **Kostičky** jsou vyvařené, vybělené a usušené, nebo plastové. Striga kostičky rozhází po zemi stranou od cesty ke schodům a nikdy kostičky nehází po hráčích.
-- **Teplo:** herečka má pod kostýmem teplé oblečení a mezi skupinami odpočívá na židli s dekou a termoskou.
-- **Plachta** je z tenké látky, přes kterou se dobře dýchá, a nesahá herečce pod nohy.
+- **Teplo:** herečka má pod kostýmem teplé oblečení a mezi skupinami odpočívá ve skladu uhlí na židli s dekou a termoskou.
+- **Sklad uhlí** je vyklizený a zametený, aby herečka neklopýtla a nedýchala uhelný prach. Podlaha v průchodu do kotelny je volná.
+- **Kotel** a horké trubky v kotelně jsou zakryté nebo studené a kostičky se skládají stranou od kotle.
 - **Pozor na stop slovo:** v lékařském záznamu z podkladů je „zvýšená citlivost na **světlo**“. Hráč, který záznam přečte nahlas, by omylem zastavil hru. Než se záznam vytiskne, je potřeba to slovo nahradit, třeba „zvýšená citlivost na jas“. Do té doby platí každé „světlo“ jako stop slovo.
 
 ## Mezi skupinami
@@ -189,18 +206,18 @@ Striga ze sklepa neodchází ani mezi skupinami. V areálu jsou vždy dvě skupi
 - [ ] Herečka rozebere obrazec, spočítá kostičky a dá kostičky na hromádku.
 - [ ] Herečka vrátí na místo prkno a lékařský záznam.
 - [ ] Herečka zkontroluje drápy a baterku.
-- [ ] Průvodce vyzkouší reproduktor a lampu.
-- [ ] Herečka si sedne pod plachtu, až průvodce shora ohlásí další skupinu.
+- [ ] Průvodce vyzkouší světlo na schodech.
+- [ ] Herečka se schová ve skladu uhlí, až průvodce shora ohlásí další skupinu.
 
 ## Neschválené návrhy
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Lampu ztlumí a reproduktor se škrábáním ovládá průvodce, protože průvodce shora vidí, kdy jsou všichni hráči ze schodů. | Lampu i reproduktor ovládá striga ovladačem pod plachtou. |
-| [N2] | Hotový obrazec je na strize vidět: striga couvne ke zdi a už se k hráčům nepřiblíží. | Striga po dokončení obrazce chodí dál, jen přestane škrábat. |
-| [N3] | Striga vydá klíč, až když je uhodnutá hádanka i hotový obrazec, takže hráči kostičky nepřeskočí. | Striga vydá klíč hned za správnou odpověď. |
-| [N4] | Striga na nenalezené stopy zaťuká drápem. | Stopy leží na očích a striga si jich nevšímá. |
+| [N1] | Striga škrábe naživo ze skladu uhlí, takže není potřeba reproduktor na škrábání. | Škrábání pouští průvodce z reproduktoru ve skladu uhlí. |
 | [N5] | Odpovědi v tabulce otázek. | Striga na všechno odpoví „Tik ťak, tik ťak“ nebo si brouká. |
+| [N6] | Když je obrazec hotový dřív než hádanka, striga hádanku zopakuje ze skladu uhlí a po správné odpovědi vysune klíč z průchodu. | Striga se po dokončení obrazce jen stáhne do průchodu a do skladu uhlí se schová, až vydá klíč. |
+
+**Rozhodnuto Michalem 30. 12. 2026:** světlo na schodech ovládá průvodce, striga se schovává ve skladu uhlí a po dokončení obrazce se tam vrací, klíč striga vydá jen za hádanku a na přehlédnuté stopy striga neupozorňuje.
 
 Neschválené jsou i věty označené **(scénář)**, ve scénáři jsou vedené jako návrh. Tři z nich jsou tu upravené, aby bylo jasné, o kom striga mluví:
 
