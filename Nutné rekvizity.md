@@ -48,12 +48,17 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Kresba služky s nápisem „Viděli jsme ji u okna, když dítě přestalo dýchat“
 - [ ] Černé kočičí chlupy (umělá kožešina)
 - [ ] Několik křížů, jeden s vážkou
+- [ ] Na ostatní kříže jiné obrázky bez křídel, třeba ryba, had a klas **[N]**
+- [ ] Háčky nebo hřebíky na zeď ve vchodu na pověšení křížů **[N]**
 - [ ] Tmavý závěs do průchodu mezi vchodem a předsíní, aby klec nebyla vidět předem **[N]**
 - [ ] Druhý tmavý závěs do chodbičky za katovnou, aby nebyl vidět východ na zahradu **[N]**
 - [ ] Klec pro vesničana s mříží místo dveří, podložka a voda
 - [ ] Západka na mříž, kterou jde zevnitř hned otevřít a která vydrží náraz **[N]**
 - [ ] Lucerna
 - [ ] Prázdná lahvička od sirupu se znakem alchymisty **[N]**
+- [ ] Stolička pro Adél, scéna se hraje celý večer
+- [ ] Plátěný uzlík na kočičí chlupy
+- [ ] Vytištěný tahák pro manžele, zvenku nadepsaný jako prosebný list vévodovi
 
 ## 2. Vévoda
 
@@ -203,4 +208,5 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Přízrak a striga: potrhané šaty, líčení
 - [ ] Služka: znak vážky i znak covenu
 - [ ] Dva pohunci: tmavé haleny nebo pláště, kukly nebo kapuce **[N]**
+- [ ] Manželé: prosté venkovské oblečení, šátek pro Adél **[N]**
 - [ ] Kuchařka a kuchtička: zástěry
