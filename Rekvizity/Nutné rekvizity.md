@@ -20,7 +20,7 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 - [ ] Svíčky na baterky, náhradní baterie
 - [ ] Vysílačky nebo telefony pro dva průvodce **[N]**
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
-- [ ] Znak covenu na dveře ven, nad vchod do stanu a na kostýmy milenky, vězeňkyně a služky
+- [ ] Vytisknout [znak covenu](znak-covenu.md), lunici: velké díly na dveře a stan, šablonu na kůži. Kam přesně patří, je u zastávek 8, 9, 11 a u kostýmů
 
 ## Nápovědy v přízemí
 
@@ -176,6 +176,8 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Seznam členek covenu
 - [ ] Kozí nebo beraní hlava jako dekorace a látka přes ni
 - [ ] UV líčení a UV světlo k zrcadlu **[N]**
+- [ ] Zjednodušený znak covenu na kůži milenky, podle šablony
+- [ ] Zjednodušený znak covenu z odporového drátu do nápisu „Podle (znak) poznáš čarodějnici“ za obraz
 
 ## 9. Mučírna
 
@@ -187,6 +189,8 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Účet za tři těla
 - [ ] Záznam výslechu služky
 - [ ] Výpověď vězeňkyně
+- [ ] Zjednodušený znak covenu na kůži vězeňkyně, podle šablony
+- [ ] Plný znak covenu na dveře na zahradu, 54 cm široký, za závěs
 
 ## 10. Vesničan
 
@@ -195,6 +199,7 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 ## 11. Temný les
 
 - [ ] Stan, kotvení a zelené světlo
+- [ ] Zjednodušený znak covenu nad vchod do stanu, 54 cm široký, proti vlhku zalaminovaný nebo namalovaný na látku
 - [ ] Tunel z větví, umělých rukou a sítě s pavučinami
 - [ ] Vodicí lano, karabiny a opasky pro hráče
 - [ ] Umělí pavouci a kostry
@@ -227,7 +232,9 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Soudce: talár
 - [ ] Kat: kukla nebo kapuce, zástěra
 - [ ] Přízrak a striga: potrhané šaty, líčení
-- [ ] Služka: znak vážky i znak covenu
+- [ ] Služka: znak vážky i zjednodušený znak covenu na kůži, vedle sebe pod rukávem
+- [ ] Milenka a vězeňkyně: zjednodušený znak covenu na kůži
+- [ ] Barva na obličej a tělo na znaky na kůži, tenký štětec a odličovač
 - [ ] Dva pohunci: tmavé haleny nebo pláště, kukly nebo kapuce **[N]**
 - [ ] Manželé: prosté venkovské oblečení, šátek pro Adél **[N]**
 - [ ] Alchymista: dlouhý plášť nebo zástěra, brýle **[N]**
