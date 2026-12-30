@@ -5,5 +5,6 @@
 **Pozor, repozitář prozrazuje celý děj. Hráčům ho neukazujte.**
 
 - [Scénář po místnostech](scenar.md): průběh, repliky, lekačky, atmosféra, bezpečí a seznam rekvizit
+- [Alchymistův deník](denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](denik-alchymisty.pdf)
 
 Co je ve scénáři označené slovem „Návrh“, ještě není schválené.
