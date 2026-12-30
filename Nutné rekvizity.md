@@ -24,7 +24,7 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 
 ## Nápovědy v přízemí
 
-- [ ] Stolek a židle pro herce s nápovědami
+- [ ] Stolek a židle pro herce s nápovědami, na levý konec chodby v přízemí
 - [ ] Vysílačka nebo telefon pro herce s nápovědami, kvůli lesu a soudu **[N]**
 - [ ] Trvalé světlo na schody mezi patry
 - [ ] Kartičky s nápovědami ve třech stupních **[N]**
@@ -118,6 +118,7 @@ Každá skupina potřebuje vlastní sadu.
 
 ## 7. Sklep
 
+- [ ] Pěna a výstražná páska na nízký strop u vstupu pod schody **[N]**
 - [ ] Bedna s vínem, zámeček s ptáčky a klíč
 - [ ] Lahev „vína“ s hroznovým džusem **[S]**
 - [ ] Vyvařené a vysušené kuřecí kostičky na skládačku, nebo plastové

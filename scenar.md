@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:36
+Stav k 30. 12. 2026, 19:38
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -87,7 +87,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 
 ## Plánek přízemí
 
-Hráči vstoupí shora do vchodu a projdou do předsíně, kde stojí klec s vesničanem. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Schody do patra jsou mezi chodbou a předsíní. Vpravo je chodbička s WC a komorou a z ní se odchází na zahradu, kde je les i soud.
+Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana a míří do předsíně. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Vpravo je chodbička s WC a komorou a z ní se odchází na zahradu, kde je les i soud.
 
 **Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, zahrada s lesem a soudem.
 
@@ -99,13 +99,13 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde stojí klec s ves
 - **Vesničan po mučírně:** klec je hned naproti dveřím katovny, takže druhé setkání vyjde samo cestou ven.
 - **Na zahradě je vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
 - **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
+- **Nápověda na konci chodby** neleží nikomu v cestě, společný je jen kousek chodby u schodů. Potkat se tam může jen druhá skupina, která jde z patra pro nápovědu, s první, která odchází od milenky. Průvodce v patře se proto nejdřív ozve a počká, dokud první skupina není v mučírně nebo nezůstává u milenky za zavřenými dveřmi.
+- **Nápověda potichu:** dveře do kuchyně i k milence jsou hned vedle. Herec proto podá kartičku s nápovědou a nahlas mluví co nejméně. Oboje dveře jsou zavřené a milence hraje gramofon.
+- **Vstup do sklepa pod schody:** dveře jsou zavřené, dokud do sklepa nejde skupina s průvodcem. Nízký strop nad schodištěm označte a obalte pěnou.
 
 **Zatím není jasné**
 
 - Kudy se jde z předsíně do chodbičky k zahradě. Na plánku je mezi nimi plná zeď.
-- Kde přesně je mříž.
-- Kde je vchod do sklepa.
-- Kde sedí herec s nápovědou. Lepší je chodba než předsíň, protože předsíní procházejí obě skupiny.
 
 ## Nápovědy v přízemí
 
@@ -113,7 +113,7 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 
 **Návrh, jak to má běžet**
 
-- **Místo:** herec zůstává na svém místě celou hru. Prsten se hledá nahoře u vévody, takže se s nápovědou nekříží.
+- **Místo:** levý konec chodby v přízemí, mezi kuchyní a obývacím pokojem. Herec tam zůstává celou hru. Prsten se hledá nahoře u vévody, takže se s nápovědou nekříží.
 - **Kdo napovídá:** nabízí se Tom, protože podle podkladů napovídá ke sklepu.
 - **Jedna skupina najednou:** rozsvícená lucerna znamená obsazeno. Druhý průvodce se před příchodem ozve a případně počká se skupinou v místnosti.
 - **Schody:** z patra je to k nápovědě dál. Na schodech je vždy jen jedna skupina, svítí se tam a nikdo tam hráče neleká. Průvodci si průchod hlásí předem, hlavně když je druhá skupina u brány, v kuchyni nebo jde do sklepa.
