@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:38
+Stav k 30. 12. 2026, 19:40
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -87,7 +87,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 
 ## Plánek přízemí
 
-Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana a míří do předsíně. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Vpravo je chodbička s WC a komorou a z ní se odchází na zahradu, kde je les i soud.
+Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Vpravo je chodbička s WC a komorou a z ní se odchází na zahradu, kde je les i soud.
 
 **Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, zahrada s lesem a soudem.
 
@@ -156,7 +156,7 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 
 **Atmosféra:** jedna lucerna, vítr z reproduktoru, tichá ukolébavka, kterou si Adél brouká. Stejnou melodii později uslyší ve sklepě.
 
-**Bezpečí:** klec stojí pevně, dvířka se zevnitř otevřou zatlačením a Jarda má uvnitř podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
+**Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Drží ji západka, kterou Jarda zevnitř kdykoli otevře, ale která se nepovolí, když se na mříž vrhne. Uvnitř má podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
 
 ## 2. Vévoda Perington (Milan)
 
