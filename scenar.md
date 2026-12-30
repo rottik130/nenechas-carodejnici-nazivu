@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 20:08
+Stav k 30. 12. 2026, 20:20
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -511,7 +511,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | --- | --- |
 | Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
 | Spálí artefakt někoho nevinného | Vzplane kříž, ozve se smích. „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ |
-| Spálí mašli nebo panenku, **Návrh** | Smích lesní čarodějnice se zlomí v křik. Pak se z reproduktoru ozve pískaná ukolébavka a nahraný hlas alchymisty: „Děkuji, pánové. Už se nemusím dělit.“ Coven padl, dívka zachráněná není. |
+| Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
 
 **Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce nechá pár vteřin ticha, než začne mluvit. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
@@ -522,7 +522,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | --- | --- | --- |
 | 12-odsouzena-sluzka (0:12) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
 | 12-spaleny-nevinny (0:07) | Jen ďábelský smích stařeny, stejný jako u odsouzené služky | Až smích dozní |
-| 3\_spalili\_masli\_nebo\_panenku (0:50) | Smích čarodějnice přejde v 0:05 v křik, od 0:14 pískání, v 0:32 věta alchymisty, v 0:44 rána | Nemluví |
+| 12-spalena-masle-nebo-panenka (0:15) | Smích stařeny, v 0:03 přejde v bolestivý skřek, od 0:07 děkuje alchymista | Nemluví |
 | Spálený alchymista, bez nahrávky | Nic, jen ticho | Hned, poděkuje naživo |
 
 **Bezpečí u ohně**
@@ -568,7 +568,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
 - [ ] Dvě sady sedmi artefaktů a pro každou skupinu sedm papírových kartiček s pečetí k pálení
-- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik, pískání a věta alchymisty k soudu
+- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
 

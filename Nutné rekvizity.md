@@ -192,7 +192,7 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Kovový koš nebo ohniště, jen pokud bude u soudu skutečný oheň
 - [ ] Hasicí přístroj a kbelík vody
 - [ ] Reproduktor k Michalovu telefonu, na zahradu, tedy na baterii
-- [ ] Nahrávky ze složky Zvuky stažené v telefonu: odsouzená služka a spálený nevinný (dobrý konec je bez zvuku)
+- [ ] Nahrávky ze složky Zvuky stažené v telefonu: odsouzená služka, spálený nevinný a spálená mašle nebo panenka (dobrý konec je bez zvuku)
 
 ## Kostýmy
 
