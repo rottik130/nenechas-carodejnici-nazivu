@@ -40,7 +40,7 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 **7. Další tmy (Ela se blíží):** Ve tmě jde Ela o krok blíž k hráčům, za světla Ela uskočí do šatny. Ela má od hráčů vždy aspoň metr. Jednou Ela zašeptá: „Voníš jako naše kuchařka.“
 
-*Ela střídá asi půl minuty světla a nejvýš osm sekund tmy, dokud hráči nemají obkreslených všech sedm cípů. Když hráči nekreslí, Ela řekne: „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“ [N1] Vážka dceru chrání, a proto vadí strize, která se v dceři probouzí. Ela hráčům význam vážky neřekne.*
+*Ela střídá asi půl minuty světla a nejvýš osm sekund tmy, dokud hráči nemají obkreslených všech sedm cípů. Když hráči nekreslí, Ela řekne: „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“ [N1] Vážka dceru chrání, a proto vadí strize, která se v dceři probouzí. Ela hráčům neřekne, co vážka znamená ani že je to znak služky.*
 
 **8. Poslední tma (Ela padá):** Ela trhne nohou a provaz povolí. Ela rozsvítí a stojí metr od hráčů. „Pomozte mi.“
 
@@ -134,7 +134,7 @@ Hráčům Ela tyhle osoby neprozradí. Hráči si alchymistu mají spojit se zna
 
 ## 4. Postel a znak
 
-**Co je pod postelí:** na podlaze svítí vážka. Je to ochranný znak, který má dceru chránit. Hráči vážku znají z kříže u brány a z komody v komoře. Vážka má sedm cípů a hráči ji budou znovu kreslit u soudu, proto Ela počká, až hráči obkreslí všech sedm.
+**Co je pod postelí:** na podlaze svítí vážka. Vážka je osobní znak služky a pod postelí má dceru chránit. Ela hráčům neřekne, že vážka patří služce. Hráči vážku znají z kříže u brány a z komody v komoře. Vážka má sedm cípů a hráči ji budou znovu kreslit u soudu, proto Ela počká, až hráči obkreslí všech sedm.
 
 **[N1] Proč Ela chce vážku pryč:** vážka chrání dceru, a proto vadí strize, která se v dceři probouzí. Když Ela řekne „Ať už ten znak není pode mnou“, mluví z ní striga. Ela na vážku nikdy nešlápne a ve tmě ji obchází. Ela hráčům neřekne, co vážka znamená ani že dceru chrání.
 
@@ -232,7 +232,7 @@ Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dá
 
 - Že se dcera mění ve strigu. Hráčům to má dojít samo.
 - Že je ve sklepě matka dcery.
-- Že vážka dceru chrání. Význam vážky si mají hráči spojit sami.
+- Že vážka patří služce a dceru chrání. Význam vážky si mají hráči spojit sami.
 - Že „on“ a „ten, co chodí v noci“ je alchymista. Slova „doktor“ a „alchymista“ Ela neříká.
 - Slovo „světlo“ Ela ve scéně neříká, je to stop slovo. Ela říká „svíce“ nebo „lampa“.
 
