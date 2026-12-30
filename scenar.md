@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:44
+Stav k 30. 12. 2026, 22:45
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -446,7 +446,7 @@ Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou ve
 | Voršila | vrána | čarodějnice z lesa | „Tam,“ |
 | Rozálie | had | milenka | „kde kořeny“ |
 | Dorota | můra | vězeňkyně | „objímají“ |
-| Sibyla | srp | neznámá členka | „mrtvé“ |
+| Sibyla | pavouk | neznámá členka | „mrtvé“ |
 | ~~Johana~~ | vážka | služka | „Odešla. Nejsem jedna z vás.“ |
 
 Pověste k nim ještě tři až čtyři falešné panenky se symboly, které v seznamu nejsou.
