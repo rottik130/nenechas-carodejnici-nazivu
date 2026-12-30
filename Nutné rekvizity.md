@@ -22,6 +22,12 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Znak covenu na dveře ven, nad vchod do stanu a na kostýmy milenky, vězeňkyně a služky
 
+## Nápovědy na chodbě
+
+- [ ] Stolek nebo koutek pro nápovědy, jinde než zástěna s komodou a prstenem
+- [ ] Kartičky s nápovědami ve třech stupních **[N]**
+- [ ] Lucerna, která svítí, když je místo obsazené **[N]**
+
 ## Sedm artefaktů pro soud
 
 Každá skupina potřebuje vlastní sadu.
