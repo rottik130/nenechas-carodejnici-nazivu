@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:06
+Stav k 30. 12. 2026, 22:09
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -515,7 +515,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soud začíná.
 2. Hráči musí nakreslit znak zpod postele, který má sedm cípů, a do každého cípu položit jeden ze sedmi artefaktů (rozhodnuto).
-3. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
+3. **Schváleno, podle situace:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
 4. Než se hráči rozhodnou, soudce jim vždy položí svou otázku (schváleno, celé znění je v Replikách). Potom hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
 
 **Konce**
@@ -527,7 +527,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
 
-**Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce nechá pár vteřin ticha, než začne mluvit. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
+**Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce dál reaguje podle situace. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
 
 ### Instrukce pro herce
 
@@ -572,6 +572,9 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 **Návrh**
 
 - Soudce na každý důkaz: „To mohl napsat kdokoli. I vy.“
+
+**Schváleno, zazní podle situace**
+
 - Služka: „Ano, byla jsem jednou z nich. Proto vím, jak se to dělá. A proto vím, kdo to dělá teď.“
 - Služka neprozradí jméno: „Kdybych ho řekla, spálíte mě i za křivé svědectví.“
 
