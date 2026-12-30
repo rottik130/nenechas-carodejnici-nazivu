@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:09
+Stav k 30. 12. 2026, 22:15
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -507,7 +507,7 @@ Jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem
 
 Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysílačkou nebo telefonem. První stupeň, **schváleno**: „Co mají seznam a panenky společného?“
 
-## 12. Soud (Michal, Anička, pohunci)
+## 12. Soud (Michal, Anička, pohunci, lynčující dav)
 
 ### Co se stane
 
@@ -527,7 +527,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
 
-**Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce dál reaguje podle situace. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
+**Dobrý konec je bez nahrávky (rozhodnuto).** Artefakt alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce dál reaguje podle situace. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
 
 ### Instrukce pro herce
 
@@ -537,7 +537,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Hráči jdou z lesa kolem kůlny. Ve škvírách je vidět slabé teplé světlo a služka si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
 - Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a vysílačku a oba pohunci stojí hned přede dveřmi, takže ji pořád slyší.
 - Uvnitř má židli, deku, teplé oblečení pod kostýmem, termosku a ohřívací polštářky. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
-- Skutečný oheň u soudu, pokud bude, hoří daleko od kůlny.
+- Skutečný oheň u soudu hoří daleko od kůlny.
 - Mezi skupinami se Anička vrací do kůlny, až když je zahrada prázdná.
 
 **Jak služku táhnout, návrh.** Má to vypadat hrubě, ale tempo určuje Anička a jde celou dobu po vlastních.
@@ -549,7 +549,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Cesta od kůlny k soudu je rovná, bez kamenů a kabelů a osvětlená. Hráči stojí alespoň dva metry stranou.
 - Když Anička dvakrát stiskne pohunkovi ruku, oba hned zastaví. Stop slovo platí i tady. Před hrou to jednou projděte pomalu a za světla.
 
-**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy kartička spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná.
+**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy artefakt spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná.
 
 | Nahrávka | Co zazní | Kdy mluví služka |
 | --- | --- | --- |
@@ -560,10 +560,10 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 **Bezpečí u ohně**
 
-- Artefakty se doopravdy nepálí. Svítící kámen je plast nebo chemie, lahvička může prasknout a mašle vzplane naráz. Hráči hodí do ohně papírovou kartičku s pečetí daného artefaktu.
+- Artefakty se opravdu pálí (rozhodnuto). Hráči hodí do ohně ten, který vybrali. Žádný artefakt proto nesmí být z plastu ani z uzavřeného skla. Návrh provedení je v Nutných rekvizitách.
 - Upálení služky se jen naznačí: zhasne se, ozve se praskání a rozsvítí se oranžové světlo. Anička je v tu chvíli už stranou.
-- „Vzplanutí“ kříže zvládne LED pásek s efektem plamene. Pokud chcete skutečný oheň, pak jen venku, v ohništi nebo kovovém koši, alespoň tři metry od lidí a kostýmů a daleko od stanu.
-- Nic se nepolévá lihem ani benzinem. Kdo stojí s hasicím přístrojem, nemá jinou roli, a vedle něj je kbelík vody.
+- Hořící kříž je skutečný, hotový a vyzkoušený z minulé únikovky (rozhodnuto). Artefakty se pálí jen venku, v ohništi nebo kovovém koši, alespoň tři metry od lidí a kostýmů a daleko od stanu.
+- Nic se nepolévá lihem ani benzinem. Na oheň dohlíží profesionální hasič, který u soudu zároveň hraje (rozhodnuto). Bude to pohunek, nebo součást lynčujícího davu, a v obou případech stojí u ohně. Hasicí přístroj a kbelík vody má pořád na dosah, zapaluje se, až když je u ohně, a dokud hoří, neodchází od něj. Když je potřeba zasáhnout, přestane hrát.
 
 ### Repliky
 

@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 22:09
+Stav k 30. 12. 2026, 22:15
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -28,7 +28,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 - **Tma:** podlaha je v tmavých místnostech prázdná, rohy obalené a schody označené svítící páskou. V každé je herec nebo technik s baterkou v ruce.
 - **Blikání:** světlo zhasíná a rozsvěcí se nejvýš jednou za tři sekundy, nikdy jako stroboskop.
 - **Dveře:** nikdo není opravdu zamčený. Klec, pokoj dcery i sklep jdou zevnitř otevřít jedním pohybem.
-- **Oheň:** uvnitř jen svíčky na baterky. Otevřený oheň smí být pouze venku u soudu, pokud vůbec.
+- **Oheň:** uvnitř jen svíčky na baterky. Otevřený oheň je pouze venku u soudu a dohlíží na něj profesionální hasič, který tam zároveň hraje (rozhodnuto).
 - **Lekačka u schodů:** nikdy. Hráč se smí leknout, až když stojí na rovné zemi.
 
 **Jak dávkovat strach.** Po každé silné lekačce následuje klidnější scéna, jinak si hráči zvyknou. Vrcholy jsou čtyři: dcera, přízrak, sklep a les. Kuchyně a začátek u milenky jsou schválně teplé a vtipné, protože po nich sklep a rituál zapůsobí víc.
@@ -149,7 +149,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Cedulka s číslem dodávky na kůstku a stejné číslo na účet kata
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
-- [ ] Dvě sady sedmi artefaktů a pro každou skupinu sedm papírových kartiček s pečetí k pálení
+- [ ] Sada sedmi spalitelných artefaktů pro každou skupinu, provedení je v Nutných rekvizitách
 - [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
@@ -158,7 +158,8 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Je lesní čarodějnice matkou milenky?
 - [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
-- [ ] Soud je venku na zahradě. Bude tam skutečný oheň, nebo jen světelný efekt?
+- [ ] Hraje hasič u soudu pohunka, nebo součást lynčujícího davu?
+- [ ] Lynčující dav u soudu je nový. Kdo v něm je a co dělá?
 - [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
 - [ ] Kdo bude ve sklepě ovládat zvuk škrábání?
 - [ ] Je znakem covenu vážka? A proč ji služka používá jako protikletbu? Michal to probere s kolegy, texty kolem vážky se do té doby nemění.
