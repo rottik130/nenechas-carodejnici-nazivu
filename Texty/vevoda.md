@@ -44,7 +44,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Hráči si prsten nechají. Ty vstaneš.*
 
-**9. Odchod:** Pokoj dcery je naproti a zamčený. „Zámek se otevírá slovem. Už ho znáte. Já ho nahlas neřeknu.“ Nápověda: „Totéž slovo, které vám vydalo prsten.“
+**9. Odchod:** Pokoj dcery je naproti a zamčený. „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Nápověda: „Totéž slovo, které vám vydalo prsten.“
 
 *Hráči jdou ke dveřím. Zastav je ještě jednou větou.*
 
@@ -190,7 +190,7 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 
 *Kód na dveřích je slovo STRIGA. Nahlas ho neříkej:*
 
-> Zámek se otevírá slovem. Už ho znáte. Já ho nahlas neřeknu.
+> Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.
 
 *Když si nevzpomenou:*
 
