@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [12-odsouzena-sluzka.mp3](12-odsouzena-sluzka.mp3) (0:12) | U soudu, když hráči odsoudí služku | Ďábelský smích a po něm „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ |
 | [12-spaleny-nevinny.mp3](12-spaleny-nevinny.mp3) (0:07) | U soudu, když hráči spálí artefakt někoho nevinného | Jen ďábelský smích, stejný jako v předchozí nahrávce |
-| [12-spalena-masle-nebo-panenka.mp3](12-spalena-masle-nebo-panenka.mp3) (0:15) | U soudu, když hráči spálí mašli milenky nebo panenku z lesa | Smích se změní v bolestivý skřek a alchymista řekne: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí.“ |
+| [12-spalena-masle-nebo-panenka.mp3](12-spalena-masle-nebo-panenka.mp3) (0:17) | U soudu, když hráči spálí mašli milenky nebo panenku z lesa | Smích se změní v bolestivý skřek a alchymista řekne: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ |
 
 Když hráči spálí artefakt alchymisty, nepouští se nic.
 

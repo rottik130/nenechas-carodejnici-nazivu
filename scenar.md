@@ -511,7 +511,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | --- | --- |
 | Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
 | Spálí artefakt někoho nevinného | Vzplane kříž, ozve se smích. „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ |
-| Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí.“ Coven padl, dívka zachráněná není. |
+| Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
 
 **Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce nechá pár vteřin ticha, než začne mluvit. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
@@ -522,7 +522,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | --- | --- | --- |
 | 12-odsouzena-sluzka (0:12) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
 | 12-spaleny-nevinny (0:07) | Jen ďábelský smích stařeny, stejný jako u odsouzené služky | Až smích dozní |
-| 12-spalena-masle-nebo-panenka (0:15) | Smích stařeny, v 0:03 přejde v bolestivý skřek, od 0:07 děkuje alchymista | Nemluví |
+| 12-spalena-masle-nebo-panenka (0:17) | Smích stařeny, v 0:03 přejde v bolestivý skřek, od 0:07 děkuje alchymista | Nemluví |
 | Spálený alchymista, bez nahrávky | Nic, jen ticho | Hned, poděkuje naživo |
 
 **Bezpečí u ohně**
