@@ -1,6 +1,6 @@
 # Alchymistův deník
 
-Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dvě minuty. Verze k tisku je v souboru `denik-alchymisty.pdf`.
+Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dvě minuty. Verze k tisku je v souboru `04-denik-alchymisty.pdf`.
 
 **Pozor, prozrazuje děj.**
 
