@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:23
+Stav k 30. 12. 2026, 22:28
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -112,9 +112,9 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 
 1. Dcera leží v posteli, vnímá je a mluví normálně. Za kotník je přivázaná provazem.
 2. Upadne do transu a šeptá. Schváleno: třikrát pomalu přejede nehty po rámu postele.
-3. Světla zhasnou, pod postelí se rozsvítí znak a nastane úplné ticho. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
+3. Světla zhasnou, pod postelí se rozsvítí vážka, ochranný znak (rozhodnuto), a nastane úplné ticho. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
 4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
-5. Hráči odsunou postel a obkreslují znak z podlahy. Za tmy se dcera blíží, za světla uskočí.
+5. Hráči odsunou postel a obkreslují vážku z podlahy. Za tmy se dcera blíží, za světla uskočí.
 6. **Schváleno:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
 7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Na stole je lékařský záznam se znakem alchymisty.
 
@@ -514,7 +514,7 @@ Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysíl
 Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
 
 1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soud začíná.
-2. Hráči musí nakreslit znak zpod postele, který má sedm cípů, a do každého cípu položit jeden ze sedmi artefaktů (rozhodnuto).
+2. Hráči musí nakreslit znak zpod postele, tedy ochrannou vážku se sedmi konci, a na každý konec položit jeden ze sedmi artefaktů (rozhodnuto).
 3. **Schváleno, podle situace:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
 4. Než se hráči rozhodnou, soudce jim vždy položí svou otázku (schváleno, celé znění je v Replikách). Potom hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
 
