@@ -7,6 +7,7 @@
 - [Scénář po místnostech](scenar.md): průběh, repliky, lekačky, atmosféra, bezpečí a seznam rekvizit
 - [Alchymistův deník](04-denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](04-denik-alchymisty.pdf)
 - [Text pro vévodu](Texty/02-vevoda.md): repliky a pokyny pro zastávku 2 od příchodu po odchod hráčů
+- [Zvací dopis](zvaci-dopis.pdf): pozvánka pro hráče k tisku nebo rozeslání, posílejte jim soubor, ne odkaz sem
 - [Nutné rekvizity](Nutn%C3%A9%20rekvizity.md): co sehnat, vyrobit a vytisknout, po místnostech
 
 Číslo na začátku názvu souboru je číslo místnosti ze scénáře. Soubory bez čísla se týkají celé hry.
