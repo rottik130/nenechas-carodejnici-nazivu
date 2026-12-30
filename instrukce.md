@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 22:28
+Stav k 30. 12. 2026, 22:34
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -163,4 +163,4 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Kdo u soudu pustí řev strigy z reproduktoru u domu? Uslyší ho i druhá skupina, která čeká v domě.
 - [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
 - [ ] Kdo bude ve sklepě ovládat zvuk škrábání?
-- [ ] Proč vážka chrání a proč ji služka používá jako protikletbu? Rozhodnuto je, že vážka je ochranný znak, svítí pod postelí dcery a není to znak covenu. Michal to probere s kolegy, ostatní texty kolem vážky se do té doby nemění.
+- [ ] Proč vážka chrání? Rozhodnuto je, že vážka je osobní znak služky a ochranný znak pod postelí dcery, ne znak covenu. Návrh: služka chrání dceru vlastním znakem, a když služka zemře, ochrana padne. Michal to probere s kolegy.

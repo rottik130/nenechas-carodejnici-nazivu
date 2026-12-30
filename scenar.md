@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:28
+Stav k 30. 12. 2026, 22:34
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -19,7 +19,7 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí.
 10. Přijíždějí hráči.
 
-**Návrh: vážka je stopa služky.** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Vysvětlení může být jedno: vážka byla osobní znak vévodkyně a služka ho od ní dostala. Kde je vážka, tam někdo pomáhal. Hráči to pochopí až u soudu, když ji uvidí na obviněné.
+**Vážka je osobní znak služky (rozhodnuto).** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Pod postelí dcery slouží jako ochranný znak (rozhodnuto). **Návrh:** kde je vážka, tam služka pomáhala. Dceru chrání svým vlastním znakem, a když služka zemře, ochrana padne. Hráči to pochopí až u soudu, když vážku uvidí na obviněné.
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 
