@@ -4,7 +4,7 @@
 
 **Pozor, repozitář prozrazuje celý děj. Hráčům ho neukazujte.**
 
-- [Scénář po místnostech](scenar.md): co se na zámku opravdu stalo a jednotlivé místnosti, u místností s hotovým textem pro herce jen shrnutí a odkaz
+- [Scénář po místnostech](scenar.md): co se na zámku opravdu stalo a jednotlivé místnosti. Každá místnost má oddíly Co se stane, Instrukce pro herce, Repliky, Atmosféra, Lekačka a Nápověda. Kde je hotový text pro herce, je místo replik odkaz
 - [Instrukce](instrukce.md): pravidla a bezpečí, plánky, pohyb dvou skupin, nápovědy, kněz, artefakty a co zbývá rozhodnout
 - [Alchymistův deník](04-denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](04-denik-alchymisty.pdf)
 - [Alchymistův protokol](04-protokol.md): krátká rekvizita pro zastávku 4, [verze k tisku](04-protokol.pdf)

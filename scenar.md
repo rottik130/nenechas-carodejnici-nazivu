@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 20:55
+Stav k 30. 12. 2026, 21:00
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -23,32 +23,128 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 
-Rodiče mrtvého dítěte přesvědčí hráče, že čarodějnice je služka. Hráči u nich vyberou kříž s vážkou, který je pustí dál.
+### Co se stane
 
-**Pro Adél a Tondu:** [text](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/01-manzele.md) a [tahák k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/01-manzele-tahak.pdf).
+Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim rodičů bude líto, tím lépe zafunguje zvrat.
 
-**Vesničan v kleci (Jarda)** vlastní text zatím nemá, proto jeho část zůstává tady.
+1. Adél drží mrtvé dítě a pláče. Tonda ji utěšuje a prosí hráče o spravedlnost, protože vévoda je odmítá přijmout.
+2. Ukážou kresbu služky a černé kočičí chlupy z parapetu.
+3. **Schváleno:** Tonda mimochodem zmíní sirup od doktora a ukáže prázdnou lahvičku s doktorovým znakem, kterou mají v dečce. Hráči tomu teď nemají přikládat váhu, vrátí se jim to v laboratoři.
+4. Hráči hledají mezi kříži ten s vážkou. Schváleno: kříže visí na zdi a nechali je tu ti, které vévoda odmítl. Na ostatních jsou obrázky bez křídel, třeba ryba, had a klas.
+5. Za dveřmi je v kleci vesničan a bez správného kříže je dál nepustí.
 
-- Za závěsem je v kleci vesničan a bez správného kříže hráče dál nepustí.
-- **Návrh**, vesničan u špatného kříže: „Tenhle nosí každej! Já chci ten, co má křídla!“
+### Instrukce pro herce
 
-**Lekačka:** vesničan mlčí schoulený pod dekou a vypadá jako hromada hadrů. Když se hráči přiblíží na dva metry, vrhne se na mříž.
+- Adél a Tonda se řídí svým textem a tahákem. Vesničan v kleci (Jarda) vlastní text zatím nemá.
+- Tonda větu o sirupu řekne jakoby nic a hned pokračuje prosbou.
+- Na melodii ukolébavky se musí domluvit Adél, alchymista a striga ve sklepě.
 
-**Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Drží ji západka, kterou Jarda zevnitř kdykoli otevře, ale která se nepovolí, když se na mříž vrhne. Uvnitř má podložku a vodu.
+**Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Drží ji západka, kterou Jarda zevnitř kdykoli otevře, ale která se nepovolí, když se na mříž vrhne. Uvnitř má podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
+
+### Repliky
+
+**Adél a Tonda:** repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/01-manzele.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/01-manzele-tahak.pdf).
+
+**Vesničan, návrh**
+
+- U špatného kříže: „Tenhle nosí každej! Já chci ten, co má křídla!“
+
+### Atmosféra
+
+Jedna lucerna, vítr z reproduktoru, tichá ukolébavka, kterou si Adél brouká (schváleno). Stejnou melodii si píská alchymista a hráči ji uslyší i ve sklepě, takže se na ní herci musí domluvit.
+
+### Lekačka
+
+Vesničan mlčí schoulený pod dekou a vypadá jako hromada hadrů. Když se hráči přiblíží na dva metry, vrhne se na mříž.
+
+### Nápověda
+
+Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči přes klec nedostanou. Stupně podle jejich textu:
+
+1. „Podívejte se na ty kříže zblízka. Každý je jiný.“
+2. „Jeden kříž jako by chtěl uletět.“
+3. „Hledejte kříž, který má křídla.“
+4. „Vážku, bratře. Hledejte kříž s vážkou.“
 
 ## 2. Vévoda Perington (Milan)
 
-Zlomený vévoda vypráví o mrtvé ženě a nemocné dceři a něco přitom tají. Hráči najdou slovo STRIGA a prsten vévodkyně a vévoda je pošle za dcerou.
+### Co se stane
 
-**Pro Milana:** [text](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/02-vevoda.md) a [tahák k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/02-vevoda-tahak.pdf).
+Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
+
+1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
+2. Zasteskne se mu po prstenu a jednoho hráče pošle do komory na chodbě.
+3. Hráč v komoře najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
+4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
+5. Slovo otevře hlavolam v komodě a v něm je prsten.
+6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
+7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
+
+### Instrukce pro herce
+
+- Milan se řídí svým textem a tahákem.
+- Vévoda mluví pomalu a zdvořile. Truhlu v šatně celou dobu sleduje od stolu.
+- Skutečnou nápovědu nedává, hráče jen postrčí větou z textu.
+
+**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého.
+
+### Repliky
+
+Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/02-vevoda.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/02-vevoda-tahak.pdf).
+
+### Atmosféra
+
+Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
+
+### Lekačka
+
+V truhle v komůrce je něco nechutného (z podkladů). Podle plánku to nejspíš je jeho šatna. Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když nepomohly ani vévodovy věty. První stupeň, **návrh**: „Co mají společného křídla a svitek?“
 
 ## 3. Dcera (Ela)
 
-Nemocná dívka upadne do transu a ve tmě se blíží k hráčům. Hráči obkreslí znak pod postelí, odnesou ampulku s krví a mají odejít s pocitem, že dívka je oběť.
+### Co se stane
 
-**Pro Elu:** [text](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/03-dcera.md) a [tahák k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/03-dcera-tahak.pdf).
+První velký strach večera. Hráči mají odejít s pocitem, že dívka je oběť, i když se jí bojí.
+
+1. Dcera leží v posteli, vnímá je a mluví normálně. Za kotník je přivázaná provazem.
+2. Upadne do transu a šeptá. Schváleno: třikrát pomalu přejede nehty po rámu postele.
+3. Světla zhasnou, pod postelí se rozsvítí znak a nastane úplné ticho. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
+4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
+5. Hráči odsunou postel a obkreslují znak z podlahy. Za tmy se dcera blíží, za světla uskočí.
+6. **Schváleno:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
+7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Na stole je lékařský záznam se znakem alchymisty.
+
+### Instrukce pro herce
+
+- Ela se řídí svým textem a tahákem.
+- Ela ovládá světlo sama a u posledního zhasnutí nechá provaz povolit jen jednou, jako závěr scény.
+- Ela se hráčů nedotýká a nestojí mezi nimi a dveřmi.
+
+**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Když je přivázaný k noze postele, potřebuje rezervu na její odsunutí. Fosforeskující znak se sám nenabije, před každou skupinou ho Ela nasvítí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš osm sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
+
+### Repliky
+
+Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/03-dcera.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/03-dcera-tahak.pdf).
+
+### Atmosféra
+
+Zatuchlá místnost, zakryté zrcadlo a pomalé kapání. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
+
+### Lekačka
+
+První dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb. Obojí je schválené: po třetím zhasnutí je postel prázdná, provaz vede za příčku do šatny a teprve po chvíli se odtamtud ozve dech. Ela stojí v průchodu.
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když hráče nenapadne odsunout postel, i když jim to Ela naznačila. První stupeň, **návrh**: „Co je pod postelí?“
 
 ## 4. Alchymista (Tanyny)
+
+### Co se stane
 
 Skutečný viník je zábavný, ochotný a trochu trapný. Hráči se mu mají smát, aby je u soudu zamrazilo.
 
@@ -60,26 +156,42 @@ Skutečný viník je zábavný, ochotný a trochu trapný. Hráči se mu mají s
 6. Hráči dostanou svítící kámen a název barvy, žlutou. Budou ji potřebovat v kuchyni.
 7. K nalezení je experimentální deník, dopis katovi a rozpracovaný protokol.
 
+### Instrukce pro herce
+
 **Návrh:** pitvaná kočka je černá a patřila služce. Kdo si vzpomene na chlupy z první scény, pochopí, že se nikdo v kočku neproměnil.
 
-**Repliky z podkladů**
+**Bezpečí:** místo fenolftaleinu použijte vývar z červeného zelí, který se s jedlou sodou nebo octem také přebarví a není škodlivý. Kočka je plyšová s náplní z vařených špaget a skalpel je z plastu. Nic v laboratoři se nepije.
+
+### Repliky
+
+**Z podkladů**
 
 - U ampulky s vážkou: „Tento vzorek jsem neodebíral já, ale tak co už, zkusíme to… ale tato krev se mi zdá nějaká zkažená.“
 - „To víte, ona tam taky chodila. Hrála si na lékaře. Víte, o kom mluvím. Ta služka.“
 
-**Repliky, návrh**
+**Návrh**
 
 - „Smrt je jen nedostatek trpělivosti.“
 - Při předání kamene: „Můj první úspěch. Nosím ho u sebe od prvního pokusu. Půjčuji, nedávám.“
 - Když se hráč zeptá na vévodkyni, poprvé přestane žertovat: „Vévodkyně byla uspokojivá.“
 
-**Lekačka:** kočka pod skalpelem škubne tlapkou, táhne se za ni vlascem. Přijde to ve chvíli, kdy se hráč konečně přestane ošklíbat.
+### Atmosféra
 
-**Atmosféra:** barevně podsvícené nádoby, bublání akvarijního motorku a veselé pískání. Píská ukolébavku z první scény.
+Barevně podsvícené nádoby, bublání akvarijního motorku a veselé pískání. Píská ukolébavku z první scény.
 
-**Bezpečí:** místo fenolftaleinu použijte vývar z červeného zelí, který se s jedlou sodou nebo octem také přebarví a není škodlivý. Kočka je plyšová s náplní z vařených špaget a skalpel je z plastu. Nic v laboratoři se nepije.
+### Lekačka
+
+Kočka pod skalpelem škubne tlapkou, táhne se za ni vlascem. Přijde to ve chvíli, kdy se hráč konečně přestane ošklíbat.
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když hodiny doběhly podruhé. První stupeň, **návrh**: „Popisuj tvar, ne barvu. Ve tmě barva není.“
+
+Než skupina odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
 ## 5. Přízrak ve skladu (Eliška)
+
+### Co se stane
 
 Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na tichu, ne na křiku.
 
@@ -88,21 +200,35 @@ Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na
 3. Přízrak něco shodí, zašeptá, případně se letmo dotkne ramene.
 4. Když hráč najde správnou lahvičku, přízrak zařve a hráč uteče zpátky k alchymistovi. Přízrak zůstává ve skladu.
 
+### Instrukce pro herce
+
 **Návrh:** přízrak má vlastní prosbu. Ten, kdo se ho na něco zeptá, dostane stopu, že ho zabila vévodkyně.
 
-**Repliky, návrh**
+**Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, dostane slabou svítící tyčinku a hra pokračuje.
+
+### Repliky
+
+**Návrh**
 
 - Šeptem: „To není tvoje.“
 - „Česala jsem jí vlasy. Každý večer. A pak měla hlad.“
 - „Ona není mrtvá. Já ano.“
 
-**Lekačka:** přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví a hlas se ozve podruhé, tentokrát těsně za ním.
+### Atmosféra
 
-**Atmosféra:** úplná tma, chlad z otevřeného okna, vůně levandule a prachu. Vůně je tu první znamení, že přízrak stojí blízko.
+Úplná tma, chlad z otevřeného okna, vůně levandule a prachu. Vůně je tu první znamení, že přízrak stojí blízko.
 
-**Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, dostane slabou svítící tyčinku a hra pokračuje.
+### Lekačka
+
+Přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví a hlas se ozve podruhé, tentokrát těsně za ním.
+
+### Nápověda
+
+Nápověda je společná se zastávkou 4 a hráč se pro ni vrací do laboratoře ke kolegovi. **Návrh:** když hráč dlouho bloudí, přízrak tiše ťukne o polici se správnou lahvičkou.
 
 ## 6. Kuchyně (Karol, Verča)
+
+### Co se stane
 
 Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od někoho, komu se dá věřit.
 
@@ -113,21 +239,29 @@ Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od
 5. Kuchařka je pošle do sklepa pro víno pro komtesu.
 6. Odnesou si obrázek a svazek bylin. K nalezení je recept na odvar a dopis o červeném mléku.
 
-**Repliky z podkladů**
+### Instrukce pro herce
+
+**Kuchařka je Polka.** Česky mluví se silným přízvukem a občas přejde úplně do polštiny. **Návrh, kdy:** když se vzteká, když se bojí a když jí uklouzne něco, co nemá říkat. Pokyny k úkolu řekne vždy česky, nebo je po ní česky zopakuje kuchtička.
+
+**Návrh, jak na přízvuk:** přízvuk dávejte na předposlední slabiku, samohlásky nedlužte a místo „ř“ říkejte „ž“ nebo „š“. Například: „Tak mi pojďte pomoct s testem. Musite vybrat to spravne vejce, pšece!“
+
+**Bezpečí:** vejce vyfoukněte, vypláchněte horkou vodou a naplňte potravinářskou barvou se sirupem. Obrázek zalaminujte. Syrové vejce nepřijde ke skutečnému jídlu a hráči si umyjí ruce. Sporák je mimo jejich dosah.
+
+### Repliky
+
+**Z podkladů**
 
 - „Tak mi pojďte alespoň pomoct s těstem. Když už jste tady, tak ať jste k něčemu užiteční.“
 - „Fuj, to jsou mi věci.“
 - „Tak se snažila pomoct, a teď ji chcete, chudinku, obvinit!“
 - „Najdete ho ve sklepě. Ale tam já nechodím, dějí se tam divné věci.“
 
-**Repliky, návrh**
+**Návrh**
 
 - Při předání bylin: „Schovejte to. A kdyby se doktor ptal, je to do polévky.“
 - Kuchtička zapomene na roli: „Včera to dole zpívalo.“ Kuchařka ji okřikne.
 
-**Kuchařka je Polka.** Česky mluví se silným přízvukem a občas přejde úplně do polštiny. **Návrh, kdy:** když se vzteká, když se bojí a když jí uklouzne něco, co nemá říkat. Pokyny k úkolu řekne vždy česky, nebo je po ní česky zopakuje kuchtička.
-
-**Návrh, jak na přízvuk:** přízvuk dávejte na předposlední slabiku, samohlásky nedlužte a místo „ř“ říkejte „ž“ nebo „š“. Například: „Tak mi pojďte pomoct s testem. Musite vybrat to spravne vejce, pšece!“
+**Polsky**
 
 | Kdy, návrh | Polsky, návrh | Význam |
 | --- | --- | --- |
@@ -140,13 +274,21 @@ Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od
 
 Věta o sirupu je skutečná stopa k první scéně. Kuchtička po ní zbledne a řekne: „Ona to tak nemyslela.“
 
-**Lekačka:** jen malá. Uprostřed hovoru to pod podlahou třikrát zaškrábe, obě ženy ztuhnou a pak pokračují, jako by nic. Nadávky v polštině (z podkladů) fungují jako komická úleva hned potom.
+### Atmosféra
 
-**Atmosféra:** teplo, vůně guláše, praskání, žluté světlo. Jediná místnost, kde se hráči cítí vítaní.
+Teplo, vůně guláše, praskání, žluté světlo. Jediná místnost, kde se hráči cítí vítaní.
 
-**Bezpečí:** vejce vyfoukněte, vypláchněte horkou vodou a naplňte potravinářskou barvou se sirupem. Obrázek zalaminujte. Syrové vejce nepřijde ke skutečnému jídlu a hráči si umyjí ruce. Sporák je mimo jejich dosah.
+### Lekačka
+
+Jen malá. Uprostřed hovoru to pod podlahou třikrát zaškrábe, obě ženy ztuhnou a pak pokračují, jako by nic. Nadávky v polštině (z podkladů) fungují jako komická úleva hned potom.
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vejce (z podkladů). První stupeň, **návrh**: „Jakou barvu vám dal alchymista?“
 
 ## 7. Šlechtična ve sklepě (maminka Elišky)
+
+### Co se stane
 
 Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijdou pro víno a najdou vévodkyni, která měla být mrtvá.
 
@@ -156,6 +298,8 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 4. Během toho hráči skládají obrazec z kuřecích kostiček podle obrázku z vejce. Hotový obrazec je chrání.
 5. Když si odběhnou pro nápovědu, striga jim kostičky rozhází. Tom odpověď neprozradí, jen napoví.
 6. Odnesou víno. K nalezení je lékařský záznam a prkno s vyrytým nápisem.
+
+### Instrukce pro herce
 
 **Návrh, proč striga mluví:** říká jen to, co si pamatuje z doby, kdy byla člověkem. Mluví v útržcích, broukne ukolébavku a uprostřed věty zapomene, kam mířila. Před alchymistou vždy mlčela.
 
@@ -171,24 +315,36 @@ Odpověď je **hřeben**. Navazuje na přízrak, který jí česal vlasy.
 
 Odpověď je **tma**. Je to lehčí náhradní hádanka pro skupinu, která se trápí.
 
-**Repliky z podkladů**
+**Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
+
+### Repliky
+
+**Z podkladů**
 
 - „Konečně nové masíčko. No pojďte k mamince.“
 - „Tik ťak, tik ťak.“
 
-**Repliky, návrh**
+**Návrh**
 
 - „Měla jsem holčičku. Je… je ještě malá?“
 - Když uvidí prsten: „Ten… mi dal, než zamkl.“
 - Když hráči odcházejí s vínem: „Neříkejte mu, že mluvím.“
 
-**Lekačka:** hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga celou dobu sedí nehybně pod plachtou na opačné straně. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
+### Atmosféra
 
-**Atmosféra:** podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s teplým světlem, kaluž a mokré obklady stačí.
+Podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s teplým světlem, kaluž a mokré obklady stačí.
 
-**Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
+### Lekačka
+
+Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga celou dobu sedí nehybně pod plachtou na opačné straně. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když neuhodne hádanku. Striga jí mezitím rozhází kostičky (z podkladů). První stupeň, **návrh**: „Kdo jí každý večer česal vlasy?“
 
 ## 8. Milenka (Bára)
+
+### Co se stane
 
 Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zámku opravdu je, jen to není služka.
 
@@ -199,26 +355,40 @@ Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zá
 5. Když se zeptají „Ty jsi čarodějnice?“, světla potemní. Mluví cizím jazykem, kreslí prstem na zrcadlo a její obličej se změní.
 6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu.
 
+### Instrukce pro herce
+
 **Návrh:** kozu neobětovat ve scéně. Hlava zůstane jako dekorace pod látkou a milenka ji při rituálu jen odkryje. Je to rychlejší, čistší a nikdo nemusí uklízet mezi skupinami.
 
-**Repliky z podkladů**
+**Bezpečí:** Bára pije hroznový džus, jinak by se po několika skupinách opila doopravdy. Odporový drát za obrazem napájejte jen bezpečným zdrojem 12 V s pojistkou, držte ho pod 45 °C, upevněte ho na nehořlavou podložku a nenechávejte zapnutý bez dozoru.
+
+### Repliky
+
+**Z podkladů**
 
 - „Co tady pohledáváte? Kdo vám dovolil vstoupit do mých komnat?“
 - „Nevíte si rady, co? Když se mě správně zeptáte, tak vám pomůžu. Kdo jsem? No hádejte, kdo jsem?“
 
-**Repliky, návrh**
+**Návrh**
 
 - „Vévoda truchlí už tak dlouho. Někdo ho musí utěšit. A někdo po něm musí dědit.“
 - O strize: „Ta dole? Ta mi to víno vždycky hlídá nejlíp.“
 - Nejvíc mrazivá věta patří na konec, střízlivě: „A komu to řeknete? Soudci?“
 
-**Lekačka:** zrcadlo. Milenka kreslí znak zády k hráčům a její odraz se na ně dívá. Světlo zhasne na dvě vteřiny a v zrcadle svítí zespodu jen její nalíčená tvář. Líčení UV barvou je za normálního světla neviditelné.
+### Atmosféra
 
-**Atmosféra:** parfém, gramofon, červené světlo. Při rituálu hudba zpomalí, až se zastaví.
+Parfém, gramofon, červené světlo. Při rituálu hudba zpomalí, až se zastaví.
 
-**Bezpečí:** Bára pije hroznový džus, jinak by se po několika skupinách opila doopravdy. Odporový drát za obrazem napájejte jen bezpečným zdrojem 12 V s pojistkou, držte ho pod 45 °C, upevněte ho na nehořlavou podložku a nenechávejte zapnutý bez dozoru.
+### Lekačka
+
+Zrcadlo. Milenka kreslí znak zády k hráčům a její odraz se na ně dívá. Světlo zhasne na dvě vteřiny a v zrcadle svítí zespodu jen její nalíčená tvář. Líčení UV barvou je za normálního světla neviditelné.
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když hráči nevědí, co je v hádance. První stupeň, **návrh**: „Co je na obraze i v pokoji?“
 
 ## 9. Mučírna (Standa, Danča)
+
+### Co se stane
 
 Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. Falešná stopa proti služce je tu nejsilnější.
 
@@ -229,31 +399,51 @@ Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. 
 5. K nalezení je účet za tři těla, záznam výslechu a výpověď vězeňkyně.
 6. **Návrh:** kůstku dá hráčům kat jako „pozornost podniku“. Je na ní cedulka s číslem dodávky z účtu. V podkladech kůstka je, ale chybí, jak se k ní dostanou.
 
-**Repliky z podkladů**
+### Instrukce pro herce
+
+**Vyříznutí jazyka** nechte až na úplný konec, zády k hráčům. Kat se otočí a hodí do misky želatinový jazyk. Hráči tak neuvidí trik a pochopí, že víc už se nedozvědí.
+
+**Bezpečí:** cejch je studený, konec svítí červenou LED a syčení jde z reproduktoru. Pouta mají rychlé rozepnutí a Danča ho má v ruce. Skutečné nástroje do scény nepatří. Voda a elektřina v koupelně musí být od sebe, vše na baterky.
+
+### Repliky
+
+**Z podkladů**
 
 - Kat: „Proč to dělám já? Tohle je přece vaše práce.“
 - Vězeňkyně: „To celou dobu dělá ona! Spoléhá na to, že ji propustíte. Vždycky se chová tak mile a vždycky jí to projde!“
 - „Vždyť nosí stejné znamení jako já!“
 - „Služka byla jednou z nás. Ale už není. Ona se snažila dívku zachránit.“
 
-**Repliky, návrh**
+**Návrh**
 
 - Kat: „Doktor platí dobře. A nikdy se neptá, jestli už nedýchali.“
 - Vězeňkyně, šeptem: „Slíbil nám ji celou. Teď si ji nechává pro sebe.“
 
-**Lekačka:** chybějící efekt může být ticho. Kat přiloží cejch, zasyčí to a vězeňkyně zmlkne s hlavou na prsou. Pět vteřin nic. Když se k ní hráč skloní, prudce zvedne hlavu a zařve jméno, které slyšela při představování.
+### Atmosféra
 
-**Vyříznutí jazyka** nechte až na úplný konec, zády k hráčům. Kat se otočí a hodí do misky želatinový jazyk. Hráči tak neuvidí trik a pochopí, že víc už se nedozvědí.
+Kapající voda, studené kachličky, jedna holá žárovka. Kat si uklízí nástroje pečlivě jako zubař.
 
-**Atmosféra:** kapající voda, studené kachličky, jedna holá žárovka. Kat si uklízí nástroje pečlivě jako zubař.
+### Lekačka
 
-**Bezpečí:** cejch je studený, konec svítí červenou LED a syčení jde z reproduktoru. Pouta mají rychlé rozepnutí a Danča ho má v ruce. Skutečné nástroje do scény nepatří. Voda a elektřina v koupelně musí být od sebe, vše na baterky.
+Chybějící efekt může být ticho. Kat přiloží cejch, zasyčí to a vězeňkyně zmlkne s hlavou na prsou. Pět vteřin nic. Když se k ní hráč skloní, prudce zvedne hlavu a zařve jméno, které slyšela při představování.
+
+### Nápověda
+
+Skupinu pošlete k herci v přízemí, když se hráči ptají pořád jen na služku. První stupeň, **návrh**: „Na koho jste se jí ještě nezeptali?“
 
 ## 10. Bláznivý vesničan (Jarda)
 
+### Co se stane
+
 Jarda je celou dobu v jedné kleci. Skupina ho potká dvakrát: na začátku jí brání ve vstupu a u mučírny ji mate i radí. Býval zahradník a u alchymisty viděl, co neměl.
 
+### Instrukce pro herce
+
 **Návrh, jednoduché pravidlo pro Jardu:** když se drží mříže oběma rukama, mluví pravdu. Když se houpe, plácá nesmysly. Pozorní hráči na to přijdou a budou se k němu vracet.
+
+**Bezpečí:** průvodce před mučírnou počká, až předchozí skupina projde, aby se nepotkaly ve dveřích (z podkladů).
+
+### Repliky
 
 | Pravdy, návrh | Nesmysly, návrh |
 | --- | --- |
@@ -262,11 +452,21 @@ Jarda je celou dobu v jedné kleci. Skupina ho potká dvakrát: na začátku jí
 | „Porodní bába to taky viděla. Kde je bába?“ | „Nejsem v kleci. To vy jste venku.“ |
 | „Dvakrát přijel! Dvakrát!“ | „Pozor na kněze, má dvě kolena!“ |
 
-**Lekačka:** nic nového. Druhé setkání je děsivější, když je vesničan klidný, sedí a řekne: „Už jste u ní byli, že jo. Je to na vás cítit.“
+### Atmosféra
 
-**Bezpečí:** průvodce před mučírnou počká, až předchozí skupina projde, aby se nepotkaly ve dveřích (z podkladů).
+**Návrh:** po mučírně je v předsíni ticho. U klece svítí jedna lucerna a je slyšet jen vrzání mříže.
+
+### Lekačka
+
+Nic nového. Druhé setkání je děsivější, když je vesničan klidný, sedí a řekne: „Už jste u ní byli, že jo. Je to na vás cítit.“
+
+### Nápověda
+
+Hráči tu neplní žádný úkol. **Návrh:** kdo se v jeho řečech ztratí, dostane od průvodce větu „Dívejte se mu na ruce.“
 
 ## 11. Temný les (Dana)
+
+### Co se stane
 
 Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou venku, ve tmě a na laně.
 
@@ -289,21 +489,35 @@ Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou ve
 
 Pověste k nim ještě tři až čtyři falešné panenky se symboly, které v seznamu nejsou.
 
-**Repliky, návrh**
+### Instrukce pro herce
+
+**Jak ji zvednout do vzduchu:** Dana klečí v plášti až na zem na pevné, přišroubované bedně vysoké nejvýš půl metru. Pomalu vstane, plášť visí dál k zemi a ona je najednou o půl metru vyšší než člověk. Za ní stojí pomocník, který ji jistí. Zelené světlo zespodu a tma kolem udělají zbytek. Na žádné lano ani postroj ji nevěšte.
+
+**Bezpečí:** lano se připíná karabinou k opasku nebo ho hráči jen drží v ruce, nikdy ne kolem krku, zápěstí nebo pasu na uzel. V tunelu je vždy jen jedna skupina a jde z něj vylézt i bokem. Hrob je mělký, ohraničený a svítí v něm slabé světlo. Stan ukotvěte, kabely veďte mimo cestu a uvnitř žádný oheň. Kdo nechce lézt, obejde tunel s průvodcem.
+
+### Repliky
+
+**Návrh**
 
 - „Mladá, hloupá krev. A celý Boží tribunál. Kdo z vás se bude modlit první?“
 - „My jsme jen zasely. Sklízí jiný.“
 - „Dejte mi služku a nechám vás dojít k soudu.“
 
-**Lekačka:** jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem. Dá se to udělat jen s pomocníkem za stěnou a bez chytání.
+### Atmosféra
 
-**Jak ji zvednout do vzduchu:** Dana klečí v plášti až na zem na pevné, přišroubované bedně vysoké nejvýš půl metru. Pomalu vstane, plášť visí dál k zemi a ona je najednou o půl metru vyšší než člověk. Za ní stojí pomocník, který ji jistí. Zelené světlo zespodu a tma kolem udělají zbytek. Na žádné lano ani postroj ji nevěšte.
+Praskání větví ze dvou reproduktorů, jeden před hráči a jeden za nimi. Uprostřed scény všechno najednou ztichne.
 
-**Atmosféra:** praskání větví ze dvou reproduktorů, jeden před hráči a jeden za nimi. Uprostřed scény všechno najednou ztichne.
+### Lekačka
 
-**Bezpečí:** lano se připíná karabinou k opasku nebo ho hráči jen drží v ruce, nikdy ne kolem krku, zápěstí nebo pasu na uzel. V tunelu je vždy jen jedna skupina a jde z něj vylézt i bokem. Hrob je mělký, ohraničený a svítí v něm slabé světlo. Stan ukotvěte, kabely veďte mimo cestu a uvnitř žádný oheň. Kdo nechce lézt, obejde tunel s průvodcem.
+Jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem. Dá se to udělat jen s pomocníkem za stěnou a bez chytání.
+
+### Nápověda
+
+Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysílačkou nebo telefonem. První stupeň, **návrh**: „Co mají seznam a panenky společného?“
 
 ## 12. Soud (Michal, Anička, pohunci)
+
+### Co se stane
 
 Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
 
@@ -312,6 +526,19 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 3. **Návrh:** u každého artefaktu řeknou jednou větou, komu patří a co dokazuje. Soudce jejich tvrzení zpochybňuje.
 4. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
 5. Hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
+
+**Konce**
+
+| Rozhodnutí hráčů | Co se stane |
+| --- | --- |
+| Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
+| Spálí artefakt někoho nevinného | Vzplane kříž, ozve se smích. „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ |
+| Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
+| Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
+
+**Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce nechá pár vteřin ticha, než začne mluvit. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
+
+### Instrukce pro herce
 
 **Kůlna jako cela, návrh**
 
@@ -325,31 +552,11 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 **Jak služku táhnout, návrh.** Má to vypadat hrubě, ale tempo určuje Anička a jde celou dobu po vlastních.
 
 - Každý pohunek ji jednou rukou podepře v podpaží a druhou drží za předloktí. Nikdy netahají za zápěstí, vlasy, krk ani kostým.
-- Hrubost hraje ona: vzpírá se, podlamuje kolena a křičí. Pohunci funí a hubýují, ale nezrychlují.
+- Hrubost hraje ona: vzpírá se, podlamuje kolena a křičí. Pohunci funí a hubují, ale nezrychlují.
 - Hození před soudce je její vlastní pohyb. Pohunci zpomalí a pustí ji a ona si klekne na schovanou podložku a opře se o ruce.
 - Ruce má volné, nebo jen omotané provazem, který sama pustí. Pod sukní má chrániče kolen a na nohou pevné boty.
 - Cesta od kůlny k soudu je rovná, bez kamenů a kabelů a osvětlená. Hráči stojí alespoň dva metry stranou.
 - Když Anička dvakrát stiskne pohunkovi ruku, oba hned zastaví. Stop slovo platí i tady. Před hrou to jednou projděte pomalu a za světla.
-
-**Návrh, přesná otázka soudce:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
-
-**Repliky, návrh**
-
-- Soudce na každý důkaz: „To mohl napsat kdokoli. I vy.“
-- Služka: „Ano, byla jsem jednou z nich. Proto vím, jak se to dělá. A proto vím, kdo to dělá teď.“
-- Služka neprozradí jméno: „Kdybych ho řekla, spálíte mě i za křivé svědectví.“
-- Nápověda soudce, když se hráči zaseknou: „Kletba chce dávku každou noc. Kdo k ní každou noc chodí?“ Služka doplní: „Já jí nosila odvar. On jí nosil to druhé.“
-
-**Konce**
-
-| Rozhodnutí hráčů | Co se stane |
-| --- | --- |
-| Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
-| Spálí artefakt někoho nevinného | Vzplane kříž, ozve se smích. „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ |
-| Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
-| Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
-
-**Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce nechá pár vteřin ticha, než začne mluvit. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
 
 **Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy kartička spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná.
 
@@ -366,3 +573,27 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Upálení služky se jen naznačí: zhasne se, ozve se praskání a rozsvítí se oranžové světlo. Anička je v tu chvíli už stranou.
 - „Vzplanutí“ kříže zvládne LED pásek s efektem plamene. Pokud chcete skutečný oheň, pak jen venku, v ohništi nebo kovovém koši, alespoň tři metry od lidí a kostýmů a daleko od stanu.
 - Nic se nepolévá lihem ani benzinem. Kdo stojí s hasicím přístrojem, nemá jinou roli, a vedle něj je kbelík vody.
+
+### Repliky
+
+**Návrh, přesná otázka soudce:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
+
+**Návrh**
+
+- Soudce na každý důkaz: „To mohl napsat kdokoli. I vy.“
+- Služka: „Ano, byla jsem jednou z nich. Proto vím, jak se to dělá. A proto vím, kdo to dělá teď.“
+- Služka neprozradí jméno: „Kdybych ho řekla, spálíte mě i za křivé svědectví.“
+
+### Atmosféra
+
+**Návrh:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba, takže je slyšet každý krok.
+
+### Lekačka
+
+Žádná. Strach tu nahrazuje rozhodnutí.
+
+### Nápověda
+
+**Návrh**, když se hráči zaseknou, napoví soudce: „Kletba chce dávku každou noc. Kdo k ní každou noc chodí?“ Služka doplní: „Já jí nosila odvar. On jí nosil to druhé.“
+
+Další nápovědu předá průvodce, který se zeptá herce v přízemí vysílačkou nebo telefonem.

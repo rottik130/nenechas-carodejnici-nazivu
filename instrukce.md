@@ -1,10 +1,10 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 20:55
+Stav k 30. 12. 2026, 21:00
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
-**Jak číst:** co je označené slovem **Návrh**, v podkladech není a čeká na schválení. Řádky **Lekačka**, **Atmosféra** a **Bezpečí** jsou také návrhy, pokud u nich nestojí „z podkladů“.
+**Jak číst:** co je označené slovem **Návrh**, v podkladech není a čeká na schválení. Oddíly **Atmosféra**, **Lekačka** a **Nápověda** a odstavce **Bezpečí** jsou také návrhy, pokud u nich nestojí „z podkladů“ nebo „schváleno“.
 
 ## Slabá místa v ději a návrh řešení
 
@@ -109,6 +109,8 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 | 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal alchymista?“ |
 | 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
 | 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
+| 9. Mučírna | Ptají se pořád jen na služku | „Na koho jste se jí ještě nezeptali?“ |
+| 11. Les, přes průvodce | Nevědí, co se seznamem a panenkami | „Co mají seznam a panenky společného?“ |
 
 Návrh pro les a soud: odtamtud se hráči nevracejí. Průvodce se herce zeptá vysílačkou nebo telefonem a nápovědu jim předá. Než skupina od alchymisty odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
@@ -122,28 +124,6 @@ Kněz je fanatik, který kazí hráčům práci a věří, že dcera musí zemř
 - **O alchymistovi:** nadává, že kazí Boží práci. Má pravdu, ale hráči mu ji nebudou chtít věřit.
 
 **Návrh:** kněz zároveň hlídá bezpečí. Zná stop slovo, má u sebe baterku a může scénu kdykoli ukončit v roli: „Dost! Odejděte!“
-
-## Místnosti s hotovým textem: co v textech herců není
-
-Místnosti 1 až 3 už mají text a tahák ve složce Texty. Tyto poznámky byly jen ve scénáři. Všechny jsou to **návrhy**.
-
-**1. Manželský pár**
-
-- Z reproduktoru je slyšet vítr.
-- Stopa se sirupem se hráčům vrátí v laboratoři u alchymisty.
-
-**2. Vévoda**
-
-- Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
-- V truhle je mokrý sliz s vlasy z paruky, na který se musí sáhnout. Truhla má pojistku víka, aby nespadlo na ruce.
-- UV baterkou se nesvítí do očí. V truhle, v šatně ani v komoře nesmí být nic ostrého.
-
-**3. Dcera**
-
-- Místnost je zatuchlá, zrcadlo je zakryté a pomalu kape voda. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
-- Postel stojí u příčky blízko průchodu do šatny a má pod nohama filc. Když je provaz přivázaný k noze postele, potřebuje rezervu na její odsunutí.
-- Podlaha mezi postelí a šatnou je prázdná.
-- Ampulky jsou plastové s barvenou vodou.
 
 ## Artefakty a co vyrobit navíc
 
