@@ -2,138 +2,138 @@
 
 Zastávka 1, vchod do domu, první scéna celé hry. Text jde v pořadí, jak scéna běží, od příchodu hráčů po jejich odchod.
 
-**Pozor, prozrazuje děj.**
+**Pozor, text prozrazuje děj.**
 
 ## Tahák
 
-Číslované body říkáte vy, u každé věty je jméno. Kurzívou je, co se děje mezi nimi. **[N1]** až **[N5]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [01-manzele-tahak.pdf](01-manzele-tahak.pdf).
+Číslované body říkají Adél a Tonda, u každé věty stojí jméno. Kurzívou je, co se děje mezi body. **[N1]** až **[N5]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [01-manzele-tahak.pdf](01-manzele-tahak.pdf).
 
-**Kam s ním:** Tonda ho drží v ruce složený textem dovnitř, jako prosebný list pro vévodu. Zvenku na něj ručně napište „Jeho Milosti vévodovi Peringtonovi“. Kdo si ho bude chtít přečíst, tomu Tonda řekne: „Ten je jen pro vévodu.“
+**Kam s tahákem:** Tonda drží tahák v ruce složený textem dovnitř, jako prosebný list pro vévodu. Na vnější stranu taháku Tonda ručně napíše „Jeho Milosti vévodovi Peringtonovi“. Když si hráč bude chtít list přečíst, Tonda řekne: „Ten list je jen pro vévodu.“
 
-*Adél sedí s dítětem v náručí a kolébá ho, [N1] potichu si brouká. Tonda stojí vedle ní. Hráči vejdou zvenku.*
+*Adél sedí s dítětem v náručí a kolébá dítě. [N1] Adél si potichu brouká. Tonda stojí vedle Adél. Hráči vejdou zvenku.*
 
-**1. Příchod:** Tonda: „Pane? Vy jste od vévody?“ Pak si všimne, kdo jsou: „Bratři z řádu! Bůh vás posílá.“ Adél: [N2] „Pst. Spí.“
+**1. Příchod:** Tonda: „Pane? Vy jste od vévody?“ Tonda si všimne, kdo hráči jsou: „Bratři z řádu! Bůh vás posílá.“ Adél: [N2] „Pst. Naše malé spí.“
 
-*Tonda zavrtí hlavou, aby to viděli jen hráči. Nech je představit se.*
+*Tonda zavrtí hlavou tak, aby to viděli jen hráči. Hráči se představí.*
 
 **2. Zlo v zámku:** Tonda: „V tom domě je zlo, bratři. Každý den prosíme o slyšení a vévoda nás nepřijme.“
 
 *Hráči se ptají, co se stalo. Adél přestane kolébat.*
 
-**3. Ta noc:** Adél: „Usnulo mi v náručí. Pak přestalo dýchat.“ Tonda: „Viděli jsme ji u okna, když dítě přestalo dýchat.“
+**3. Ta noc:** Adél: „Naše malé mi usnulo v náručí. A pak přestalo dýchat.“ Tonda: „Byla to služka ze zámku. Viděli jsme ji u okna, když dítě přestalo dýchat.“
 
-*Tonda rozloží kresbu a dá ji hráčům do ruky.*
+*Tonda rozloží kresbu služky a dá kresbu hráčům do ruky.*
 
-**4. Kočka:** Adél: „Ona se proměnila v černou kočku a naše dítě zemřelo.“ Tonda podá chlupy: „Tohle jsme našli na parapetu.“
+**4. Kočka:** Adél: „Ona se proměnila v černou kočku a naše dítě zemřelo.“ Tonda podá hráčům chlupy: „Tohle jsme našli na parapetu.“
 
-*Hráči si prohlížejí kresbu a chlupy. Tonda si obojí vezme zpátky.*
+*Hráči si prohlížejí kresbu a chlupy. Tonda si pak vezme kresbu i chlupy zpátky.*
 
-**5. Sirup [N3]:** Tonda jakoby nic: „Den předtím nám pan doktor ze zámku poslal sirup. Hodný člověk. Ani si nevzal peníze.“ Ukáže prázdnou lahvičku a vrátí ji do dečky.
+**5. Sirup [N3]:** Tonda jakoby nic: „Den předtím nám pan doktor ze zámku poslal sirup. Pan doktor je hodný člověk, ani si nevzal peníze.“ Tonda ukáže prázdnou lahvičku a vrátí lahvičku do dečky.
 
-*Nic k tomu nedodávejte a hned mluvte dál. Hráči tomu teď nemají přikládat váhu.*
+*Tonda ani Adél o sirupu dál nemluví a Tonda hned pokračuje prosbou. Hráči teď sirupu nemají přikládat váhu.*
 
-**6. Prosba:** Tonda: „Žádáme jen spravedlnost.“ Adél: „Čarodějnice musí zemřít.“ Tonda: „Požehnejte mu aspoň, bratři.“
+**6. Prosba:** Tonda: „My žádáme jen spravedlnost.“ Adél: „Čarodějnice musí zemřít.“ Tonda: „Požehnejte aspoň našemu dítěti, bratři.“
 
-*Hráči dítěti požehnají. Pak chtějí jít dál.*
+*Hráči dítěti požehnají. Hráči pak chtějí jít dál.*
 
-**7. Kříž:** Tonda: „Dál pustí jen toho, kdo se prokáže správným křížem. My ho nepoznali.“ [N4] Ukáže na zeď s kříži: „Nechal je tu každý, koho odmítli. Jeden prý čeká na vás.“
+**7. Kříž:** Tonda: „Strážce pustí dál jen toho, kdo má správný kříž. My dva jsme správný kříž nepoznali.“ [N4] Tonda ukáže na zeď s kříži: „Každý, koho vévoda odmítl, tu nechal svůj kříž. Jeden kříž prý čeká na vás.“
 
-*Hráči prohlížejí kříže. Správný je ten s vážkou. Adél se vrátí ke kolébání, Tonda sleduje, který kříž berou.*
+*Hráči prohlížejí kříže. Správný kříž je ten s vážkou. Adél zase kolébá dítě. Tonda sleduje, který kříž si hráči berou.*
 
-**8. Nápovědy:** Vždy jen jednu. Tonda: „Podívejte se na ně zblízka. Nejsou stejné.“ / Adél: „Jeden jako by chtěl uletět.“ / Tonda: „Hledejte křídla.“ / Nakonec naplno: „Vážku, bratře. Hledejte vážku.“
+**8. Nápovědy:** Adél nebo Tonda řekne vždy jen jednu. Tonda: „Podívejte se na ty kříže zblízka. Každý je jiný.“ / Adél: „Jeden kříž jako by chtěl uletět.“ / Tonda: „Hledejte kříž, který má křídla.“ / Tonda nakonec naplno: „Vážku, bratře. Hledejte kříž s vážkou.“
 
-*Vezmou špatný kříž: nech je jít. Za závěsem je odmítnou a oni se vrátí. Tonda: „Nás taky nepustil. Zkuste jiný.“*
+*Když si hráči vezmou špatný kříž, Tonda nechá hráče jít. Vesničan za závěsem hráče odmítne a hráči se vrátí. Tonda: „Nás dva strážce taky nepustil. Zkuste jiný kříž.“*
 
-**9. Odchod:** Mají kříž s vážkou. Tonda: „To bude on. Běžte, než si to rozmyslí.“ Adél zvedne hlavu: [N5] „Slibte mi, že bude hořet.“
+**9. Odchod:** Hráči mají kříž s vážkou. Tonda: „To bude ten pravý kříž. Běžte, než si to strážce rozmyslí.“ Adél zvedne hlavu: [N5] „Slibte mi, že ta čarodějnice bude hořet.“
 
-*Počkejte na odpověď, ale nic na ni neříkejte. Hráči odejdou za závěs. Vy zůstanete na místě a připravíte vše pro další skupinu.*
+*Adél a Tonda počkají, až hráči odpoví, a na odpověď nic neříkají. Hráči odejdou za závěs. Adél a Tonda zůstanou na místě a připraví vše pro další skupinu.*
 
-**Kdykoli zazní „SVĚTLO“:** přestaňte hrát, zůstaňte na místě a počkejte na průvodce.
+**Když kdokoli řekne „SVĚTLO“:** Adél a Tonda přestanou hrát, zůstanou na místě a počkají na průvodce.
 
-## Jak číst
+## Jak text číst
 
-- Odsazený text říkáte nahlas. Nemusíte ho umět slovo od slova, držte hlavně pořadí a smysl.
-- *Kurzíva* je pokyn, co dělat.
+- Odsazený text říká nahlas ten, čí jméno stojí na začátku. Adél ani Tonda nemusí umět věty slovo od slova, důležité je pořadí a smysl.
+- *Kurzíva* je pokyn, co má kdo dělat.
 - **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
-- **[N]** s číslem je návrh, který Michal ještě neschválil. Přehled je na konci.
+- **[N]** s číslem je návrh, který Michal ještě neschválil. Přehled návrhů je na konci.
 
-## Kdo jste
+## Kdo jsou Adél a Tonda
 
-Rodiče, kterým před pár dny zemřelo dítě. Nelžete a nic netajíte, říkáte, co jste viděli. Jen jste si to špatně vyložili. Čím víc vás bude hráčům líto, tím silnější bude pozdější zvrat.
+Adél a Tonda hrají rodiče, kterým před pár dny zemřelo dítě. Rodiče nelžou a nic netají, oba říkají, co viděli. Rodiče si jen špatně vyložili, co u okna viděli. Čím víc bude rodičů hráčům líto, tím silnější bude pozdější zvrat.
 
-- **Adél** je na dně. Mluví málo, potichu a spíš k dítěti než k hráčům. O čarodějnici mluví tvrdě a bez slz.
-- **Tonda** se drží kvůli ní. Mluví za oba, je zdvořilý, prosí a dělá, že je silnější, než je.
-- **Čemu věříte:** služka ze zámku je čarodějnice a zabila vaše dítě. Doktor je hodný člověk, který chtěl pomoct.
-- **Co nevíte:** proč u okna doopravdy byla. Podle scénáře přišla pomoct, ale pozdě.
-- **[N3] Co také nevíte:** že dítě zabil doktorův sirup.
+- **Adél** je na dně. Adél mluví málo, potichu a spíš k dítěti než k hráčům. O čarodějnici mluví Adél tvrdě a bez slz.
+- **Tonda** se drží kvůli Adél. Tonda mluví za oba, je zdvořilý, prosí a dělá, že je silnější, než je.
+- **Čemu rodiče věří:** služka ze zámku je čarodějnice a zabila jejich dítě. Doktor je hodný člověk, který chtěl dítěti pomoct.
+- **Co rodiče nevědí:** proč služka u okna doopravdy byla. Podle scénáře služka přišla dítěti pomoct, ale služka přišla pozdě.
+- **[N3] Co rodiče také nevědí:** že dítě zabil doktorův sirup.
 
-Před hráči si neříkejte Adél a Tondo. Stačí „ženo“ a „muži“.
+Adél a Tonda si před hráči neříkají jménem. Tonda říká Adél „ženo“ a Adél říká Tondovi „muži“.
 
 ## 1. Příchod
 
-*Svítí jen lucerna. Adél sedí na stoličce s dítětem v náručí a pomalu ho kolébá. [N1] Brouká si ukolébavku, sotva slyšitelně. Tonda stojí vedle ní s prosebným listem v ruce. Když hráči vejdou, rychle k nim vykročí:*
+*Svítí jen lucerna. Adél sedí na stoličce s dítětem v náručí a pomalu dítě kolébá. [N1] Adél si sotva slyšitelně brouká ukolébavku. Tonda stojí vedle Adél s prosebným listem v ruce. Když hráči vejdou, Tonda k hráčům rychle vykročí:*
 
-> **Tonda:** Pane? Vy jste od vévody? Přijme nás?
+> **Tonda:** Pane? Vy jste od vévody? Přijme nás vévoda?
 
-*Zarazí se a prohlédne si je.*
+*Tonda se zarazí a prohlédne si hráče.*
 
-> **Tonda:** Ne. Vy jste bratři z řádu. Bůh vás posílá. Ženo, přišli. Konečně někdo přišel.
+> **Tonda:** Ne. Vy jste bratři z řádu. Bůh vás posílá. Ženo, bratři přišli. Konečně někdo přišel.
 
-> **Adél:** Pst. Spí. **[N2]**
+> **Adél:** Pst. Naše malé spí. **[N2]**
 
-*Tonda se podívá na hráče a beze slova zavrtí hlavou. Dejte tomu chvilku ticha a nechte hráče, ať se představí.*
+*Tonda se podívá na hráče a beze slova zavrtí hlavou. Adél a Tonda chvilku mlčí. Hráči se představí.*
 
 ## 2. Zlo v zámku
 
 > **Tonda:** Dejte si tu pozor, bratři. V tom domě je zlo. Lidé, kteří sem šli sloužit, se domů nevracejí a psi obcházejí bránu obloukem.
 >
-> Každý den tu prosíme o slyšení. Vévoda nás nepřijme. Vzkázal, že má dost svého trápení.
+> My dva tu každý den prosíme o slyšení. Vévoda nás nepřijme. Vévoda nám vzkázal, že má dost svého trápení.
 
-> **Adél:** On svoje dítě ještě má.
+> **Adél:** Vévoda svoje dítě ještě má.
 
-*Teprve teď se Adél na hráče poprvé podívá.*
+*Adél se teprve teď poprvé podívá na hráče.*
 
 ## 3. Ta noc
 
-*Adél přestane kolébat. Mluví pomalu.*
+*Adél přestane kolébat a mluví pomalu.*
 
-> **Adél:** Kašlalo jen trochu. Večer mi usnulo v náručí. A v noci jsem se probudila, protože bylo ticho.
+> **Adél:** Naše malé jen trochu kašlalo. Večer mi naše malé usnulo v náručí. A v noci jsem se probudila, protože bylo ticho.
 
-> **Tonda:** Viděli jsme ji u okna, když dítě přestalo dýchat. **(podklady)** Služku odsud ze zámku.
+> **Tonda:** Byla to služka tady ze zámku. Viděli jsme ji u okna, když dítě přestalo dýchat. **(podklady)**
 
-*Tonda rozloží kresbu a podá ji hráčům.*
+*Tonda rozloží kresbu služky a podá kresbu hráčům.*
 
-> **Tonda:** Nakreslil jsem ji ještě tu noc, abych nezapomněl její tvář. Jako bych mohl.
+> **Tonda:** Tu služku jsem nakreslil ještě tu noc, abych její tvář nezapomněl. Jako bych na tu tvář mohl zapomenout.
 
 > **Adél:** Ona se proměnila v černou kočku a naše dítě zemřelo. **(podklady)**
 
-*Tonda vytáhne z kapsy uzlík s černými chlupy.*
+*Tonda vytáhne z kapsy uzlík s černými chlupy a podá uzlík hráčům.*
 
 > **Tonda:** Tohle jsme našli na parapetu. **(podklady)**
 
-*Nechte hráče obojí si prohlédnout. Pak si to Tonda vezme zpátky:*
+*Hráči si prohlédnou kresbu i chlupy. Tonda si pak vezme kresbu i chlupy zpátky:*
 
-> **Tonda:** Ty si nechám u sebe. Dokud neuvidím, že za to zaplatila.
+> **Tonda:** Tu kresbu a ty chlupy si nechám. Dokud neuvidím, že ta služka za naše dítě zaplatila.
 
 ## 4. Sirup [N3]
 
-*Tahle věta je důležitá stopa, ale nesmí tak znít. Tonda ji řekne mimochodem, když Adél upravuje dečku. Vytáhne z ní prázdnou lahvičku, podrží ji tak, aby byl vidět znak, a zase ji vrátí.*
+*Tondova věta o sirupu je důležitá stopa, ale nesmí tak znít. Tonda větu řekne mimochodem, když Adél upravuje dečku. Tonda vytáhne z dečky prázdnou lahvičku, podrží lahvičku tak, aby hráči viděli znak, a vrátí lahvičku do dečky.*
 
-> **Tonda:** A přitom den předtím nám pan doktor ze zámku poslal sirup. Hodný člověk. Ani si nevzal peníze.
+> **Tonda:** A přitom den předtím nám pan doktor ze zámku poslal sirup. Pan doktor je hodný člověk, ani si nevzal peníze.
 
-> **Adél:** Olízalo i lžičku.
+> **Adél:** Naše malé olízalo i lžičku.
 
-*Na znak neukazujte. Když si ho hráči všimnou sami, je to dobře. Hned pokračujte prosbou.*
+*Adél ani Tonda na znak neukazují. Když si hráči znaku všimnou sami, je to dobře. Tonda hned pokračuje prosbou.*
 
 ## 5. Prosba
 
-> **Tonda:** Nechceme peníze ani omluvu. Žádáme jen spravedlnost.
+> **Tonda:** My nechceme peníze ani omluvu. My žádáme jen spravedlnost.
 
 > **Adél:** Čarodějnice musí zemřít.
 
-> **Tonda:** Požehnejte mu aspoň, bratři. Prosím. Náš farář se k nám bojí přijít.
+> **Tonda:** Požehnejte aspoň našemu dítěti, bratři. Prosím. Náš farář se k nám bojí přijít.
 
-*Skloňte hlavy a nechte hráče, ať požehnají po svém. Když se jim nechce, Tonda řekne modlitbu sám. Potom:*
+*Adél a Tonda skloní hlavy. Hráči požehnají dítěti po svém. Když hráči požehnat nechtějí, modlitbu řekne Tonda. Tonda potom řekne:*
 
 > **Tonda:** Bůh vám to oplať.
 
@@ -141,128 +141,128 @@ Před hráči si neříkejte Adél a Tondo. Stačí „ženo“ a „muži“.
 
 *Hráči chtějí jít dál. Tonda ukáže na závěs v průchodu:*
 
-> **Tonda:** Dál vás jen tak nepustí. Musíte se prokázat správným křížem, že jste opravdu ti, na které se čeká. My ho nepoznali.
+> **Tonda:** Strážce vás dál jen tak nepustí. Musíte strážci ukázat správný kříž, aby poznal, že jste ti bratři, na které se čeká. My dva jsme správný kříž nepoznali.
 
-*[N4] Tonda ukáže na zeď, kde kříže visí:*
+*[N4] Tonda ukáže na zeď, kde visí kříže:*
 
-> **Tonda:** Nechal je tu každý, koho odmítli. Ten náš je mezi nimi taky. Ale jeden prý čeká na vás.
+> **Tonda:** Každý, koho vévoda odmítl, tu nechal svůj kříž. Náš kříž tu visí taky. Ale jeden kříž prý čeká na vás.
 
-*Neříkejte, kdo za závěsem hlídá. Když se hráči zeptají:*
+*Adél ani Tonda neprozradí, kdo je strážce za závěsem. Když se hráči na strážce zeptají:*
 
-> **Tonda:** Uvidíte sami. Mluvit s ním je těžké.
+> **Tonda:** Uvidíte strážce sami. Těžko se s ním mluví.
 
-*Adél zase kolébá. Tonda stojí stranou od křížů a potichu sleduje, který hráči berou. Vy víte, že správný je ten s vážkou.*
+*Adél zase kolébá dítě. Tonda stojí stranou od křížů a potichu sleduje, který kříž si hráči berou. Adél i Tonda vědí, že správný kříž je ten s vážkou.*
 
-### Když si nevědí rady
+### Když si hráči nevědí rady
 
-Vždy řekněte jen jednu větu a pak chvíli mlčte.
+Adél nebo Tonda řekne vždy jen jednu větu. Pak Adél i Tonda chvíli mlčí.
 
-| Kde vázne hra | Co řeknete |
+| Kde hráči váznou | Co řekne Adél nebo Tonda |
 | --- | --- |
-| Nevědí, že mají hledat kříž | **Tonda:** „Bez kříže vás neposlechne. Podívejte se tamhle na zeď.“ |
-| Vidí kříže, ale ne obrázky | **Tonda:** „Podívejte se na ně zblízka. Nejsou stejné.“ |
-| Vidí obrázky, nevědí který | **Adél:** „Jeden jako by chtěl uletět.“ |
-| Pořád váhají | **Tonda:** „Hledejte křídla.“ |
-| Nic nepomohlo | **Tonda:** „Vážku, bratře. Hledejte vážku.“ |
+| Hráči nevědí, že mají hledat kříž | **Tonda:** „Bez kříže vás strážce neposlechne. Podívejte se tamhle na zeď.“ |
+| Hráči vidí kříže, ale nevšimli si obrázků | **Tonda:** „Podívejte se na ty kříže zblízka. Každý je jiný.“ |
+| Hráči vidí obrázky, ale nevědí, který kříž vybrat | **Adél:** „Jeden kříž jako by chtěl uletět.“ |
+| Hráči pořád váhají | **Tonda:** „Hledejte kříž, který má křídla.“ |
+| Hráčům nic nepomohlo | **Tonda:** „Vážku, bratře. Hledejte kříž s vážkou.“ |
 
-*Herec s nápovědami sedí až za klecí a hráči se k němu odsud nedostanou. Proto tady jako jediní smíte nakonec říct celé řešení.*
+*Herec s nápovědami sedí až za klecí a hráči se k němu odsud nedostanou. Tonda proto smí nakonec říct celé řešení.*
 
-### Když odejdou se špatným křížem
+### Když hráči odejdou se špatným křížem
 
-*Nezastavujte je. Vesničan je za závěsem odmítne a řekne, že chce ten s křídly. Až se vrátí:*
+*Adél ani Tonda hráče nezastavují. Vesničan za závěsem hráče odmítne a řekne, že chce kříž s křídly. Až se hráči vrátí, Tonda řekne:*
 
-> **Tonda:** Nás taky nepustil. Vraťte ho na zeď a zkuste jiný.
+> **Tonda:** Nás dva strážce taky nepustil. Vraťte ten kříž na zeď a zkuste jiný.
 
-*Neřiďte se tím, co slyšíte přes závěs. Reagujte, až když hráči přijdou zpátky.*
+*Adél a Tonda se neřídí tím, co slyší přes závěs. Adél a Tonda reagují, až když hráči přijdou zpátky.*
 
-### Když něco udělají
+### Když hráči něco udělají
 
-*Chtějí dítě vidět nebo pochovat. Adél si ho přitiskne a otočí se bokem:*
+*Hráč chce dítě vidět nebo pochovat. Adél si dítě přitiskne a otočí se k hráči bokem:*
 
-> **Adél:** Nebuďte ho.
+> **Adél:** Nebuďte naše malé.
 
-*Chtějí si nechat lahvičku. Adél natáhne ruku:*
+*Hráč si chce nechat lahvičku. Adél natáhne ruku:*
 
-> **Adél:** Vraťte mi ji. Je to to poslední, co mu chutnalo. **[N3]**
+> **Adél:** Vraťte mi tu lahvičku. Ten sirup je to poslední, co našemu malému chutnalo. **[N3]**
 
-*Pochybují, že služka je čarodějnice. Tonda se nezlobí, jen zvážní:*
+*Hráč pochybuje, že služka je čarodějnice. Tonda se nezlobí, jen zvážní:*
 
-> **Tonda:** Byl jste u toho, bratře? My ano.
+> **Tonda:** Byl jste u toho, bratře? My dva jsme u toho byli.
 
-*Někomu z hráčů je opravdu úzko. Adél se s dítětem otočí ke zdi a ztichne, Tonda přeskočí rovnou ke kříži (část 6). Věta „Slibte mi, že bude hořet“ se vynechá.*
+*Některému hráči je opravdu úzko. Adél se s dítětem otočí ke zdi a ztichne. Tonda přeskočí rovnou ke kříži (část 6). Adél na konci vynechá větu „Slibte mi, že ta čarodějnice bude hořet.“*
 
 ### Když je ticho
 
-> **Adél:** Má studené ruce. Pořád mu je zahřívám.
+> **Adél:** Naše malé má studené ruce. Pořád mu ty ruce zahřívám.
 
-> **Tonda:** Kolébku jsem ještě nerozebral. Nejde to.
+> **Tonda:** Kolébku jsem ještě nerozebral. Já to nedokážu.
 
 ## 7. Odchod
 
 *Hráči mají v ruce kříž s vážkou a jdou k závěsu.*
 
-> **Tonda:** To bude on. Běžte, než si to rozmyslí. A děkujeme, bratři.
+> **Tonda:** To bude ten pravý kříž. Běžte, než si to strážce rozmyslí. A my dva vám děkujeme, bratři.
 
-*Adél počká, až budou skoro u závěsu. Pak poprvé promluví nahlas a pevně:*
+*Adél počká, až budou hráči skoro u závěsu. Adél pak poprvé promluví nahlas a pevně:*
 
-> **Adél:** Slibte mi, že bude hořet. **[N5]**
+> **Adél:** Slibte mi, že ta čarodějnice bude hořet. **[N5]**
 
-*Dívejte se na ně, dokud někdo neodpoví. Na odpověď nic neříkejte. Adél se skloní k dítěti a začne ho znovu kolébat.*
+*Adél i Tonda se dívají na hráče, dokud některý hráč neodpoví. Adél ani Tonda na odpověď nic neříkají. Adél se skloní k dítěti a začne dítě znovu kolébat.*
 
-*Hráči odejdou za závěs k vesničanovi. Vy zůstáváte na místě.*
+*Hráči odejdou za závěs k vesničanovi. Adél a Tonda zůstávají na místě.*
 
-## Na co se můžou zeptat
+## Na co se hráči můžou zeptat
 
-| Otázka | Kdo | Odpověď |
+| Otázka hráče | Kdo odpoví | Odpověď |
 | --- | --- | --- |
-| Kdy se to stalo? | Tonda | „Před pár dny. Nebo dýl? Nespíme, bratře. Dny se nám slily.“ |
-| Na co bylo nemocné? | Tonda | „Kašlalo. Každé dítě kašle.“ |
-| Viděli jste, jak se proměnila? | Tonda | „Stála tam. Křikl jsem, a pak už tam seděla jen kočka. Co jiného by to bylo?“ |
-| Co u okna dělala? | Adél | „Ťukala na sklo. Jako by chtěla dovnitř.“ |
-| Znali jste ji předtím? | Tonda | „Z trhu. Vždycky zdravila. Kdo by to do ní řekl.“ |
-| Kde je služka teď? | Tonda | „Zavřená. Prý čeká na soud.“ |
-| Kde je ta kočka? | Tonda | „Utekla. K zámku.“ |
-| Proč dítě nepohřbíte? | Adél | „Až bude po soudu. Slíbila jsem mu to.“ |
-| Proč vás vévoda nepřijme? | Tonda | „Má prý nemocnou dceru. Kdo jiný by nám měl rozumět?“ |
-| Co je to za doktora? | Tonda | „Učený pán. Léčí vévodovu dceru. Viděl jsem ho jen jednou.“ |
-| Co je to za znak na lahvičce? **[N3]** | Tonda | „Nějaká pečeť. Páni si značí všechno.“ |
-| Cokoli, co nevíte | Tonda | „To my nevíme. Dál než sem nás nepustili.“ |
+| Kdy dítě zemřelo? | Tonda | „Naše malé zemřelo před pár dny. Nebo už je to dýl? My dva nespíme, bratře. Dny se nám slily.“ |
+| Na co bylo dítě nemocné? | Tonda | „Naše malé kašlalo. Každé dítě kašle.“ |
+| Viděli jste, jak se služka proměnila? | Tonda | „Ta služka stála u okna. Já křikl, a pak už tam seděla jen kočka. Co jiného by to bylo?“ |
+| Co služka u okna dělala? | Adél | „Ta služka ťukala na sklo. Jako by chtěla dovnitř.“ |
+| Znali jste služku předtím? | Tonda | „Znali jsme ji z trhu. Ta služka nás vždycky zdravila. Kdo by to do ní řekl.“ |
+| Kde je služka teď? | Tonda | „Ta služka je prý zavřená a čeká na soud.“ |
+| Kde je ta kočka? | Tonda | „Ta kočka utekla k zámku.“ |
+| Proč dítě nepohřbíte? | Adél | „Naše malé pohřbíme po soudu. Já jsem mu to slíbila.“ |
+| Proč vás vévoda nepřijme? | Tonda | „Vévoda má prý nemocnou dceru. Kdo jiný by nám měl rozumět?“ |
+| Co je to za doktora? | Tonda | „Pan doktor je učený pán a léčí vévodovu dceru. Já pana doktora viděl jen jednou.“ |
+| Co je to za znak na lahvičce? **[N3]** | Tonda | „To je nějaká pečeť. Páni si značí všechno.“ |
+| Otázka, na kterou rodiče neznají odpověď | Tonda | „To my dva nevíme. Vévoda nás dál než sem nepustil.“ |
 
-## Co nesmíte prozradit
+## Co Adél a Tonda nesmí prozradit
 
-- Že za závěsem je klec a v ní vesničan. Hráči se ho mají leknout.
-- Že služka chtěla pomoct. Vaše postavy to nevědí.
-- Že je se sirupem něco v nepořádku. Doktora chválíte a nepodezíráte.
-- Že správný kříž má vážku, dokud nedošly ostatní nápovědy.
-- Slovo „světlo“ ve scéně neříkejte, je to stop slovo. Říkejte „lucerna“.
+- Že strážce je vesničan v kleci za závěsem. Hráči se vesničana mají leknout.
+- Že služka chtěla dítěti pomoct. Rodiče to nevědí.
+- Že je se sirupem něco v nepořádku. Rodiče doktora chválí a nepodezírají.
+- Že správný kříž má vážku. Tonda to smí říct, až když nepomohly ostatní nápovědy.
+- Slovo „světlo“ Adél ani Tonda ve scéně neříkají, je to stop slovo. Adél a Tonda říkají „lucerna“.
 
 ## Bezpečí
 
-- **Dítě** je panenka zabalená v dečce a obličej není nikdy vidět. Skutečné dítě ve scéně být nesmí. Panenku nedávejte hráčům do ruky, poznali by to.
-- **Téma:** někdo z hráčů mohl o dítě opravdu přijít. Průvodce na to má před hrou upozornit všechny najednou a říct, komu se můžou ozvat stranou. Vám to pak potichu předá a vy hrajete mírnější verzi z části „Když něco udělají“.
-- **Hráčů se nedotýkejte**, ani když prosíte.
-- **Průchod** se závěsem a dveře ven nechte volné. Stolička i lucerna stojí u zdi.
-- **Lucerna** je na baterky. Chlupy jsou z umělé kožešiny kvůli alergiím.
-- **„SVĚTLO“** končí scénu hned, ať to řekne kdokoli, i vy.
+- **Dítě** je panenka zabalená v dečce a hráči nikdy nevidí obličej panenky. Skutečné dítě ve scéně být nesmí. Adél nedává panenku hráčům do ruky, hráči by panenku poznali.
+- **Téma:** někdo z hráčů mohl o dítě opravdu přijít. Průvodce před hrou upozorní všechny hráče najednou a řekne, že se mu hráč může ozvat stranou. Průvodce to pak potichu předá Adél a Tondovi. Adél a Tonda v tom případě hrají mírnější verzi z části „Když hráči něco udělají“.
+- **Dotek:** Adél ani Tonda se hráčů nedotýkají, ani když prosí.
+- **Průchod** se závěsem a dveře ven zůstávají volné. Stolička i lucerna stojí u zdi.
+- **Lucerna** je na baterky. Chlupy jsou z umělé kožešiny kvůli alergiím hráčů.
+- **„SVĚTLO“** končí scénu hned, ať to řekne hráč, průvodce, Adél, nebo Tonda.
 
-## Mezi skupinami
+## Co Adél a Tonda připraví mezi skupinami
 
-Z místa neodcházíte ani mezi skupinami. Za závěsem je předsíň, kudy později projde předchozí skupina do mučírny. Dokud ji tam slyšíte, mluvte jen šeptem.
+Adél ani Tonda neodcházejí z místa ani mezi skupinami. Za závěsem je předsíň, kudy předchozí skupina později projde do mučírny. Dokud Adél a Tonda předchozí skupinu v předsíni slyší, oba mluví jen šeptem.
 
-- [ ] Kresba a chlupy zpátky u Tondy.
-- [ ] Kříže zpátky na zeď a zamíchané. Ten s vážkou vám přinese průvodce, pro něj nechoďte.
-- [ ] Kříž s vážkou nevisí na kraji ani v úrovni očí.
-- [ ] Lahvička v dečce, obličej panenky zakrytý. **[N3]**
-- [ ] Závěs zatažený, vesničan není vidět.
-- [ ] Tahák složený textem dovnitř.
-- [ ] Napít se a protáhnout, Adél si na chvíli odloží panenku.
+- [ ] Tonda má u sebe kresbu služky a uzlík s chlupy.
+- [ ] Tonda pověsí kříže zpátky na zeď a zamíchá jejich pořadí. Kříž s vážkou přinese průvodce, Adél ani Tonda pro kříž nechodí.
+- [ ] Tonda pověsí kříž s vážkou tak, aby nevisel na kraji ani v úrovni očí hráčů.
+- [ ] Adél dá lahvičku do dečky a zakryje panence obličej. **[N3]**
+- [ ] Tonda zatáhne závěs tak, aby hráči neviděli vesničana.
+- [ ] Tonda složí tahák textem dovnitř.
+- [ ] Adél a Tonda se napijí a protáhnou, Adél na chvíli odloží panenku.
 
 ## Neschválené návrhy
 
-| Značka | Návrh | Když neplatí |
+| Značka | Návrh | Co se stane, když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Adél si brouká ukolébavku, kterou si píská i alchymista a hráči ji slyší ve sklepě. Všichni se musí domluvit na stejné melodii. | Adél jen tiše pláče |
-| [N2] | Adél tvrdí, že dítě spí | Větu vynechejte, Adél pláče |
-| [N3] | Doktor poslal sirup a lahvička s jeho znakem je v dečce | Vynechejte část 4 a řádky s touto značkou |
-| [N4] | Kříže visí na zdi po lidech, které vévoda odmítl. Na ostatních jsou jiné obrázky bez křídel, třeba ryba, had a klas. | Kříže leží ve vchodu na jiném místě a Tonda na ně jen ukáže |
-| [N5] | „Slibte mi, že bude hořet.“ | Adél řekne: „Čarodějnice musí zemřít.“ |
+| [N1] | Adél si brouká ukolébavku. Stejnou ukolébavku si píská alchymista a hráči ji slyší i ve sklepě. Herci se musí domluvit na stejné melodii. | Adél jen tiše pláče. |
+| [N2] | Adél tvrdí, že dítě spí. | Adél větu vynechá a pláče. |
+| [N3] | Doktor poslal rodičům sirup a lahvička s doktorovým znakem je v dečce. | Adél a Tonda vynechají část 4 a řádky se značkou [N3]. |
+| [N4] | Kříže visí na zdi a patří lidem, které vévoda odmítl. Na ostatních křížích jsou jiné obrázky bez křídel, třeba ryba, had a klas. | Kříže leží ve vchodu na jiném místě a Tonda na kříže jen ukáže. |
+| [N5] | Adél řekne: „Slibte mi, že ta čarodějnice bude hořet.“ | Adél řekne: „Čarodějnice musí zemřít.“ |
