@@ -107,8 +107,14 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Plyšová kočka k pitvě, plastový skalpel, náplň **[S]**
 - [ ] Černá barva kočky a vlasec na škubnutí tlapkou **[N]**
 - [ ] Vytištěný deník alchymisty, jeden výtisk navíc
-- [ ] Dopis katovi
+- [ ] Vytištěný dopis katovi (04-dopis-katovi.pdf)
 - [ ] Rozpracovaný protokol
+- [ ] Podnos pod kočku, který nepropouští vlhkost a schová pod sebou deník, dopis i protokol **[N]**
+- [ ] Miska na vnitřnosti z kočky, jednorázové rukavice pro hráče **[S]** a utěrky
+- [ ] Neprůhledný kotlík nebo hrnec na lektvar a míchátko
+- [ ] Průhledná plastová zkumavka s víčkem a žluté potravinářské barvivo do víčka **[N]**
+- [ ] Čísla 1 až 3 na nákresy lahviček **[N]**
+- [ ] Vytištěný tahák pro alchymistu a kožené desky s nápisem „Receptura“
 
 ## 5. Přízrak
 
@@ -208,4 +214,5 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Služka: znak vážky i znak covenu
 - [ ] Dva pohunci: tmavé haleny nebo pláště, kukly nebo kapuce **[N]**
 - [ ] Manželé: prosté venkovské oblečení, šátek pro Adél **[N]**
+- [ ] Alchymista: dlouhý plášť nebo zástěra, brýle **[N]**
 - [ ] Kuchařka a kuchtička: zástěry

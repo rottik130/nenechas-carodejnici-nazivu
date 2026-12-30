@@ -8,9 +8,11 @@
 - [Instrukce](instrukce.md): pravidla a bezpečí, plánky, pohyb dvou skupin, nápovědy, kněz, artefakty a co zbývá rozhodnout
 - [Alchymistův deník](04-denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](04-denik-alchymisty.pdf)
 - [Alchymistův protokol](04-protokol.md): krátká rekvizita pro zastávku 4, [verze k tisku](04-protokol.pdf)
+- [Alchymistův dopis katovi](04-dopis-katovi.md): krátká rekvizita pro zastávku 4, [verze k tisku](04-dopis-katovi.pdf)
 - [Text pro manžele](Texty/01-manzele.md): repliky a pokyny pro zastávku 1, [tahák k tisku](Texty/01-manzele-tahak.pdf)
 - [Text pro vévodu](Texty/02-vevoda.md): repliky a pokyny pro zastávku 2 od příchodu po odchod hráčů
 - [Text pro dceru](Texty/03-dcera.md): repliky a pokyny pro zastávku 3, [tahák k tisku](Texty/03-dcera-tahak.pdf)
+- [Text pro alchymistu](Texty/04-alchymista.md): repliky a pokyny pro zastávku 4, [tahák k tisku](Texty/04-alchymista-tahak.pdf)
 - [Zvací dopis](zvaci-dopis.pdf): pozvánka pro hráče k tisku nebo rozeslání, posílejte jim soubor, ne odkaz sem
 - [Zvuky](Zvuky/README.md): nahrávky ke hře, kdy je pustit, autoři a licence
 - [Nutné rekvizity](Nutn%C3%A9%20rekvizity.md): co sehnat, vyrobit a vytisknout, po místnostech
