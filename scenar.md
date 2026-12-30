@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:27
+Stav k 30. 12. 2026, 19:36
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -84,6 +84,28 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 - **Domluva přes zeď:** šatna sousedí s komorou, kde je hráč s vážkou. Bedna se svitkem je v šatně (rozhodnuto), takže si hráči můžou čísla říkat přes stěnu. Předem vyzkoušejte, jestli je slyšet. Jinak si je řeknou pootevřenými dveřmi komory.
 - **Šatna dcery** je její úkryt ve tmě. Hráči do ní nechodí a světlo tam nesvítí, takže nevidí, jak je hluboká.
 - **Dveře pokoje dcery** jsou hned vedle průchodu do šatny. Ela proto nikdy nestojí mezi hráči a dveřmi a zkolabuje směrem do šatny.
+
+## Plánek přízemí
+
+Hráči vstoupí shora do vchodu a projdou do předsíně, kde stojí klec s vesničanem. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Schody do patra jsou mezi chodbou a předsíní. Vpravo je chodbička s WC a komorou a z ní se odchází na zahradu, kde je les i soud.
+
+**Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, zahrada s lesem a soudem.
+
+**Co z plánku plyne, návrh**
+
+- **Předsíň je jediné místo, kde se skupiny můžou potkat.** První skupina přes ni jde od milenky do mučírny, druhá od vchodu ke schodům. Průvodce proto první skupinu od milenky pustí, až když druhý ohlásí, že jsou jeho hráči nahoře.
+- **Klec za závěsem:** mezi vchodem a předsíní nejsou dveře. Závěs v průchodu schová vesničana, dokud hráči mluví s rodiči, jinak by lekačka u klece nefungovala.
+- **Mučírna sousedí s milenkou.** Dokud je skupina u milenky, kat i vězeňkyně jsou potichu.
+- **Vesničan po mučírně:** klec je hned naproti dveřím katovny, takže druhé setkání vyjde samo cestou ven.
+- **Na zahradě je vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
+- **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
+
+**Zatím není jasné**
+
+- Kudy se jde z předsíně do chodbičky k zahradě. Na plánku je mezi nimi plná zeď.
+- Kde přesně je mříž.
+- Kde je vchod do sklepa.
+- Kde sedí herec s nápovědou. Lepší je chodba než předsíň, protože předsíní procházejí obě skupiny.
 
 ## Nápovědy v přízemí
 
@@ -538,4 +560,4 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Je lesní čarodějnice matkou milenky?
 - [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
-- [ ] Koná se soud venku, nebo uvnitř? Na tom závisí, zda smí být skutečný oheň.
+- [ ] Soud je venku na zahradě. Bude tam skutečný oheň, nebo jen světelný efekt?

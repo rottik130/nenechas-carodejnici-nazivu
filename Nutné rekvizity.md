@@ -48,6 +48,7 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Kresba služky s nápisem „Viděli jsme ji u okna, když dítě přestalo dýchat“
 - [ ] Černé kočičí chlupy (umělá kožešina)
 - [ ] Několik křížů, jeden s vážkou
+- [ ] Tmavý závěs do průchodu mezi vchodem a předsíní, aby klec nebyla vidět předem **[N]**
 - [ ] Klec pro vesničana, která jde zevnitř otevřít, podložka a voda
 - [ ] Lucerna
 - [ ] Prázdná lahvička od sirupu se znakem alchymisty **[N]**
@@ -175,9 +176,9 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Hnědý pečicí papír a silný fix na znak **[S]**
 - [ ] Kříž s LED páskem s efektem plamene
 - [ ] Papírové kartičky s pečetí sedmi artefaktů k pálení **[S] [N]**
-- [ ] Kovový koš nebo ohniště, jen pokud bude soud venku
+- [ ] Kovový koš nebo ohniště, jen pokud bude u soudu skutečný oheň
 - [ ] Hasicí přístroj a kbelík vody
-- [ ] Reproduktor k Michalovu telefonu
+- [ ] Reproduktor k Michalovu telefonu, na zahradu, tedy na baterii
 - [ ] Nahrávky čtyř konců stažené v telefonu
 - [ ] Přetržený provaz do dobrého konce **[N]**
 
