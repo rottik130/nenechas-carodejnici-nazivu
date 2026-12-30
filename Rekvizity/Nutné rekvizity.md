@@ -120,7 +120,11 @@ Každá skupina potřebuje vlastní sadu.
 
 - [ ] Police připevněné ke zdi, staré knihy, sušené bylinky
 - [ ] Plastové lahvičky různých tvarů, správná podle každého nákresu
-- [ ] Zatemnění oken
+- [ ] Levandule kvůli vůni
+- [ ] Teplé vrstvy pod kostým a teplé boty pro Elišku **[N]**
+- [ ] Ohřívací polštářky, termoska, deka, stolička a podložka pro Elišku **[N]**
+- [ ] Náhradní baterka pro Elišku **[N]**
+- [ ] Svíticí páska na vnitřní hranu dveří skladu **[N]**
 - [ ] Svíticí tyčinka pro hráče, který se bojí tmy **[S] [N]**
 
 ## 6. Kuchyně

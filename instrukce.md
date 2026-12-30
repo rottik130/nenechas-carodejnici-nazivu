@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 21:02
+Stav k 30. 12. 2026, 21:19
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -57,7 +57,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 - **V patře je vždy jen jedna skupina.** Druhá tam přijde, až když je první u milenky, takže se na chodbě nepotkají. Patro musí být prázdné, než průvodce další skupinu pustí po schodech nahoru.
 - **Prsten v komoře:** rozhodnuto. Komoda s vážkou a hlavolamem stojí v komoře, ne za zástěnou. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
 - **Průvodce na chodbě:** když hráči odcházejí od dcery, stojí mezi jejími dveřmi a schody, aby nikdo vyděšený neběžel dolů.
-- **Sklad:** hráč z něj uteče vždy do laboratoře, nikdy ke schodům. Cesta od skladu přes laboratoř na chodbu proto musí zůstat volná a obě dveře odemčené, i kvůli Elišce.
+- **Sklad:** hráč z něj uteče vždy do laboratoře, nikdy ke schodům. Cesta od skladu přes laboratoř na chodbu proto musí zůstat volná a obě dveře odemčené, i kvůli Elišce. Sklad nemá okno ani topení, takže je v něm úplná tma a zima.
 - **Tenká stěna:** pokoj dcery sousedí se skladem. Dokud jsou hráči u dcery, je přízrak potichu.
 - **Pískání na chodbě:** alchymista si píská ukolébavku při otevřených dveřích, dokud k němu hráči nepřijdou. Nemusí se s nikým sladit a hráči melodii poznají dřív než jeho.
 

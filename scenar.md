@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:04
+Stav k 30. 12. 2026, 21:19
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -199,6 +199,8 @@ Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na
 
 **Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, dostane slabou svítící tyčinku a hra pokračuje.
 
+**Zima a tma, návrh:** Eliška je ve skladu celou hru, proto má pod kostýmem teplé vrstvy, teplé boty, ohřívací polštářky, termosku a místo k sezení s podložkou a dekou. Mezi skupinami se jí průvodce zeptá, jestli jí není zima. Do skladu nepatří plynové topení ani oheň, protože se tam nedá větrat. Bez okna je po zhasnutí tma úplná, proto dveře do laboratoře zůstávají jen přivřené, na jejich vnitřní hraně je svíticí páska a Eliška má u sebe i náhradní baterku.
+
 ### Repliky
 
 **Návrh**
@@ -209,7 +211,7 @@ Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na
 
 ### Atmosféra
 
-Úplná tma, chlad z otevřeného okna, vůně levandule a prachu. Vůně je tu první znamení, že přízrak stojí blízko.
+Úplná tma a opravdová zima, protože sklad nemá okno ani topení. Voní tu levandule a prach. Vůně je tu první znamení, že přízrak stojí blízko.
 
 ### Lekačka
 
