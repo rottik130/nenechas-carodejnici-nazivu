@@ -93,7 +93,7 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesnič
 
 **Co z plánku plyne, návrh**
 
-- **Předsíň je jediné místo, kde se skupiny můžou potkat.** První skupina přes ni jde od milenky do mučírny, druhá od vchodu ke schodům. Průvodce proto první skupinu od milenky pustí, až když druhý ohlásí, že jsou jeho hráči nahoře.
+- **Předsíň je hlavní místo, kde se skupiny můžou potkat.** První skupina přes ni jde od milenky do mučírny, druhá od vchodu ke schodům. Průvodce proto první skupinu od milenky pustí, až když druhý ohlásí, že jsou jeho hráči nahoře.
 - **Klec za závěsem:** mezi vchodem a předsíní nejsou dveře. Závěs v průchodu schová vesničana, dokud hráči mluví s rodiči, jinak by lekačka u klece nefungovala.
 - **Mučírna sousedí s milenkou.** Dokud je skupina u milenky, kat i vězeňkyně jsou potichu.
 - **Vesničan po mučírně:** klec je hned naproti dveřím katovny, takže druhé setkání vyjde samo cestou ven.
