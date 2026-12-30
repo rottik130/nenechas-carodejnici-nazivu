@@ -4,7 +4,8 @@
 
 **Pozor, repozitář prozrazuje celý děj. Hráčům ho neukazujte.**
 
-- [Scénář po místnostech](scenar.md): průběh, repliky, lekačky, atmosféra, bezpečí a seznam rekvizit
+- [Scénář po místnostech](scenar.md): co se na zámku opravdu stalo a jednotlivé místnosti, u místností s hotovým textem pro herce jen shrnutí a odkaz
+- [Instrukce](instrukce.md): pravidla a bezpečí, plánky, pohyb dvou skupin, nápovědy, kněz, artefakty a co zbývá rozhodnout
 - [Alchymistův deník](04-denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](04-denik-alchymisty.pdf)
 - [Alchymistův protokol](04-protokol.md): krátká rekvizita pro zastávku 4, [verze k tisku](04-protokol.pdf)
 - [Text pro manžele](Texty/01-manzele.md): repliky a pokyny pro zastávku 1, [tahák k tisku](Texty/01-manzele-tahak.pdf)
@@ -16,4 +17,4 @@
 
 Číslo na začátku názvu souboru je číslo místnosti ze scénáře. Soubory bez čísla se týkají celé hry.
 
-Co je ve scénáři označené slovem „Návrh“, ještě není schválené.
+Co je ve scénáři nebo v instrukcích označené slovem „Návrh“, ještě není schválené.
