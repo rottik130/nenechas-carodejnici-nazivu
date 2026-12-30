@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:02
+Stav k 30. 12. 2026, 21:04
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -158,22 +158,15 @@ Skutečný viník je zábavný, ochotný a trochu trapný. Hráči se mu mají s
 
 ### Instrukce pro herce
 
+- Tanyny se řídí svým textem a tahákem.
+
 **Návrh:** pitvaná kočka je černá a patřila služce. Kdo si vzpomene na chlupy z první scény, pochopí, že se nikdo v kočku neproměnil.
 
 **Bezpečí:** místo fenolftaleinu použijte vývar z červeného zelí, který se s jedlou sodou nebo octem také přebarví a není škodlivý. Kočka je plyšová s náplní z vařených špaget a skalpel je z plastu. Nic v laboratoři se nepije.
 
 ### Repliky
 
-**Z podkladů**
-
-- U ampulky s vážkou: „Tento vzorek jsem neodebíral já, ale tak co už, zkusíme to… ale tato krev se mi zdá nějaká zkažená.“
-- „To víte, ona tam taky chodila. Hrála si na lékaře. Víte, o kom mluvím. Ta služka.“
-
-**Návrh**
-
-- „Smrt je jen nedostatek trpělivosti.“
-- Při předání kamene: „Můj první úspěch. Nosím ho u sebe od prvního pokusu. Půjčuji, nedávám.“
-- Když se hráč zeptá na vévodkyni, poprvé přestane žertovat: „Vévodkyně byla uspokojivá.“
+Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/04-alchymista.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/04-alchymista-tahak.pdf).
 
 ### Atmosféra
 
