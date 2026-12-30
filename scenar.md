@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:30
+Stav k 30. 12. 2026, 21:41
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -236,9 +236,7 @@ Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od
 
 ### Instrukce pro herce
 
-**Kuchařka je Polka.** Česky mluví se silným přízvukem a občas přejde úplně do polštiny. **Návrh, kdy:** když se vzteká, když se bojí a když jí uklouzne něco, co nemá říkat. Pokyny k úkolu řekne vždy česky, nebo je po ní česky zopakuje kuchtička.
-
-**Návrh, jak na přízvuk:** přízvuk dávejte na předposlední slabiku, samohlásky nedlužte a místo „ř“ říkejte „ž“ nebo „š“. Například: „Tak mi pojďte pomoct s testem. Musite vybrat to spravne vejce, pšece!“
+**Kuchařka je Polka.** Přízvuk má přirozeně, české repliky říká běžnou češtinou a občas přejde úplně do polštiny. **Návrh, kdy:** když se vzteká, když se bojí a když jí uklouzne něco, co nemá říkat. Pokyny k úkolu řekne vždy česky, nebo je po ní česky zopakuje kuchtička.
 
 **Bezpečí:** vejce vyfoukněte, vypláchněte horkou vodou a naplňte potravinářskou barvou se sirupem. Obrázek zalaminujte. Syrové vejce nepřijde ke skutečnému jídlu a hráči si umyjí ruce. Sporák je mimo jejich dosah.
 
