@@ -1,0 +1,472 @@
+# Nenecháš čarodějnici naživu: scénář po místnostech
+
+Stav k 30. 12. 2026
+
+Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
+
+**Jak číst:** co je označené slovem **Návrh**, v podkladech není a čeká na schválení. Řádky **Lekačka**, **Atmosféra** a **Bezpečí** jsou také návrhy, pokud u nich nestojí „z podkladů“.
+
+## Co se na zámku opravdu stalo
+
+Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořadí.
+
+1. Coven chce panství. Matka milenky, mocná čarodějnice, učí dceru, že vévoda je slabý muž. **Návrh:** matka je přímo čarodějnice z temného lesa, takže hráči na konci potkají autorku dopisů z obýváku.
+2. **Návrh:** coven dá alchymistovi návod na kletbu a on za to dostane lidi na pokusy. Coven získá vévodu bez manželky a bez dědičky.
+3. Vévodkyně onemocní. **Návrh:** vévoda si k ní alchymistu pozve poprvé. Ten jí každou noc podává lektvar, po kterém ztrácí vůli, jak píše ve svém dopise.
+4. Vévodkyně se promění ve strigu a zakousne svou služebnou, dnešní přízrak. Vévoda ji zavře do sklepa a všem řekne, že zemřela.
+5. Služka, která od covenu odešla, chce vévodkyni pustit ven. Vévoda jí v tom zabrání.
+6. Onemocní dcera a lékaři nepomohou. **Návrh:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
+7. Služka chodí tajně za dcerou a kuchařka jí každou noc dává bylinkový odvar, který proměnu zpomaluje.
+8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Návrh:** dítě zabil sirup, který rodičům poslal alchymista. Služka to zjistila a přišla pozdě.
+9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí.
+10. Přijíždějí hráči.
+
+**Návrh: vážka je stopa služky.** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Vysvětlení může být jedno: vážka byla osobní znak vévodkyně a služka ho od ní dostala. Kde je vážka, tam někdo pomáhal. Hráči to pochopí až u soudu, když ji uvidí na obviněné.
+
+## Slabá místa v ději a návrh řešení
+
+Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou úpravou důkazu a scénář níže s těmito úpravami počítá.
+
+| Co nesedí | Návrh řešení | Co se změní |
+| --- | --- | --- |
+| Striga ve sklepě mluví, ale podle deníku „není schopna lidské řeči“. | Striga mlčí jen před alchymistou. Jeho protokol přiznává, že si subjekt „zachoval vzpomínky“, takže se v deníku zkrátka spletl. | Připsat do deníku: „Mlčí. Nebo mlčí jen přede mnou?“ |
+| Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
+| Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
+| Alchymistův znak je na ampulce i na mašli, od něj samotného mají kámen. | Znak na cizí věci ukazuje, na co sáhl. Jeho vlastní věc je kámen. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
+| Není jasné, kdo zabil dítě z první scény. | Sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
+
+## Pravidla pro všechny scény
+
+**Stop slovo je „SVĚTLO“.** Kdokoli ho řekne, hráč i herec, a scéna hned končí, rozsvítí se a průvodce přijde. Průvodce ho hráčům řekne ještě před dveřmi a nechá je ho zopakovat.
+
+**Před hrou se průvodce zeptá** na epilepsii, srdeční potíže, těhotenství, klaustrofobii, astma, strach z pavouků a alergie, hlavně na vejce a bylinky. Komu něco nesedí, ten jde na kritickém místě jinou cestou.
+
+- **Dotek:** herci se hráčů nedotýkají. Výjimkou je přízrak, jen na rameno nebo předloktí a jen u toho, kdo s tím předem souhlasil.
+- **Tma:** podlaha je v tmavých místnostech prázdná, rohy obalené a schody označené svítící páskou. V každé je herec nebo technik s baterkou v ruce.
+- **Blikání:** světlo zhasíná a rozsvěcí se nejvýš jednou za tři sekundy, nikdy jako stroboskop.
+- **Dveře:** nikdo není opravdu zamčený. Klec, pokoj dcery i sklep jdou zevnitř otevřít jedním pohybem.
+- **Oheň:** uvnitř jen svíčky na baterky. Otevřený oheň smí být pouze venku u soudu, pokud vůbec.
+- **Lekačka u schodů:** nikdy. Hráč se smí leknout, až když stojí na rovné zemi.
+
+**Jak dávkovat strach.** Po každé silné lekačce následuje klidnější scéna, jinak si hráči zvyknou. Vrcholy jsou čtyři: dcera, přízrak, sklep a les. Kuchyně a začátek u milenky jsou schválně teplé a vtipné, protože po nich sklep a rituál zapůsobí víc.
+
+**Jeden zvuk pro celý zámek.** Škrábání drápů po kameni zazní tiše u vévody, hlasitěji u dcery, pod podlahou kuchyně a naplno ve sklepě. Hráči poznají, že ho slyšeli celou dobu.
+
+## Dvě skupiny v areálu
+
+V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve své místnosti. Co se má z jiné postavy ozvat jinde, jde z reproduktoru. Mezi místnostmi chodí jen průvodci a kněz, který je putovní už v podkladech.
+
+**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce vysílačkou nebo telefonem, ne hodiny.
+
+- **Vesničan:** druhá skupina projde kolem klece dřív, než první přijde k mučírně. Než průvodce přivede svou skupinu ke kleci, ověří u druhého, že je volná.
+- **Kněz:** nejdřív odbaví první skupinu v mučírně a u lana, pak jde k dceři. Když nestihne dojít, scéna u dcery proběhne bez něj.
+- **Průvodci:** jsou potřeba dva, jeden na skupinu po celou cestu.
+- **Příprava po odchodu skupiny:** herec vrátí místnost do původního stavu sám. Vejce, provaz, lahvičky, kostičky, panenky a důkaz v hrobě mají náhradní sadu po ruce.
+
+## 1. Manželský pár a brána (Adél, Tonda, Jarda)
+
+Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim rodičů bude líto, tím lépe zafunguje zvrat.
+
+1. Adél drží mrtvé dítě a pláče. Tonda ji utěšuje a prosí hráče o spravedlnost, protože vévoda je odmítá přijmout.
+2. Ukážou kresbu služky a černé kočičí chlupy z parapetu.
+3. **Návrh:** Tonda mimochodem zmíní sirup. Hráči tomu teď nemají přikládat váhu, vrátí se jim to v laboratoři.
+4. Hráči hledají mezi kříži ten s vážkou.
+5. Za dveřmi je v kleci vesničan a bez správného kříže je dál nepustí.
+
+**Repliky z podkladů**
+
+- „Ona se proměnila v černou kočku a naše dítě zemřelo.“
+- „Viděli jsme ji u okna, když dítě přestalo dýchat.“
+
+**Repliky, návrh**
+
+- Tonda: „Den předtím nám pan doktor ze zámku poslal sirup. Hodný člověk. Ani si nevzal peníze.“
+- Adél, při odchodu hráčů: „Slibte mi, že bude hořet.“
+- Vesničan u špatného kříže: „Tenhle nosí každej! Já chci ten, co má křídla!“
+
+**Lekačka:** vesničan mlčí schoulený pod dekou a vypadá jako hromada hadrů. Když se hráči přiblíží na dva metry, vrhne se na mříž.
+
+**Atmosféra:** jedna lucerna, vítr z reproduktoru, tichá ukolébavka, kterou si Adél brouká. Stejnou melodii později uslyší ve sklepě.
+
+**Bezpečí:** klec stojí pevně, dvířka se zevnitř otevřou zatlačením a Jarda má uvnitř podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
+
+## 2. Vévoda Perington (Milan)
+
+Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
+
+1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
+2. Zasteskne se mu po prstenu a jednoho hráče pošle za zástěnu na chodbu.
+3. Hráč na chodbě najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
+4. Hráč u vévody hledá bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
+5. Slovo otevře hlavolam v komodě na chodbě a v něm je prsten.
+6. **Návrh:** kolem prstenu je omotaný proužek papíru s kódem k pokoji dcery. Podklady říkají, že kód získají zároveň s prstenem, ale ne odkud.
+7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
+
+**Repliky z podkladů (nápovědy)**
+
+- „Já být na vašem místě, šel bych se vašeho kolegy zeptat, co tam vidí.“
+- „Zkusil bych hledat něco se stejným číslem.“
+- „Zkusil bych hledat předmět, do kterého jde napsat toto slovo.“
+
+**Repliky, návrh**
+
+- „Když tu doktor byl poprvé…“ Zarazí se. „Chci říct, když přijel.“
+- Když hráči nahlas přečtou STRIGA: „To slovo se v tomhle domě neříká.“
+- Na otázku, kde je manželka pohřbená: „Dole.“ A změní téma.
+
+**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“
+
+**Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže. Zpod podlahy se ozve první tiché škrábání a on ho okatě přeslechne.
+
+**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V komůrce nesmí být nic ostrého.
+
+## 3. Dcera (Ela)
+
+První velký strach večera. Hráči mají odejít s pocitem, že dívka je oběť, i když se jí bojí.
+
+1. Dcera leží v posteli, vnímá je a mluví normálně. Za kotník je přivázaná provazem.
+2. Upadne do transu a šeptá.
+3. Světla zhasnou, pod postelí se rozsvítí znak a nastane úplné ticho.
+4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
+5. Hráči odsunou postel a obkreslují znak z podlahy. Za tmy se dcera blíží, za světla uskočí.
+6. **Návrh:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
+7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Na stole je lékařský záznam se znakem alchymisty.
+
+**Repliky z podkladů**
+
+- „Ona byla hodná, chovala se ke mně mile… když přišel on, přinášel jen bolest.“
+- „V noci slyším zvuky ze sklepa… jako by mě volaly.“
+
+**Repliky, návrh**
+
+- „Mám hlad. Ale jídlo mi nechutná.“
+- Ve tmě, těsně u hráčů: „Voníš jako naše kuchařka.“
+
+**Lekačka:** první dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb.
+
+**Atmosféra:** zatuchlá místnost, zakryté zrcadlo a pomalé kapání. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
+
+**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Tma trvá nejvýš deset sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
+
+## 4. Alchymista (Tanyny)
+
+Skutečný viník je zábavný, ochotný a trochu trapný. Hráči se mu mají smát, aby je u soudu zamrazilo.
+
+1. Přivítá je, že jdou akorát, a chlubí se, kolik lidí už zachránil.
+2. K „léčivému“ lektvaru mu chybí přísada. Jednoho hráče pošle do skladu k přízraku.
+3. Druhý hráč zůstane, podle nákresu popisuje lahvičku a přitom pomáhá pitvat kočku.
+4. Běží sypací hodiny. Když čas dojde, dostanou jiný nákres a začínají znovu.
+5. Alchymista odlije trochu krve do lektvaru a ampulku vrátí.
+6. Hráči dostanou svítící kámen a název barvy, žlutou. Budou ji potřebovat v kuchyni.
+7. K nalezení je experimentální deník, dopis katovi a rozpracovaný protokol.
+
+**Návrh:** pitvaná kočka je černá a patřila služce. Kdo si vzpomene na chlupy z první scény, pochopí, že se nikdo v kočku neproměnil.
+
+**Repliky z podkladů**
+
+- U ampulky s vážkou: „Tento vzorek jsem neodebíral já, ale tak co už, zkusíme to… ale tato krev se mi zdá nějaká zkažená.“
+- „To víte, ona tam taky chodila. Hrála si na lékaře. Víte, o kom mluvím. Ta služka.“
+
+**Repliky, návrh**
+
+- „Smrt je jen nedostatek trpělivosti.“
+- Při předání kamene: „Můj první úspěch. Nosím ho u sebe od prvního pokusu. Půjčuji, nedávám.“
+- Když se hráč zeptá na vévodkyni, poprvé přestane žertovat: „Vévodkyně byla uspokojivá.“
+
+**Lekačka:** kočka pod skalpelem škubne tlapkou, táhne se za ni vlascem. Přijde to ve chvíli, kdy se hráč konečně přestane ošklíbat.
+
+**Atmosféra:** barevně podsvícené nádoby, bublání akvarijního motorku a veselé pískání. Píská ukolébavku z první scény.
+
+**Bezpečí:** místo fenolftaleinu použijte vývar z červeného zelí, který se s jedlou sodou nebo octem také přebarví a není škodlivý. Kočka je plyšová s náplní z vařených špaget a skalpel je z plastu. Nic v laboratoři se nepije.
+
+## 5. Přízrak ve skladu (Eliška)
+
+Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na tichu, ne na křiku.
+
+1. Hráč po hmatu hledá lahvičku podle popisu kolegy vedle.
+2. Nejdřív se neděje nic. Pak někdo dýchá.
+3. Přízrak něco shodí, zašeptá, případně se letmo dotkne ramene.
+4. Když hráč najde správnou lahvičku, přízrak zařve a hráč uteče zpátky k alchymistovi. Přízrak zůstává ve skladu.
+
+**Návrh:** přízrak má vlastní prosbu. Ten, kdo se ho na něco zeptá, dostane stopu, že ho zabila vévodkyně.
+
+**Repliky, návrh**
+
+- Šeptem: „To není tvoje.“
+- „Česala jsem jí vlasy. Každý večer. A pak měla hlad.“
+- „Ona není mrtvá. Já ano.“
+
+**Lekačka:** přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví a hlas se ozve podruhé, tentokrát těsně za ním.
+
+**Atmosféra:** úplná tma, chlad z otevřeného okna, vůně levandule a prachu. Vůně je tu první znamení, že přízrak stojí blízko.
+
+**Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, dostane slabou svítící tyčinku a hra pokračuje.
+
+## 6. Kuchyně (Karol, Verča)
+
+Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od někoho, komu se dá věřit.
+
+1. Kuchařka peskuje kuchtičku kvůli ztracené lžičce s vážkou a zapojí do hledání i hráče.
+2. Lžička byla dar od služky. Kuchtička ji nakonec přinese sama.
+3. Hráči vyberou z deseti vajec to se žlutým bodem a rozklepnou ho do mísy, ne do těsta. Vypadne obrázek pro skládačku ve sklepě.
+4. Špatné vejce je plné krve. Po dvou špatných je průvodce pošle k nápovědě.
+5. Kuchařka je pošle do sklepa pro víno pro komtesu.
+6. Odnesou si obrázek a svazek bylin. K nalezení je recept na odvar a dopis o červeném mléku.
+
+**Repliky z podkladů**
+
+- „Tak mi pojďte alespoň pomoct s těstem. Když už jste tady, tak ať jste k něčemu užiteční.“
+- „Fuj, to jsou mi věci.“
+- „Tak se snažila pomoct, a teď ji chcete, chudinku, obvinit!“
+- „Najdete ho ve sklepě. Ale tam já nechodím, dějí se tam divné věci.“
+
+**Repliky, návrh**
+
+- Při předání bylin: „Schovejte to. A kdyby se doktor ptal, je to do polévky.“
+- Kuchtička zapomene na roli: „Včera to dole zpívalo.“ Kuchařka ji okřikne.
+
+**Lekačka:** jen malá. Uprostřed hovoru to pod podlahou třikrát zaškrábe, obě ženy ztuhnou a pak pokračují, jako by nic. Nadávky v polštině (z podkladů) fungují jako komická úleva hned potom.
+
+**Atmosféra:** teplo, vůně guláše, praskání, žluté světlo. Jediná místnost, kde se hráči cítí vítaní.
+
+**Bezpečí:** vejce vyfoukněte, vypláchněte horkou vodou a naplňte potravinářskou barvou se sirupem. Obrázek zalaminujte. Syrové vejce nepřijde ke skutečnému jídlu a hráči si umyjí ruce. Sporák je mimo jejich dosah.
+
+## 7. Šlechtična ve sklepě (maminka Elišky)
+
+Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijdou pro víno a najdou vévodkyni, která měla být mrtvá.
+
+1. Průvodce rozsvítí schody a hráči sejdou. Teprve dole světlo zeslábne.
+2. Bedna s vínem je zamčená a striga není vidět. Je slyšet jen škrábání drápů.
+3. Striga se ukáže a dá hádanku. Za správnou odpověď vydá klíč od zámečku s ptáčky.
+4. Během toho hráči skládají obrazec z kuřecích kostiček podle obrázku z vejce. Hotový obrazec je chrání.
+5. Když si odběhnou pro nápovědu, striga jim kostičky rozhází. Tom odpověď neprozradí, jen napoví.
+6. Odnesou víno. K nalezení je lékařský záznam a prkno s vyrytým nápisem.
+
+**Návrh, proč striga mluví:** říká jen to, co si pamatuje z doby, kdy byla člověkem. Mluví v útržcích, broukne ukolébavku a uprostřed věty zapomene, kam mířila. Před alchymistou vždy mlčela.
+
+**Návrh, hádanka.** Podklady její znění neobsahují, tady jsou dvě:
+
+> Mám zuby, a přece nekoušu.\
+Každý večer jsem hladil vlasy paní,\
+teď ležím v prachu. Co jsem?
+
+Odpověď je **hřeben**. Navazuje na přízrak, který jí česal vlasy.
+
+> Čím víc mě je, tím méně vidíš. Bydlím tu s ní a nepotřebuji klíč.
+
+Odpověď je **tma**. Je to lehčí náhradní hádanka pro skupinu, která se trápí.
+
+**Repliky z podkladů**
+
+- „Konečně nové masíčko. No pojďte k mamince.“
+- „Tik ťak, tik ťak.“
+
+**Repliky, návrh**
+
+- „Měla jsem holčičku. Je… je ještě malá?“
+- Když uvidí prsten: „Ten… mi dal, než zamkl.“
+- Když hráči odcházejí s vínem: „Neříkejte mu, že mluvím.“
+
+**Lekačka:** hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga celou dobu sedí nehybně pod plachtou na opačné straně. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
+
+**Atmosféra:** podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s teplým světlem, kaluž a mokré obklady stačí.
+
+**Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
+
+## 8. Milenka (Bára)
+
+Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zámku opravdu je, jen to není služka.
+
+1. Milenka je zpraží, vezme si víno a s každým lokem prozradí víc: majetek, výměna personálu, plány se zámkem.
+2. Hráči čtou její deník s hádankou. Odpověď je teplo, respektive termokamera.
+3. Milenka stále ukazuje na obraz vévody. Truhla na obraze vypadá stejně jako ta v místnosti a uvnitř je termokamera.
+4. Na obraze termokamera ukáže nápis: „Podle (znak) poznáš čarodějnici.“ Milenka má znak covenu na sobě.
+5. Když se zeptají „Ty jsi čarodějnice?“, světla potemní. Mluví cizím jazykem, kreslí prstem na zrcadlo a její obličej se změní.
+6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu.
+
+**Návrh:** kozu neobětovat ve scéně. Hlava zůstane jako dekorace pod látkou a milenka ji při rituálu jen odkryje. Je to rychlejší, čistší a nikdo nemusí uklízet mezi skupinami.
+
+**Repliky z podkladů**
+
+- „Co tady pohledáváte? Kdo vám dovolil vstoupit do mých komnat?“
+- „Nevíte si rady, co? Když se mě správně zeptáte, tak vám pomůžu. Kdo jsem? No hádejte, kdo jsem?“
+
+**Repliky, návrh**
+
+- „Vévoda truchlí už tak dlouho. Někdo ho musí utěšit. A někdo po něm musí dědit.“
+- O strize: „Ta dole? Ta mi to víno vždycky hlídá nejlíp.“
+- Nejvíc mrazivá věta patří na konec, střízlivě: „A komu to řeknete? Soudci?“
+
+**Lekačka:** zrcadlo. Milenka kreslí znak zády k hráčům a její odraz se na ně dívá. Světlo zhasne na dvě vteřiny a v zrcadle svítí zespodu jen její nalíčená tvář. Líčení UV barvou je za normálního světla neviditelné.
+
+**Atmosféra:** parfém, gramofon, červené světlo. Při rituálu hudba zpomalí, až se zastaví.
+
+**Bezpečí:** Bára pije hroznový džus, jinak by se po několika skupinách opila doopravdy. Odporový drát za obrazem napájejte jen bezpečným zdrojem 12 V s pojistkou, držte ho pod 45 °C, upevněte ho na nehořlavou podložku a nenechávejte zapnutý bez dozoru.
+
+## 9. Mučírna (Standa, Danča)
+
+Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. Falešná stopa proti služce je tu nejsilnější.
+
+1. Kat přivítá hráče a představí vězeňkyni. Položí jednu otázku a výslech předá jim.
+2. Hráči se ptají, kat mezitím mučí.
+3. Vězeňkyně se „prořekne“ a obviní služku. Obě nosí znak covenu.
+4. **Návrh:** když se hráči zeptají na muže z laboratoře nebo na dívku, změní tón a řekne pravdu. Odměna je tedy za dobrou otázku, ne za další bolest.
+5. K nalezení je účet za tři těla, záznam výslechu a výpověď vězeňkyně.
+6. **Návrh:** kůstku dá hráčům kat jako „pozornost podniku“. Je na ní cedulka s číslem dodávky z účtu. V podkladech kůstka je, ale chybí, jak se k ní dostanou.
+
+**Repliky z podkladů**
+
+- Kat: „Proč to dělám já? Tohle je přece vaše práce.“
+- Vězeňkyně: „To celou dobu dělá ona! Spoléhá na to, že ji propustíte. Vždycky se chová tak mile a vždycky jí to projde!“
+- „Vždyť nosí stejné znamení jako já!“
+- „Služka byla jednou z nás. Ale už není. Ona se snažila dívku zachránit.“
+
+**Repliky, návrh**
+
+- Kat: „Doktor platí dobře. A nikdy se neptá, jestli už nedýchali.“
+- Vězeňkyně, šeptem: „Slíbil nám ji celou. Teď si ji nechává pro sebe.“
+
+**Lekačka:** chybějící efekt může být ticho. Kat přiloží cejch, zasyčí to a vězeňkyně zmlkne s hlavou na prsou. Pět vteřin nic. Když se k ní hráč skloní, prudce zvedne hlavu a zařve jméno, které slyšela při představování.
+
+**Vyříznutí jazyka** nechte až na úplný konec, zády k hráčům. Kat se otočí a hodí do misky želatinový jazyk. Hráči tak neuvidí trik a pochopí, že víc už se nedozvědí.
+
+**Atmosféra:** kapající voda, studené kachličky, jedna holá žárovka. Kat si uklízí nástroje pečlivě jako zubař.
+
+**Bezpečí:** cejch je studený, konec svítí červenou LED a syčení jde z reproduktoru. Pouta mají rychlé rozepnutí a Danča ho má v ruce. Skutečné nástroje do scény nepatří. Voda a elektřina v koupelně musí být od sebe, vše na baterky.
+
+## 10. Bláznivý vesničan (Jarda)
+
+Jarda je celou dobu v jedné kleci. Skupina ho potká dvakrát: na začátku jí brání ve vstupu a u mučírny ji mate i radí. Býval zahradník a u alchymisty viděl, co neměl.
+
+**Návrh, jednoduché pravidlo pro Jardu:** když se drží mříže oběma rukama, mluví pravdu. Když se houpe, plácá nesmysly. Pozorní hráči na to přijdou a budou se k němu vracet.
+
+| Pravdy, návrh | Nesmysly, návrh |
+| --- | --- |
+| „Zakopával jsem pytle. Pytle se nehýbou. Jeden se hýbal.“ | „Měsíc je vejce! Kdo ho snesl?“ |
+| „Paní pohřbili bez paní. Rakev byla lehká, nesl jsem ji.“ | „Mrkev mě sleduje. Zespoda.“ |
+| „Porodní bába to taky viděla. Kde je bába?“ | „Nejsem v kleci. To vy jste venku.“ |
+| „Dvakrát přijel! Dvakrát!“ | „Pozor na kněze, má dvě kolena!“ |
+
+**Lekačka:** nic nového. Druhé setkání je děsivější, když je vesničan klidný, sedí a řekne: „Už jste u ní byli, že jo. Je to na vás cítit.“
+
+**Bezpečí:** průvodce před mučírnou počká, až předchozí skupina projde, aby se nepotkaly ve dveřích (z podkladů).
+
+## 11. Temný les (Dana)
+
+Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou venku, ve tmě a na laně.
+
+1. Kněz hráče připoutá k vodicímu lanu. Na dveřích ven je znak covenu.
+2. Prolezou po čtyřech zeleně nasvíceným tunelem se sítí, větvemi a rukama.
+3. Najdou seznam jmen a k nim panenky se stejnými symboly. Vzadu na nich jsou části zprávy.
+4. Zpráva zní: „Tam, kde kořeny objímají mrtvé.“ Ukazuje na starý hrob se zlomeným náhrobkem.
+5. V hrobě je poslední důkaz. **Návrh:** je to krabička s útržkem zprávy, podivným dopisem a návodem na kletbu.
+6. Čarodějnice je najde a předvede své vystoupení. Hráči hledají cestu ven, kde je průvodce odpoutá. Jednu panenku si odnesou.
+
+**Návrh, seznam covenu.** Ten samý list leží i u milenky. Vaše vtipná jména klidně nechte, důležitý je symbol a jedno škrtnuté jméno.
+
+| Jméno | Symbol | Kdo to je | Zadní strana panenky |
+| --- | --- | --- | --- |
+| Voršila | vrána | čarodějnice z lesa | „Tam,“ |
+| Rozálie | had | milenka | „kde kořeny“ |
+| Dorota | můra | vězeňkyně | „objímají“ |
+| Sibyla | srp | neznámá členka | „mrtvé“ |
+| ~~Johana~~ | vážka | služka | „Odešla. Nejsem jedna z vás.“ |
+
+Pověste k nim ještě tři až čtyři falešné panenky se symboly, které v seznamu nejsou.
+
+**Repliky, návrh**
+
+- „Mladá, hloupá krev. A celý Boží tribunál. Kdo z vás se bude modlit první?“
+- „My jsme jen zasely. Sklízí jiný.“
+- „Dejte mi služku a nechám vás dojít k soudu.“
+
+**Lekačka:** jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem. Dá se to udělat jen s pomocníkem za stěnou a bez chytání.
+
+**Jak ji zvednout do vzduchu:** Dana klečí v plášti až na zem na pevné, přišroubované bedně vysoké nejvýš půl metru. Pomalu vstane, plášť visí dál k zemi a ona je najednou o půl metru vyšší než člověk. Za ní stojí pomocník, který ji jistí. Zelené světlo zespodu a tma kolem udělají zbytek. Na žádné lano ani postroj ji nevěšte.
+
+**Atmosféra:** praskání větví ze dvou reproduktorů, jeden před hráči a jeden za nimi. Uprostřed scény všechno najednou ztichne.
+
+**Bezpečí:** lano se připíná karabinou k opasku nebo ho hráči jen drží v ruce, nikdy ne kolem krku, zápěstí nebo pasu na uzel. V tunelu je vždy jen jedna skupina a jde z něj vylézt i bokem. Hrob je mělký, ohraničený a svítí v něm slabé světlo. Stan ukotvěte, kabely veďte mimo cestu a uvnitř žádný oheň. Kdo nechce lézt, obejde tunel s průvodcem.
+
+## 12. Soud (Michal, Anička, pohunci)
+
+Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
+
+1. Pohunci přitáhnou služku a hodí ji před soudce. Soud začíná.
+2. Hráči nakreslí znak zpod postele a do cípů položí sedm artefaktů.
+3. **Návrh:** u každého artefaktu řeknou jednou větou, komu patří a co dokazuje. Soudce jejich tvrzení zpochybňuje.
+4. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
+5. Hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
+
+**Návrh, přesná otázka soudce:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
+
+**Repliky, návrh**
+
+- Soudce na každý důkaz: „To mohl napsat kdokoli. I vy.“
+- Služka: „Ano, byla jsem jednou z nich. Proto vím, jak se to dělá. A proto vím, kdo to dělá teď.“
+- Služka neprozradí jméno: „Kdybych ho řekla, spálíte mě i za křivé svědectví.“
+- Nápověda soudce, když se hráči zaseknou: „Kletba chce dávku každou noc. Kdo k ní každou noc chodí?“ Služka doplní: „Já jí nosila odvar. On jí nosil to druhé.“
+
+**Konce**
+
+| Rozhodnutí hráčů | Co se stane |
+| --- | --- |
+| Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
+| Spálí artefakt někoho nevinného | Vzplane kříž, ozve se smích. „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ |
+| Spálí mašli nebo panenku, **Návrh** | Smích lesní čarodějnice se zlomí v křik. Pak se z reproduktoru ozve pískaná ukolébavka a nahraný hlas alchymisty: „Děkuji, pánové. Už se nemusím dělit.“ Coven padl, dívka zachráněná není. |
+| Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
+
+**Návrh, tečka za dobrým koncem:** služka zvedne přetržený provaz od postele a z reproduktoru se ozve ukolébavka. Začne ji hlas matky a dozpívá ji dcera. Obě zůstávají ve svých místnostech, hlasy jsou nahrané předem.
+
+**Bezpečí u ohně**
+
+- Artefakty se doopravdy nepálí. Svítící kámen je plast nebo chemie, lahvička může prasknout a mašle vzplane naráz. Hráči hodí do ohně papírovou kartičku s pečetí daného artefaktu.
+- Upálení služky se jen naznačí: zhasne se, ozve se praskání a rozsvítí se oranžové světlo. Anička je v tu chvíli už stranou.
+- „Vzplanutí“ kříže zvládne LED pásek s efektem plamene. Pokud chcete skutečný oheň, pak jen venku, v ohništi nebo kovovém koši, alespoň tři metry od lidí a kostýmů a daleko od stanu.
+- Nic se nepolévá lihem ani benzinem. Kdo stojí s hasicím přístrojem, nemá jinou roli, a vedle něj je kbelík vody.
+
+## Kněz (Paladin): kdy vstupuje do scén
+
+Kněz je fanatik, který kazí hráčům práci a věří, že dcera musí zemřít. Je to nejlepší falešný viník, protože zní jako člověk z jejich strany.
+
+- **U dcery:** vejde po posledním rozsvícení, postaví se mezi ni a hráče a začne se modlit za její smrt. **Návrh:** „Nelitujte ji. Lítost je její první dráp.“
+- **V mučírně:** skočí vězeňkyni do řeči, když se začne blížit k pravdě. Z podkladů: „Ne každá pravda musí být odhalena.“
+- **Po mučírně:** vyšle hráče do lesa a přiváže je k lanu. **Návrh:** „Kdo je čistý, vrátí se. Kdo se nevrátí, nebyl.“
+- **O alchymistovi:** nadává, že kazí Boží práci. Má pravdu, ale hráči mu ji nebudou chtít věřit.
+
+**Návrh:** kněz zároveň hlídá bezpečí. Zná stop slovo, má u sebe baterku a může scénu kdykoli ukončit v roli: „Dost! Odejděte!“
+
+## Artefakty a co vyrobit navíc
+
+Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hráčům dojít u soudu.
+
+| Artefakt | Od koho | Co dokazuje |
+| --- | --- | --- |
+| Prsten | vévoda | Zatajil, že jeho žena žije. |
+| Lahvička s krví | dcera | Je oběť, někdo jí krev odebírá. |
+| Svítící kámen | alchymista | Patří pravému viníkovi. |
+| Svazek bylin | kuchařka | Někdo proměnu zpomaluje. |
+| Mašle | milenka | Coven s alchymistou spolupracoval. |
+| Kůstka | kat | Dodával alchymistovi těla. |
+| Panenka z větviček | les | Coven kletbu začal. |
+
+**Návrh, úpravy a nové rekvizity**
+
+- [ ] Do deníku alchymisty připsat „Mlčí. Nebo mlčí jen přede mnou?“
+- [ ] Na účet za nákupy doplnit dvě data, starší a letošní
+- [ ] Na svítící kámen nakreslit znak alchymisty
+- [ ] Prázdná lahvička od sirupu se znakem alchymisty do dečky
+- [ ] Proužek s kódem k pokoji dcery kolem prstenu
+- [ ] Cedulka s číslem dodávky na kůstku a stejné číslo na účet kata
+- [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
+- [ ] Pět panenek podle seznamu a tři až čtyři falešné
+- [ ] Dvě sady sedmi artefaktů a pro každou skupinu sedm papírových kartiček s pečetí k pálení
+- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik, ukolébavka hlasem matky a dcery, pískání a věta alchymisty k soudu
+
+## Co zbývá rozhodnout
+
+- [ ] Platí pět oprav děje z tabulky nahoře?
+- [ ] Je lesní čarodějnice matkou milenky?
+- [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
+- [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
+- [ ] Koná se soud venku, nebo uvnitř? Na tom závisí, zda smí být skutečný oheň.
