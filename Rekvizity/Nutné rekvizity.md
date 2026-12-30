@@ -234,6 +234,9 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Přízrak a striga: potrhané šaty, líčení
 - [ ] Služka: znak vážky i zjednodušený znak covenu na kůži, vedle sebe pod rukávem
 - [ ] Milenka a vězeňkyně: zjednodušený znak covenu na kůži
+- [ ] [Zlatý přívěsek](znak-covenu.md#zlatý-přívěsek) se znakem covenu, vytištěný na 3D tiskárně a nastříkaný zlatým sprejem, který má Michal doma
+- [ ] Šňůrka do 3 mm k přívěsku se zapínáním, které se tahem samo rozepne
+- [ ] Druhý přívěsek a šňůrka, aby ho měla milenka i čarodějnice z lesa **[N]**
 - [ ] Barva na obličej a tělo na znaky na kůži, tenký štětec a odličovač
 - [ ] Dva pohunci: tmavé haleny nebo pláště, kukly nebo kapuce **[N]**
 - [ ] Manželé: prosté venkovské oblečení, šátek pro Adél **[N]**
