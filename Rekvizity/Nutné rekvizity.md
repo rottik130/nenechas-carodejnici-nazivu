@@ -160,6 +160,8 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Lékařský záznam pacientky
 - [ ] Reproduktor na podprahovou hudbu
 - [ ] Deka, židle a termoska pro strigu
+- [ ] Baterka pro strigu pro případ stop slova
+- [ ] Vytištěný tahák pro strigu, položit ve skladu uhlí na židli pod deku
 
 ## 8. Milenka
 
