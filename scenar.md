@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:34
+Stav k 30. 12. 2026, 22:40
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -242,30 +242,7 @@ Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od
 
 ### Repliky
 
-**Z podkladů**
-
-- „Tak mi pojďte alespoň pomoct s těstem. Když už jste tady, tak ať jste k něčemu užiteční.“
-- „Fuj, to jsou mi věci.“
-- „Tak se snažila pomoct, a teď ji chcete, chudinku, obvinit!“
-- „Najdete ho ve sklepě. Ale tam já nechodím, dějí se tam divné věci.“
-
-**Návrh**
-
-- Při předání bylin: „Schovejte to. A kdyby se doktor ptal, je to do polévky.“
-- Kuchtička zapomene na roli: „Včera to dole zpívalo.“ Kuchařka ji okřikne.
-
-**Polsky**
-
-| Kdy, návrh | Polsky, návrh | Význam |
-| --- | --- | --- |
-| Hledá lžičku | „Szukam łyżeczki! Gdzie jest moja łyżeczka?“ | Hledám lžičku! Kde je moje lžička? |
-| Praskne vejce plné krve | „Matko Boska, znowu krew!“ | Matko Boží, zase krev! |
-| Pod podlahou to zaškrábe | „Cicho! Ona wszystko słyszy.“ | Ticho! Ona všechno slyší. |
-| Mluví se o alchymistovi | „Ten syrop zabija dzieci!“ | Ten sirup zabíjí děti! |
-| Mluví se o dceři | „Biedne dziecko. To nie jej wina.“ | Ubohé dítě. Není to její vina. |
-| Podává chleba | „Uwaga, chleb jest czerstwy.“ | Pozor, chleba je tvrdý. Hráči uslyší „čerstvý“. |
-
-Věta o sirupu je skutečná stopa k první scéně. Kuchtička po ní zbledne a řekne: „Ona to tak nemyslela.“
+Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/06-kucharka.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/06-kucharka-tahak.pdf).
 
 ### Atmosféra
 
@@ -308,16 +285,7 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 
 ### Repliky
 
-**Z podkladů**
-
-- „Konečně nové masíčko. No pojďte k mamince.“
-- „Tik ťak, tik ťak.“
-
-**Návrh**
-
-- „Měla jsem holčičku. Je… je ještě malá?“
-- Když uvidí prsten: „Ten… mi dal, než zamkl.“
-- Když hráči odcházejí s vínem: „Neříkejte mu, že mluvím.“
+Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/07-striga.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/07-striga-tahak.pdf).
 
 ### Atmosféra
 
