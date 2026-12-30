@@ -150,6 +150,9 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Lékařský záznam pacientky
 - [ ] Reproduktor na podprahovou hudbu
 - [ ] Deka, židle a termoska pro strigu
+- [ ] Malý reproduktor schovaný u bedny a nahrávka škrábání drápů **[N]**
+- [ ] Baterka pro strigu pro případ stop slova
+- [ ] Vytištěný tahák pro strigu, položit na židli pod deku
 
 ## 8. Milenka
 
