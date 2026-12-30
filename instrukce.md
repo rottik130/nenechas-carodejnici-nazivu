@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 21:19
+Stav k 30. 12. 2026, 21:50
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -107,7 +107,7 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 | 3. Dcera | Nenapadne je odsunout postel | „Co je pod postelí?“ |
 | 4. a 5. Lahvička | Hodiny doběhly podruhé | „Popisuj tvar, ne barvu. Ve tmě barva není.“ |
 | 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal alchymista?“ |
-| 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
+| 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | Doplní se, až bude hádanka |
 | 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
 | 9. Mučírna | Ptají se pořád jen na služku | „Na koho jste se jí ještě nezeptali?“ (schváleno) |
 | 11. Les, přes průvodce | Nevědí, co se seznamem a panenkami | „Co mají seznam a panenky společného?“ (schváleno) |
@@ -159,3 +159,4 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
 - [ ] Soud je venku na zahradě. Bude tam skutečný oheň, nebo jen světelný efekt?
+- [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.

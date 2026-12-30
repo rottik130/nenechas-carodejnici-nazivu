@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:44
+Stav k 30. 12. 2026, 21:50
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -296,17 +296,7 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 
 **Návrh, proč striga mluví:** říká jen to, co si pamatuje z doby, kdy byla člověkem. Mluví v útržcích, broukne ukolébavku a uprostřed věty zapomene, kam mířila. Před alchymistou vždy mlčela.
 
-**Návrh, hádanka.** Podklady její znění neobsahují, tady jsou dvě:
-
-> Mám zuby, a přece nekoušu.\
-Každý večer jsem hladil vlasy paní,\
-teď ležím v prachu. Co jsem?
-
-Odpověď je **hřeben**. Navazuje na přízrak, který jí česal vlasy.
-
-> Čím víc mě je, tím méně vidíš. Bydlím tu s ní a nepotřebuji klíč.
-
-Odpověď je **tma**. Je to lehčí náhradní hádanka pro skupinu, která se trápí.
+**Hádanky strigy se teprve domyslí.** Podklady jejich znění neobsahují a nesmí narušovat děj.
 
 **Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
 
@@ -333,7 +323,7 @@ Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Stri
 
 ### Nápověda
 
-Skupinu pošlete k herci v přízemí, když neuhodne hádanku. Striga jí mezitím rozhází kostičky (z podkladů). První stupeň, **návrh**: „Kdo jí každý večer česal vlasy?“
+Skupinu pošlete k herci v přízemí, když neuhodne hádanku. Striga jí mezitím rozhází kostičky (z podkladů). Text nápovědy se doplní, až bude hádanka.
 
 ## 8. Milenka (Bára)
 
