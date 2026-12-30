@@ -145,11 +145,12 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Lahev „vína“ s hroznovým džusem **[S]**
 - [ ] Vyvařené a vysušené kuřecí kostičky na skládačku, nebo plastové
 - [ ] Měkké dlouhé drápy pro strigu
+- [ ] Světlo na schody do sklepa, které průvodce ovládá shora
+- [ ] Zábrana ke kotli a horkým trubkám, pokud je v kotelně skutečný kotel **[N]**
 - [ ] Prkno s vyrytým nápisem
 - [ ] Lékařský záznam pacientky
 - [ ] Reproduktor na podprahovou hudbu
 - [ ] Deka, židle a termoska pro strigu
-- [ ] Zakrytí kotle a horkých trubek v kotelně
 - [ ] Baterka pro strigu pro případ stop slova
 - [ ] Vytištěný tahák pro strigu, položit ve skladu uhlí na židli pod deku
 

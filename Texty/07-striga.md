@@ -4,7 +4,7 @@ Zastávka 7, sklep pod kuchyní. Strigu, tedy vévodkyni, hraje maminka Elišky,
 
 **Pozor, text prozrazuje děj.**
 
-Sklep má dvě místnosti, kotelnu a sklad uhlí. Hráči jsou v kotelně, kde stojí bedna s vínem, a striga se schovává ve skladu uhlí. Umístění bedny do kotelny je předpoklad.
+Sklep má dvě místnosti, kotelnu a sklad uhlí. Hráči jsou v kotelně, kde stojí bedna s vínem, a striga se schovává ve skladu uhlí. Bedna stojí naproti průchodu do skladu uhlí. Umístění bedny je návrh ze scénáře, Michal ho ještě neschválil.
 
 **Hádanka zatím chybí.** Na jejím místě je všude napsáno **[HÁDANKA SE DOPLNÍ]**.
 
@@ -213,7 +213,7 @@ Striga ze sklepa neodchází ani mezi skupinami. V areálu jsou vždy dvě skupi
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Striga škrábe naživo ze skladu uhlí, takže není potřeba reproduktor na škrábání. | Škrábání pouští průvodce z reproduktoru ve skladu uhlí. |
+| [N1] | Striga škrábe naživo ze skladu uhlí, takže není potřeba reproduktor na škrábání. | Škrábání se ozývá z reproduktoru u bedny, jak je to teď ve scénáři, a striga ve skladu uhlí mlčí. Kdo zvuk pouští, se teprve rozhodne. |
 | [N5] | Odpovědi v tabulce otázek. | Striga na všechno odpoví „Tik ťak, tik ťak“ nebo si brouká. |
 | [N6] | Když je obrazec hotový dřív než hádanka, striga hádanku zopakuje ze skladu uhlí a po správné odpovědi vysune klíč z průchodu. | Striga se po dokončení obrazce jen stáhne do průchodu a do skladu uhlí se schová, až vydá klíč. |
 

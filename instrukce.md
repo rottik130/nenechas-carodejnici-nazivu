@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 21:50
+Stav k 30. 12. 2026, 21:59
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -70,7 +70,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 
 ## Plánek přízemí
 
-Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Doprava předsíň volně pokračuje chodbičkou kolem WC a komory k východu. Z domu hráči vlezou rovnou do tunelu, ten vede do lesa k čarodějnici a od ní se jde na zahradu domu. Tam je kůlna, ve které je zavřená obviněná služka, a soud.
+Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesničanem. Mříž je její přední strana, míří do předsíně a otevírá se jako dveře. Z předsíně se jde do katovny (mučírna) a dveřmi do chodby. Z chodby vedou dveře do kuchyně a do obývacího pokoje, kde je milenka. Na levém konci chodby, mezi dveřmi do kuchyně a k milence, sedí herec s nápovědou. Schody do patra jsou mezi chodbou a předsíní a pod nimi je vstup do sklepa. Sklep má dvě místnosti, kotelnu a sklad uhlí, ve kterém se skrývá striga. Doprava předsíň volně pokračuje chodbičkou kolem WC a komory k východu. Z domu hráči vlezou rovnou do tunelu, ten vede do lesa k čarodějnici a od ní se jde na zahradu domu. Tam je kůlna, ve které je zavřená obviněná služka, a soud.
 
 **Trasa:** vchod, klec, schody do patra, zpátky dolů do kuchyně, sklep, milenka, mučírna, vesničan, chodbička, tunel, les s čarodějnicí, zahrada s kůlnou, soud.
 
@@ -84,7 +84,7 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesnič
 - **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
 - **Nápověda na konci chodby** neleží nikomu v cestě, společný je jen kousek chodby u schodů. Potkat se tam může jen druhá skupina, která jde z patra pro nápovědu, s první, která odchází od milenky. Průvodce v patře se proto nejdřív ozve a počká, dokud první skupina není v mučírně nebo nezůstává u milenky za zavřenými dveřmi.
 - **Nápověda potichu:** dveře do kuchyně i k milence jsou hned vedle. Herec proto podá kartičku s nápovědou a nahlas mluví co nejméně. Oboje dveře jsou zavřené a milence hraje gramofon.
-- **Vstup do sklepa pod schody:** dveře jsou zavřené, dokud do sklepa nejde skupina s průvodcem. Nízký strop nad schodištěm označte a obalte pěnou.
+- **Vstup do sklepa pod schody:** dveře jsou zavřené, dokud do sklepa nejde skupina s průvodcem. Světlo na schodech do sklepa ovládá průvodce (rozhodnuto). Nízký strop nad schodištěm označte a obalte pěnou.
 - **Východ schovaný za závěsem:** chodbička je z předsíně vidět hned od začátku. Tmavý závěs za dveřmi katovny schová východ i znak covenu a kněz ho odhrne až po mučírně. Závěs jde snadno odsunout, nic za ním nestojí a dveře ven jsou odemčené, protože je to nejkratší cesta ven v nouzi.
 - **Čekání na zahradu:** když je první skupina ještě u soudu, druhá počká s knězem v chodbičce za závěsem.
 
@@ -160,3 +160,4 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
 - [ ] Soud je venku na zahradě. Bude tam skutečný oheň, nebo jen světelný efekt?
 - [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
+- [ ] Kdo bude ve sklepě ovládat zvuk škrábání?
