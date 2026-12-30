@@ -84,7 +84,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 
 - [ ] Zámek na dveře s heslem STRIGA (šest písmen, před koupí ověřit, že na něm slovo jde nastavit)
 - [ ] Postel s filcem pod nohama
-- [ ] Svíticí vážka se sedmi cípy pod postel, stejnou hráči kreslí u soudu. Cípy: hlava, čtyři křídla a ocas rozdvojený na dva konce **[N]**
+- [ ] Svíticí vážka se sedmi konci pod postel, ochranný znak. Stejnou hráči kreslí u soudu. Konce: hlava, čtyři křídla a ocas rozdvojený na dva **[N]**
 - [ ] Žárovka nebo zásuvka na dálkové ovládání
 - [ ] Malý ovladač k žárovce, který se Ele vejde do dlaně
 - [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny
@@ -204,7 +204,7 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Do kůlny teplé světlo na baterie a vysílačka **[N]**
 - [ ] Měkká podložka před soudce, schovaná pod látkou, a chrániče kolen pro služku **[N]**
 - [ ] Světla podél cesty od kůlny k soudu **[N]**
-- [ ] Hnědý pečicí papír a silný fix na znak **[S]**
+- [ ] Hnědý pečicí papír a silný fix na vážku **[S]**
 - [ ] Hořící kříž, hotový z minulé únikovky
 - [ ] Kovový koš nebo ohniště na pálení artefaktů
 - [ ] Hasicí přístroj a kbelík vody, na dosah hasiče, který u soudu hraje
