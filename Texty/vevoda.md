@@ -4,16 +4,53 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **Pozor, prozrazuje děj.**
 
-## Tahák na jednu stranu
+## Tahák na stůl
 
-1. **Příchod:** „Vy jste ti bratři, které poslal řád. Konečně.“
-2. **Žena:** veselý dům, horečka, „tak to stojí v knihách“.
-3. **Dcera:** stůně, doktor k ní chodí každou noc.
-4. **Služka:** přistihl jsem ji, suďte rychle.
-5. **Prsten:** jeden hráč na chodbu, ostatní hledají u mě.
-6. **Nápovědy:** zeptat se kolegy, stejné číslo, velká písmena, předmět na slovo.
-7. **Vrácení prstenu:** „Nemohu se na něj dívat. Mějte ho u sebe až do soudu.“
-8. **Odchod:** kód k zámku, „je to pořád moje dcera“.
+Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. Verze k tisku na jednu stranu A4: [vevoda-tahak.pdf](vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
+
+*Stojíš u okna zády ke dveřím. Hráči vejdou, chvíli je nech čekat a otoč se.*
+
+**1. Příchod:** „Vy jste ti bratři, které poslal řád. Konečně.“ Zeptej se na cestu, zmiň rodiče u brány.
+
+*Hráči odpovědí. Sedneš si ke stolu a zdvořilost z tebe opadává.*
+
+**2. Žena:** Veselý dům, horečka. „Zemřela. Tak to stojí v knihách.“
+
+*Díváš se do podlahy. Může se ozvat škrábání: ztuhni a mluv dál hlasitěji.*
+
+**3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc.
+
+*Podíváš se ke dveřím, směrem k pokoji dcery. Hlas ti ztvrdne.*
+
+**4. Služka:** Přistihl jsem ji u dcery v noci s odvarem. „Suďte rychle.“
+
+*Odmlka. Třeš si prst, na kterém chybí prsten.*
+
+**5. Prsten:** Je zamčený v komodě na chodbě. „Vy. Máte klidné oči. Půjdete tam za mě.“
+
+*Jeden hráč odejde na chodbu. Počkej, až bude pryč.*
+
+**6. Ostatním:** „Co je zamčené tam, k tomu leží klíč tady. Klidně tu hledejte.“
+
+*Hráč na chodbě najde pod lampou vážku se čtyřmi čísly. U tebe najdou bednu se svitkem se stejnými čísly, z velkých písmen složí slovo a tím na chodbě otevřou hlavolam. Ty sedíš a přebíráš papíry.*
+
+**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat.
+
+*Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Účet a dopis nech ležet navrchu.*
+
+*Hráč se vrátí z chodby a podá ti prsten.*
+
+**8. Vrácení prstenu:** „Je studený.“ Dlouho mlč. „Nemohu se na něj dívat. Mějte ho u sebe až do soudu.“
+
+*Hráči si prsten nechají. Ty vstaneš.*
+
+**9. Odchod:** Pokoj dcery je naproti a zamčený. Řekni, jak získají kód k zámku.
+
+*Hráči jdou ke dveřím. Zastav je ještě jednou větou.*
+
+**10. Poslední slova:** „Mluvte na ni tiše. Je to pořád moje dcera.“
+
+*Otočíš se k oknu. Až odejdou, vrať svitek, bednu, účet a dopis na místo a zavři truhlu.*
 
 ## Jak číst
 
