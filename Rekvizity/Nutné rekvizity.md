@@ -84,7 +84,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 
 - [ ] Zámek na dveře s heslem STRIGA (šest písmen, před koupí ověřit, že na něm slovo jde nastavit)
 - [ ] Postel s filcem pod nohama
-- [ ] Svíticí vážka se sedmi konci pod postel, ochranný znak. Stejnou hráči kreslí u soudu
+- [ ] Svíticí vážka se sedmi konci pod postel, ochranný znak. Stejnou hráči kreslí u soudu. Konce: hlava, čtyři křídla a ocas rozdvojený na dva **[N]**
 - [ ] Žárovka nebo zásuvka na dálkové ovládání
 - [ ] Malý ovladač k žárovce, který se Ele vejde do dlaně
 - [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny
