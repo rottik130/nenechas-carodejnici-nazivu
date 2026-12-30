@@ -16,7 +16,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **2. Žena:** Veselý dům, horečka. „Zemřela. Tak to stojí v knihách.“
 
-*Díváš se do podlahy. Může se ozvat škrábání: ztuhni a mluv dál hlasitěji.*
+*Díváš se do podlahy. Chvíli mlč, pak zvedni oči k hráčům.*
 
 **3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc.
 
@@ -92,8 +92,6 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 > Jednoho rána už tu nebyla. Zemřela. Tak to stojí v knihách.
 
-*Zpod podlahy se ozve škrábání, pokud ho pouštíte. **[N]** Na okamžik ztuhneš a pak mluvíš o něco hlasitěji.*
-
 > A teď stůně moje dcera. Nejí, nespí a před svící si zakrývá oči. Lékaři odjeli jeden po druhém. Zůstal jen doktor, který se nebojí zkoušet věci, o nichž jiní nechtějí ani slyšet. Chodí k ní každou noc.
 
 > **[N]** Když tu byl poprvé… *Zarazíš se.* Chci říct, když přijel. Když přijel, dal mi naději.
@@ -165,8 +163,6 @@ Vždy řekni jen jednu nápovědu a pak chvíli mlč.
 ### Když je ticho
 
 Vyber si jednu větu a řekni ji spíš pro sebe.
-
-> Slyšíte to? Ne. Jistě že ne. Starý dům.
 
 > Smála se nahlas. Dámy se tak prý smát nemají.
 
