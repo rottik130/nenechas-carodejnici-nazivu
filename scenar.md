@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026
+Stav k 30. 12. 2026, 18:50
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -50,7 +50,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 **Jak dávkovat strach.** Po každé silné lekačce následuje klidnější scéna, jinak si hráči zvyknou. Vrcholy jsou čtyři: dcera, přízrak, sklep a les. Kuchyně a začátek u milenky jsou schválně teplé a vtipné, protože po nich sklep a rituál zapůsobí víc.
 
-**Jeden zvuk pro celý zámek.** Škrábání drápů po kameni zazní tiše u vévody, hlasitěji u dcery, pod podlahou kuchyně a naplno ve sklepě. Hráči poznají, že ho slyšeli celou dobu.
+**Jeden zvuk pro celý zámek.** Škrábání drápů po kameni zazní poprvé u dcery, kde nehty škrábe o postel ona sama. Pak se ozve pod podlahou kuchyně a naplno ve sklepě. U vévody nezažní, protože pod jeho pokojem je kuchyně. Hráči si spojí, že dcera a stvůra ve sklepě dělají stejný zvuk.
 
 ## Dvě skupiny v areálu
 
@@ -99,7 +99,7 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 3. Hráč na chodbě najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
 4. Hráč u vévody hledá bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
 5. Slovo otevře hlavolam v komodě na chodbě a v něm je prsten.
-6. **Návrh:** kolem prstenu je omotaný proužek papíru s kódem k pokoji dcery. Podklady říkají, že kód získají zároveň s prstenem, ale ne odkud.
+6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
 **Repliky z podkladů (nápovědy)**
@@ -116,7 +116,7 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 
 **Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“
 
-**Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže. Zpod podlahy se ozve první tiché škrábání a on ho okatě přeslechne.
+**Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže. Z chodby od pokoje dcery se z reproduktoru ozve tlumený dívčí sten a on ho okatě přeslechne.
 
 **Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V komůrce nesmí být nic ostrého.
 
@@ -224,6 +224,21 @@ Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od
 
 - Při předání bylin: „Schovejte to. A kdyby se doktor ptal, je to do polévky.“
 - Kuchtička zapomene na roli: „Včera to dole zpívalo.“ Kuchařka ji okřikne.
+
+**Kuchařka je Polka.** Česky mluví se silným přízvukem a občas přejde úplně do polštiny. **Návrh, kdy:** když se vzteká, když se bojí a když jí uklouzne něco, co nemá říkat. Pokyny k úkolu řekne vždy česky, nebo je po ní česky zopakuje kuchtička.
+
+**Návrh, jak na přízvuk:** přízvuk dávejte na předposlední slabiku, samohlásky nedlužte a místo „ř“ říkejte „ž“ nebo „š“. Například: „Tak mi pojďte pomoct s testem. Musite vybrat to spravne vejce, pšece!“
+
+| Kdy, návrh | Polsky, návrh | Význam |
+| --- | --- | --- |
+| Hledá lžičku | „Szukam łyżeczki! Gdzie jest moja łyżeczka?“ | Hledám lžičku! Kde je moje lžička? |
+| Praskne vejce plné krve | „Matko Boska, znowu krew!“ | Matko Boží, zase krev! |
+| Pod podlahou to zaškrábe | „Cicho! Ona wszystko słyszy.“ | Ticho! Ona všechno slyší. |
+| Mluví se o alchymistovi | „Ten syrop zabija dzieci!“ | Ten sirup zabíjí děti! |
+| Mluví se o dceři | „Biedne dziecko. To nie jej wina.“ | Ubohé dítě. Není to její vina. |
+| Podává chleba | „Uwaga, chleb jest czerstwy.“ | Pozor, chleba je tvrdý. Hráči uslyší „čerstvý“. |
+
+Věta o sirupu je skutečná stopa k první scéně. Kuchtička po ní zbledne a řekne: „Ona to tak nemyslela.“
 
 **Lekačka:** jen malá. Uprostřed hovoru to pod podlahou třikrát zaškrábe, obě ženy ztuhnou a pak pokračují, jako by nic. Nadávky v polštině (z podkladů) fungují jako komická úleva hned potom.
 
@@ -418,6 +433,15 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 **Návrh, tečka za dobrým koncem:** služka zvedne přetržený provaz od postele a z reproduktoru se ozve ukolébavka. Začne ji hlas matky a dozpívá ji dcera. Obě zůstávají ve svých místnostech, hlasy jsou nahrané předem.
 
+**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy kartička spadne do ohně, nebo hned po odsouzení služky. Každý konec je jeden soubor a nic se během něj nepřepíná.
+
+| Nahrávka | Co zazní | Kdy mluví služka |
+| --- | --- | --- |
+| 1\_odsouzena\_sluzka (0:13) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
+| 2\_spalili\_nevinneho (0:44) | Oheň vzplane, od 0:03 smích, v 0:30 rána a druhý smích | Od 0:13 do 0:28 |
+| 3\_spalili\_masli\_nebo\_panenku (0:50) | Smích čarodějnice přejde v 0:05 v křik, od 0:14 pískání, v 0:32 věta alchymisty, v 0:44 rána | Nemluví |
+| 4\_spalili\_alchymistu (1:04) | Oheň vzplane a utichne, od 0:19 zvonky, v 0:28 zpívá matka, od 0:38 dcera | Od 0:06 do 0:18 |
+
 **Bezpečí u ohně**
 
 - Artefakty se doopravdy nepálí. Svítící kámen je plast nebo chemie, lahvička může prasknout a mašle vzplane naráz. Hráči hodí do ohně papírovou kartičku s pečetí daného artefaktu.
@@ -456,12 +480,12 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Na účet za nákupy doplnit dvě data, starší a letošní
 - [ ] Na svítící kámen nakreslit znak alchymisty
 - [ ] Prázdná lahvička od sirupu se znakem alchymisty do dečky
-- [ ] Proužek s kódem k pokoji dcery kolem prstenu
+- [ ] Písmenkový zámek se šesti políčky na pokoj dcery, heslo STRIGA
 - [ ] Cedulka s číslem dodávky na kůstku a stejné číslo na účet kata
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
 - [ ] Dvě sady sedmi artefaktů a pro každou skupinu sedm papírových kartiček s pečetí k pálení
-- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik, ukolébavka hlasem matky a dcery, pískání a věta alchymisty k soudu
+- [ ] Nahrávky: škrábání, dívčí sten, dech, podprahový tón, smích, křik, ukolébavka hlasem matky a dcery, pískání a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
 
