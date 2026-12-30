@@ -34,7 +34,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Hráč na chodbě najde jen čísla na křídlech vážky. Hráči u tebe podle nich poznají správný svitek a teprve v něm z velkých písmen složí slovo. To otevře hlavolam s prstenem na chodbě. Ty sedíš a přebíráš papíry.*
 
-**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat. Když to nestačí: „Na chodbě je místo, kde se radí těm, kdo zabloudili.“
+**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. Je tam někdo, kdo radí těm, kdo zabloudili.“
 
 *Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Přečtou slovo nahlas: „To slovo se v tomhle domě neříká.“ Účet a dopis nech ležet navrchu.*
 
@@ -126,7 +126,7 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 ### Když si nevědí rady
 
-Tvoje věty hráče jen postrčí. Skutečné nápovědy mají zvláštní místo na chodbě. Vždy řekni jen jednu větu a pak chvíli mlč.
+Tvoje věty hráče jen postrčí. Skutečnou nápovědu dává pro všechny místnosti herec v přízemí. Vždy řekni jen jednu větu a pak chvíli mlč.
 
 | Kde vázne hra | Co řekneš |
 | --- | --- |
@@ -135,9 +135,9 @@ Tvoje věty hráče jen postrčí. Skutečné nápovědy mají zvláštní míst
 | Mají svitek a nevidí slovo | „Psal jsem to třesoucí se rukou. Některá písmena mi vyrostla víc než jiná.“ |
 | Mají slovo a nevědí, kam s ním | „Zkusil bych hledat předmět, do kterého jde napsat toto slovo.“ **(podklady)** |
 
-*Když ani to nepomůže, pošli je k nápovědě na chodbu:*
+*Když ani to nepomůže, pošli je dolů pro nápovědu:*
 
-> Víc vám neporadím. Na chodbě je místo, kde se radí těm, kdo zabloudili. Jděte tam.
+> Víc vám neporadím. Sejděte do přízemí. Je tam někdo, kdo radí těm, kdo zabloudili.
 
 ### Když něco udělají
 
@@ -228,7 +228,7 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 - Že žena žije a je ve sklepě. Hráči ji tam mají potkat sami.
 - Že se dcera mění ve strigu. Smíš jen uhýbat.
 - Že je viníkem doktor. Ty ho hájíš.
-- Kde přesně leží bedna nebo hlavolam. Od toho je nápověda na chodbě.
+- Kde přesně leží bedna nebo hlavolam. Od toho je nápověda v přízemí.
 
 ## Mezi skupinami
 
