@@ -4,7 +4,18 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **Pozor, prozrazuje děj.**
 
-**Jak číst**
+## Tahák na jednu stranu
+
+1. **Příchod:** „Vy jste ti bratři, které poslal řád. Konečně.“
+2. **Žena:** veselý dům, horečka, „tak to stojí v knihách“.
+3. **Dcera:** stůně, doktor k ní chodí každou noc.
+4. **Služka:** přistihl jsem ji, suďte rychle.
+5. **Prsten:** jeden hráč na chodbu, ostatní hledají u mě.
+6. **Nápovědy:** zeptat se kolegy, stejné číslo, velká písmena, předmět na slovo.
+7. **Vrácení prstenu:** „Nemohu se na něj dívat. Mějte ho u sebe až do soudu.“
+8. **Odchod:** kód k zámku, „je to pořád moje dcera“.
+
+## Jak číst
 
 - Odsazený text říkáš nahlas. Nemusíš ho umět slovo od slova, drž hlavně pořadí a smysl.
 - *Kurzíva* je pokyn, co dělat.
@@ -191,14 +202,3 @@ Z komnaty neodcházíš ani mezi skupinami. V areálu jsou vždy dvě, takže p�
 - [ ] Na chodbě připraví průvodce: prsten v hlavolamu, hlavolam zamčený a v komodě, UV lampa na místě. Prsten si hráči odnášejí, takže každá skupina potřebuje svůj.
 
 **Bezpečnostní slovo:** scénář navrhuje, že slovo „SVĚTLO“ okamžitě zastaví hru. V tomhle textu proto schválně není a při improvizaci říkej raději „svíce“ nebo „lampa“.
-
-## Tahák na jednu stranu
-
-1. **Příchod:** „Vy jste ti bratři, které poslal řád. Konečně.“
-2. **Žena:** veselý dům, horečka, „tak to stojí v knihách“.
-3. **Dcera:** stůně, doktor k ní chodí každou noc.
-4. **Služka:** přistihl jsem ji, suďte rychle.
-5. **Prsten:** jeden hráč na chodbu, ostatní hledají u mě.
-6. **Nápovědy:** zeptat se kolegy, stejné číslo, velká písmena, předmět na slovo.
-7. **Vrácení prstenu:** „Nemohu se na něj dívat. Mějte ho u sebe až do soudu.“
-8. **Odchod:** kód k zámku, „je to pořád moje dcera“.
