@@ -30,7 +30,7 @@ Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dv
 
 ### Subjekt B
 
-> **Noc 1.** Zavolali mě sem znovu. Ovšem, koho jiného? Začaly to ony, ale dokončit to umím jen já.
+> **Noc 1.** Zavolali mě sem znovu. Já to nezačal, ale dokončím. Kdo jiný, že?!
 >
 > **Noc 4.** Kat dodal špatné tělo. Kolik jich ještě bude třeba? Tolik, kolik bude třeba. Na jména se neptám.
 >
@@ -63,7 +63,7 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 | Noc 6 | Dopis vévodkyně u vévody. Dávku podává každou noc alchymista, na což se ptá soudce. |
 | Noc 13 | Svíticí kámen, který hráči dostanou, patří jemu. |
 | Noc 20 | Přízrak ve skladu je služebná, kterou zabila její proměněná paní. |
-| Noc 1 (B) | „Ony“ jsou coven. Hráči to pochopí až u milenky a v lese. |
+| Noc 1 (B) | Proměnu dívky začal někdo jiný. Deník neříká kdo, že to byl coven, hráči zjistí až u milenky a v lese. |
 | Noc 12 a 17 | Vážka je služka a snažila se pomoct. Deník ji schválně nejmenuje, vážku na ní hráči uvidí až u soudu. |
 | Noc 14 | Dítě z první scény nezabila čarodějnice. |
 | Dnes | „Léčivý“ lektvar, se kterým právě pomohli, je další dávka pro dceru. |
