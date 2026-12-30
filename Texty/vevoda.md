@@ -6,7 +6,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 ## Tahák na stůl
 
-Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. Verze k tisku na jednu stranu A4: [vevoda-tahak.pdf](vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
+Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. [N] je návrh, který Michal ještě neschválil. Verze k tisku na jednu stranu A4: [vevoda-tahak.pdf](vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
 
 *Stojíš u okna zády ke dveřím. Hráči vejdou, chvíli je nech čekat a otoč se.*
 
@@ -16,7 +16,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **2. Žena:** Veselý dům, horečka. „Zemřela. Tak to stojí v knihách.“
 
-*Díváš se do podlahy. Chvíli mlč, pak zvedni oči k hráčům.*
+*Odmlka, uhneš pohledem. [N] Z chodby se ozve dívčí sten a ty ho okatě přeslechneš.*
 
 **3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc.
 
@@ -44,7 +44,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Hráči si prsten nechají. Ty vstaneš.*
 
-**9. Odchod:** Pokoj dcery je naproti a zamčený. „Zámek se otevírá číslem. Jeden z vás už ho na chodbě viděl.“ Nápověda: křídla vážky.
+**9. Odchod:** Pokoj dcery je naproti a zamčený. „Zámek se otevírá číslem. Jeden z vás už ho na chodbě viděl.“ Nápověda: [N] „Vážka hlídá i dveře mé dcery.“
 
 *Hráči jdou ke dveřím. Zastav je ještě jednou větou.*
 
@@ -88,9 +88,11 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 > Býval to veselý dům. Má žena měla ráda hudbu a otevřená okna. Pak přišla horečka. Lékaři se střídali, svíce hořely celé noci. A jednoho rána…
 
-*Odmlka. Podíváš se na podlahu, ne na hráče.*
+*Odmlka. Uhneš pohledem.*
 
 > Jednoho rána už tu nebyla. Zemřela. Tak to stojí v knihách.
+
+**[N]** *Z chodby od pokoje dcery se ozve tlumený dívčí sten. Okatě ho přeslechneš a mluvíš dál.*
 
 > A teď stůně moje dcera. Nejí, nespí a před svící si zakrývá oči. Lékaři odjeli jeden po druhém. Zůstal jen doktor, který se nebojí zkoušet věci, o nichž jiní nechtějí ani slyšet. Chodí k ní každou noc.
 
@@ -190,7 +192,9 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 
 > Zámek se otevírá číslem. Jeden z vás už ho na chodbě viděl.
 
-*Když si nevzpomenou:*
+*Když si nevzpomenou, řekni jednu z těchto vět:*
+
+> **[N]** Vážka hlídá i dveře mé dcery.
 
 > Křídla, bratře. Vzpomeňte si na ta křídla.
 
