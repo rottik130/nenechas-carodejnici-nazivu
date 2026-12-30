@@ -179,6 +179,8 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Petlice na oko na kůlnu, zevnitř jde dveře vždy otevřít **[N]**
 - [ ] Do kůlny židle, deka, termoska a ohřívací polštářky pro služku **[N]**
 - [ ] Do kůlny teplé světlo na baterie a vysílačka **[N]**
+- [ ] Měkká podložka před soudce, schovaná pod látkou, a chrániče kolen pro služku **[N]**
+- [ ] Světla podél cesty od kůlny k soudu **[N]**
 - [ ] Hnědý pečicí papír a silný fix na znak **[S]**
 - [ ] Kříž s LED páskem s efektem plamene
 - [ ] Papírové kartičky s pečetí sedmi artefaktů k pálení **[S] [N]**
@@ -195,4 +197,5 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Kat: kukla nebo kapuce, zástěra
 - [ ] Přízrak a striga: potrhané šaty, líčení
 - [ ] Služka: znak vážky i znak covenu
+- [ ] Dva pohunci: tmavé haleny nebo pláště, kukly nebo kapuce **[N]**
 - [ ] Kuchařka a kuchtička: zástěry

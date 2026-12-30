@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:46
+Stav k 30. 12. 2026, 19:47
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -472,7 +472,7 @@ Pověste k nim ještě tři až čtyři falešné panenky se symboly, které v s
 
 Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
 
-1. Pohunci přitáhnou služku z kůlny a hodí ji před soudce. Soud začíná.
+1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a hodí ji před soudce. Soud začíná.
 2. Hráči nakreslí znak zpod postele a do cípů položí sedm artefaktů.
 3. **Návrh:** u každého artefaktu řeknou jednou větou, komu patří a co dokazuje. Soudce jejich tvrzení zpochybňuje.
 4. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
@@ -481,10 +481,19 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 **Kůlna jako cela, návrh**
 
 - Hráči jdou z lesa kolem kůlny. Ve škvírách je vidět slabé teplé světlo a služka si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
-- Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a vysílačku a jeden z pohunků je pořád na doslech.
+- Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a vysílačku a oba pohunci stojí hned přede dveřmi, takže ji pořád slyší.
 - Uvnitř má židli, deku, teplé oblečení pod kostýmem, termosku a ohřívací polštářky. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
 - Skutečný oheň u soudu, pokud bude, hoří daleko od kůlny.
 - Mezi skupinami se Anička vrací do kůlny, až když je zahrada prázdná.
+
+**Jak služku táhnout, návrh.** Má to vypadat hrubě, ale tempo určuje Anička a jde celou dobu po vlastních.
+
+- Každý pohunek ji jednou rukou podepře v podpaží a druhou drží za předloktí. Nikdy netahají za zápěstí, vlasy, krk ani kostým.
+- Hrubost hraje ona: vzpírá se, podlamuje kolena a křičí. Pohunci funí a hubýují, ale nezrychlují.
+- Hození před soudce je její vlastní pohyb. Pohunci zpomalí a pustí ji a ona si klekne na schovanou podložku a opře se o ruce.
+- Ruce má volné, nebo jen omotané provazem, který sama pustí. Pod sukní má chrániče kolen a na nohou pevné boty.
+- Cesta od kůlny k soudu je rovná, bez kamenů a kabelů a osvětlená. Hráči stojí alespoň dva metry stranou.
+- Když Anička dvakrát stiskne pohunkovi ruku, oba hned zastaví. Stop slovo platí i tady. Před hrou to jednou projděte pomalu a za světla.
 
 **Návrh, přesná otázka soudce:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
 
