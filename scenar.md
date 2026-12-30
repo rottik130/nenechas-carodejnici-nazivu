@@ -520,7 +520,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 | Nahrávka | Co zazní | Kdy mluví služka |
 | --- | --- | --- |
-| 1\_odsouzena\_sluzka (0:13) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
+| 12-odsouzena-sluzka (0:12) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
 | 2\_spalili\_nevinneho (0:44) | Oheň vzplane, od 0:03 smích, v 0:30 rána a druhý smích | Od 0:13 do 0:28 |
 | 3\_spalili\_masli\_nebo\_panenku (0:50) | Smích čarodějnice přejde v 0:05 v křik, od 0:14 pískání, v 0:32 věta alchymisty, v 0:44 rána | Nemluví |
 | 4\_spalili\_alchymistu (1:04) | Oheň vzplane a utichne, od 0:19 zvonky, v 0:28 zpívá matka, od 0:38 dcera | Od 0:06 do 0:18 |
