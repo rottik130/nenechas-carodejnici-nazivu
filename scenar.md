@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:47
+Stav k 30. 12. 2026, 19:48
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -480,6 +480,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 **Kůlna jako cela, návrh**
 
+- Hráči se služkou u kůlny nemluví (rozhodnuto). Když na ni někdo zavolá, neodpoví a pohunci ho pošlou dál: „S obviněnou se nemluví. Soudce čeká.“
 - Hráči jdou z lesa kolem kůlny. Ve škvírách je vidět slabé teplé světlo a služka si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
 - Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a vysílačku a oba pohunci stojí hned přede dveřmi, takže ji pořád slyší.
 - Uvnitř má židli, deku, teplé oblečení pod kostýmem, termosku a ohřívací polštářky. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
