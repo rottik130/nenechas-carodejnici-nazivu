@@ -6,7 +6,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 ## Tahák na stůl
 
-Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. [N] je návrh, který Michal ještě neschválil. Verze k tisku na jednu stranu A4: [02-vevoda-tahak.pdf](02-vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
+Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. Verze k tisku na jednu stranu A4: [02-vevoda-tahak.pdf](02-vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
 
 *Stojíš u okna zády ke dveřím. Hráči vejdou, chvíli je nech čekat a otoč se.*
 
@@ -16,9 +16,9 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **2. Žena:** Veselý dům, horečka. „Zemřela. Tak to stojí v knihách.“
 
-*Odmlka, uhneš pohledem. [N] Z chodby se ozve dívčí sten a ty ho okatě přeslechneš.*
+*Odmlka, uhneš pohledem.*
 
-**3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc.
+**3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc. Přeřekni se: „Když tu byl poprvé… Chci říct, když přijel.“
 
 *Podíváš se ke dveřím, směrem k pokoji dcery. Hlas ti ztvrdne.*
 
@@ -26,25 +26,25 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Odmlka. Třeš si prst, na kterém chybí prsten.*
 
-**5. Prsten:** Je zamčený v komodě na chodbě. „Vy. Máte klidné oči. Půjdete tam za mě.“
+**5. Prsten:** Je zamčený v komoře na chodbě. „Vy. Máte klidné oči. Půjdete tam za mě.“
 
-*Jeden hráč odejde na chodbu. Počkej, až bude pryč.*
+*Jeden hráč odejde do komory na chodbě. Počkej, až bude pryč.*
 
 **6. Ostatním:** „Co je zamčené tam, k tomu leží klíč tady. Klidně tu hledejte.“
 
-*Hráč na chodbě najde jen čísla na křídlech vážky. Hráči u tebe podle nich poznají správný svitek a teprve v něm z velkých písmen složí slovo. To otevře hlavolam s prstenem na chodbě. Ty sedíš a přebíráš papíry.*
+*Hráč v komoře najde jen čísla na křídlech vážky. Hráči u tebe podle nich najdou v šatně správný svitek a teprve v něm z velkých písmen složí slovo. To otevře hlavolam s prstenem v komoře. Ty sedíš a přebíráš papíry.*
 
-**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat.
+**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. Je tam někdo, kdo radí těm, kdo zabloudili.“
 
-*Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Účet a dopis nech ležet navrchu.*
+*Sleduj šatnu. Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Přečtou slovo nahlas: „To slovo se v tomhle domě neříká.“ Účet a dopis nech ležet navrchu.*
 
-*Hráč se vrátí z chodby a podá ti prsten.*
+*Hráč se vrátí z komory a podá ti prsten.*
 
 **8. Vrácení prstenu:** „Je studený.“ Dlouho mlč. „Nemohu se na něj dívat. Mějte ho u sebe až do soudu.“
 
 *Hráči si prsten nechají. Ty vstaneš.*
 
-**9. Odchod:** Pokoj dcery je naproti a zamčený. „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Je to slovo ze svitku, ne čísla z chodby. Nápověda: „Vraťte se ke svitku. To slovo je v něm.“
+**9. Odchod:** Pokoj dcery je naproti a zamčený. „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Je to slovo ze svitku, ne čísla z komory. Nápověda: „Vraťte se ke svitku. To slovo je v něm.“
 
 *Hráči jdou ke dveřím. Zastav je ještě jednou větou.*
 
@@ -57,7 +57,6 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 - Odsazený text říkáš nahlas. Nemusíš ho umět slovo od slova, drž hlavně pořadí a smysl.
 - *Kurzíva* je pokyn, co dělat.
 - **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
-- **[N]** stojí na návrhu, který Michal ještě neschválil. Každá taková věta je samostatně a dá se škrtnout, aniž by se zbytek rozpadl.
 
 ## Kdo jsi
 
@@ -92,11 +91,9 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 > Jednoho rána už tu nebyla. Zemřela. Tak to stojí v knihách.
 
-**[N]** *Z chodby od pokoje dcery se ozve tlumený dívčí sten. Okatě ho přeslechneš a mluvíš dál.*
-
 > A teď stůně moje dcera. Nejí, nespí a před svící si zakrývá oči. Lékaři odjeli jeden po druhém. Zůstal jen doktor, který se nebojí zkoušet věci, o nichž jiní nechtějí ani slyšet. Chodí k ní každou noc.
 
-> **[N]** Když tu byl poprvé… *Zarazíš se.* Chci říct, když přijel. Když přijel, dal mi naději.
+> Když tu byl poprvé… *Zarazíš se.* Chci říct, když přijel. Když přijel, dal mi naději.
 
 > A tu služku jsem u ní přistihl sám. V noci, potají, s nějakým odvarem v ruce. Dcera ji měla ráda. Já jí věřil. Proto jste tady, bratři. Suďte ji. Ale suďte rychle, moje dcera nemá mnoho času.
 
@@ -106,7 +103,7 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 > Mívala prsten. Dal jsem jí ho v den, kdy sem přišla. Kdybych ho mohl ještě jednou držet v ruce…
 >
-> Zamkl jsem ho na chodbě, v komodě za zástěnou. Sám před sebou. Já tam nedojdu, nohy mě k ní nenesou.
+> Zamkl jsem ho v komoře na chodbě. Sám před sebou. Já tam nedojdu, nohy mě k ní nenesou.
 
 *Vyber jednoho hráče a ukaž na něj.*
 
@@ -122,25 +119,31 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 *Seď u stolu a přebírej papíry. Nevstávej a nepomáhej, dokud se hráči nezaseknou. Správný postup je:*
 
-1. Hráč na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech. Slovo na chodbě nenajde.
-2. Hráči u tebe najdou bednu a podle stejných čísel poznají správný svitek.
+1. Hráč v komoře na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech. Slovo tam nenajde.
+2. Hráči u tebe najdou v šatně bednu a podle stejných čísel poznají správný svitek.
 3. Teprve velká písmena ve svitku dají slovo STRIGA.
-4. Slovo otevře hlavolam v komodě na chodbě. V něm je prsten. Stejné slovo pak otevře i pokoj dcery.
+4. Slovo otevře hlavolam v komoře. V něm je prsten. Stejné slovo pak otevře i pokoj dcery.
+
+*Šatna a komora mají společnou stěnu. Když na sebe hráči volají přes ni, nech je a dělej, že to neslyšíš.*
 
 ### Když si nevědí rady
 
-Vždy řekni jen jednu nápovědu a pak chvíli mlč.
+Tvoje věty hráče jen postrčí. Skutečnou nápovědu dává pro všechny místnosti herec v přízemí. Vždy řekni jen jednu větu a pak chvíli mlč.
 
 | Kde vázne hra | Co řekneš |
 | --- | --- |
-| Nemluví s hráčem na chodbě | „Já být na vašem místě, šel bych se vašeho kolegy zeptat, co tam vidí.“ **(podklady)** |
+| Nemluví s hráčem v komoře | „Já být na vašem místě, šel bych se vašeho kolegy zeptat, co tam vidí.“ **(podklady)** |
 | Mají čísla a nevědí, co s nimi | „Zkusil bych hledat něco se stejným číslem.“ **(podklady)** |
 | Mají svitek a nevidí slovo | „Psal jsem to třesoucí se rukou. Některá písmena mi vyrostla víc než jiná.“ |
 | Mají slovo a nevědí, kam s ním | „Zkusil bych hledat předmět, do kterého jde napsat toto slovo.“ **(podklady)** |
 
+*Když ani to nepomůže, pošli je dolů pro nápovědu:*
+
+> Víc vám neporadím. Sejděte do přízemí. Je tam někdo, kdo radí těm, kdo zabloudili.
+
 ### Když něco udělají
 
-*Hledají v komůrce a sáhnou do truhly s nechutným obsahem. Bouchni pěstí do stolu:* **[N]**
+*Hledají v šatně za příčkou a sáhnou do truhly s nechutným obsahem. Od stolu sleduj průchod do šatny. Jakmile hráč strčí ruku dovnitř, bouchni pěstí do stolu. Když na truhlu nevidíš, řiď se vrznutím víka a v duchu napočítej do tří:*
 
 > To bylo její!
 
@@ -150,7 +153,7 @@ Vždy řekni jen jednu nápovědu a pak chvíli mlč.
 
 *Přečtou nahlas slovo STRIGA. Prudce zvedneš hlavu:*
 
-> **[N]** To slovo se v tomhle domě neříká.
+> To slovo se v tomhle domě neříká.
 
 *Najdou účet za doktorovy nákupy:*
 
@@ -188,7 +191,7 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 
 > Teď jděte za mou dcerou. Její pokoj je naproti. Dveře jsou zamčené, tak to doktor nařídil. Prý pro její bezpečí.
 
-*Kód na dveřích je slovo STRIGA, které hráči složili ze svitku. Čísla z chodby dveře neotevřou, ta jen určila správný svitek. Slovo sám nahlas neříkej:*
+*Kód na dveřích je slovo STRIGA, které hráči složili ze svitku. Čísla z komory dveře neotevřou, ta jen určila správný svitek. Slovo sám nahlas neříkej:*
 
 > Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.
 
@@ -211,7 +214,7 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 | Otázka | Odpověď |
 | --- | --- |
 | Na co zemřela vaše žena? | „Na horečku. Víc vám k tomu neřeknu.“ |
-| Kde je pohřbená? | **[N]** „Dole.“ *Pak změň téma. Bez návrhu řekni:* „Nechte mrtvé spát.“ |
+| Kde je pohřbená? | „Nechte mrtvé spát.“ *Pak změň téma.* |
 | Co je dceři? | „Kdybych to věděl, neposílal bych pro doktora.“ *Uhni pohledem, víš to.* |
 | Věříte tomu doktorovi? | „Nemám nikoho jiného. To není totéž, já vím.“ |
 | Kdo k dceři chodí? | „Doktor. Každou noc. Nikdo jiný k ní nesmí.“ |
@@ -227,15 +230,15 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 - Že žena žije a je ve sklepě. Hráči ji tam mají potkat sami.
 - Že se dcera mění ve strigu. Smíš jen uhýbat.
 - Že je viníkem doktor. Ty ho hájíš.
-- Kde přesně leží bedna nebo hlavolam. Od toho jsou nápovědy.
+- Kde přesně leží bedna nebo hlavolam. Od toho je nápověda v přízemí.
 
 ## Mezi skupinami
 
 Z komnaty neodcházíš ani mezi skupinami. V areálu jsou vždy dvě, takže připrav všechno hned, jak první odejde.
 
-- [ ] Svitek zpátky do bedny, bednu na místo.
+- [ ] Svitek zpátky do bedny, bednu na místo v šatně.
 - [ ] Účet a dopis zpátky mezi papíry na stole.
-- [ ] Truhla v komůrce zavřená, svíce rozsvícené.
-- [ ] Na chodbě připraví průvodce: prsten v hlavolamu, hlavolam zamčený a v komodě, UV lampa na místě. Prsten si hráči odnášejí, takže každá skupina potřebuje svůj.
+- [ ] Truhla v šatně zavřená a naproti průchodu, stůl stojí tak, abys na ni viděl, svíce rozsvícené.
+- [ ] Komoru na chodbě připraví průvodce: prsten v hlavolamu, hlavolam zamčený a v komodě, UV lampa na místě. Prsten si hráči odnášejí, takže každá skupina potřebuje svůj.
 
 **Bezpečnostní slovo:** scénář navrhuje, že slovo „SVĚTLO“ okamžitě zastaví hru. V tomhle textu proto schválně není a při improvizaci říkej raději „svíce“ nebo „lampa“.
