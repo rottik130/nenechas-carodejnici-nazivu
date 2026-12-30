@@ -585,6 +585,4 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 ### Nápověda
 
-**Návrh**, když se hráči zaseknou, napoví soudce: „Kletba chce dávku každou noc. Kdo k ní každou noc chodí?“ Služka doplní: „Já jí nosila odvar. On jí nosil to druhé.“
-
-Další nápovědu předá průvodce, který se zeptá herce v přízemí vysílačkou nebo telefonem.
+Zatím žádná není.
