@@ -1,0 +1,204 @@
+# Vévoda Perington: text pro Milana
+
+Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od příchodu hráčů po jejich odchod.
+
+**Pozor, prozrazuje děj.**
+
+**Jak číst**
+
+- Odsazený text říkáš nahlas. Nemusíš ho umět slovo od slova, drž hlavně pořadí a smysl.
+- *Kurzíva* je pokyn, co dělat.
+- **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
+- **[N]** stojí na návrhu, který Michal ještě neschválil. Každá taková věta je samostatně a dá se škrtnout, aniž by se zbytek rozpadl.
+
+## Kdo jsi
+
+Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiše. Hráči tě mají litovat, a přitom ti přestat úplně věřit.
+
+- **Co říkáš všem:** žena zemřela, dcera stůně, doktor ji léčí a služka je čarodějnice.
+- **Co víš a tajíš:** žena se proměnila ve strigu a zavřel jsi ji do sklepa. S dcerou se teď děje totéž.
+- **Čemu sám věříš:** že doktor je poslední naděje. Že proměnu způsobil on, nevíš a nechceš si to připustit.
+- **Služka:** přistihl jsi ji tajně u dcery a obvinil z čarodějnictví.
+
+## 1. Příchod
+
+*Stojíš u okna zády ke dveřím. Než se otočíš, nech hráče chvíli čekat.*
+
+> Vy jste ti bratři, které poslal řád. Konečně.
+>
+> Vítejte na Peringtonu. Odpusťte, že jsem vás nepřišel uvítat k bráně. Od jisté doby nerad vycházím z této komnaty.
+>
+> Jakou jste měli cestu?
+
+*Nech je odpovědět, přikývni a prohlédni si je.*
+
+> U brány jste jistě potkali ty nešťastníky s dítětem. Prosí o slyšení každý den. Nepřijal jsem je. Co má otec, který ztrácí vlastní dítě, říct otci, který ho už ztratil?
+
+## 2. Vyprávění
+
+*Sedni si ke stolu. Zdvořilost z tebe pomalu opadává.*
+
+> Býval to veselý dům. Má žena měla ráda hudbu a otevřená okna. Pak přišla horečka. Lékaři se střídali, svíce hořely celé noci. A jednoho rána…
+
+*Odmlka. Podíváš se na podlahu, ne na hráče.*
+
+> Jednoho rána už tu nebyla. Zemřela. Tak to stojí v knihách.
+
+*Zpod podlahy se ozve škrábání, pokud ho pouštíte. **[N]** Na okamžik ztuhneš a pak mluvíš o něco hlasitěji.*
+
+> A teď stůně moje dcera. Nejí, nespí a před svící si zakrývá oči. Lékaři odjeli jeden po druhém. Zůstal jen doktor, který se nebojí zkoušet věci, o nichž jiní nechtějí ani slyšet. Chodí k ní každou noc.
+
+> **[N]** Když tu byl poprvé… *Zarazíš se.* Chci říct, když přijel. Když přijel, dal mi naději.
+
+> A tu služku jsem u ní přistihl sám. V noci, potají, s nějakým odvarem v ruce. Dcera ji měla ráda. Já jí věřil. Proto jste tady, bratři. Suďte ji. Ale suďte rychle, moje dcera nemá mnoho času.
+
+## 3. Prosba o prsten
+
+*Třeš si prst, na kterém prsten chybí. Najednou jako bys byl sám.*
+
+> Mívala prsten. Dal jsem jí ho v den, kdy sem přišla. Kdybych ho mohl ještě jednou držet v ruce…
+>
+> Zamkl jsem ho na chodbě, v komodě za zástěnou. Sám před sebou. Já tam nedojdu, nohy mě k ní nenesou.
+
+*Vyber jednoho hráče a ukaž na něj.*
+
+> Vy. Máte klidné oči. Půjdete tam za mě. Leží tam lampa, která ukáže, co oko nevidí. Dobře se dívejte.
+
+*Počkej, až odejde. Pak se obrať na ostatní.*
+
+> A vy zůstaňte se mnou. Co je zamčené tam, k tomu leží klíč tady. Všechno jsem rozdělil, aby se k prstenu nikdo nedostal sám. Ani já.
+>
+> Klidně tu hledejte. Nemám co skrývat.
+
+## 4. Hráči hledají
+
+*Seď u stolu a přebírej papíry. Nevstávej a nepomáhej, dokud se hráči nezaseknou. Správný postup je:*
+
+1. Hráč na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech.
+2. Hráči u tebe najdou bednu se svitkem, na kterém jsou stejná čísla.
+3. Velká písmena ve svitku dají slovo STRIGA.
+4. Slovo otevře hlavolam v komodě na chodbě. V něm je prsten.
+
+### Když si nevědí rady
+
+Vždy řekni jen jednu nápovědu a pak chvíli mlč.
+
+| Kde vázne hra | Co řekneš |
+| --- | --- |
+| Nemluví s hráčem na chodbě | „Já být na vašem místě, šel bych se vašeho kolegy zeptat, co tam vidí.“ **(podklady)** |
+| Mají čísla a nevědí, co s nimi | „Zkusil bych hledat něco se stejným číslem.“ **(podklady)** |
+| Mají svitek a nevidí slovo | „Psal jsem to třesoucí se rukou. Některá písmena mi vyrostla víc než jiná.“ |
+| Mají slovo a nevědí, kam s ním | „Zkusil bych hledat předmět, do kterého jde napsat toto slovo.“ **(podklady)** |
+
+### Když něco udělají
+
+*Hledají v komůrce a sáhnou do truhly s nechutným obsahem. Bouchni pěstí do stolu:* **[N]**
+
+> To bylo její!
+
+*Hned se zase ztiš:*
+
+> Odpusťte. Hledejte raději jinde.
+
+*Přečtou nahlas slovo STRIGA. Prudce zvedneš hlavu:*
+
+> **[N]** To slovo se v tomhle domě neříká.
+
+*Najdou účet za doktorovy nákupy:*
+
+> Doktor si řekl, já zaplatil. Sušená srdce, kořen blínu… Neptal jsem se, na co to je. Vy byste se ptali, kdyby umíralo vaše dítě?
+
+*Najdou dopis od manželky. Vezmi si ho, přejeď prstem po písmu a vrať jim ho:*
+
+> Její ruka. Psala to v horečce. Říkal jsem si, že blouzní. Říkám si to každý večer.
+
+*Když se hráči k účtu ani dopisu nedostanou, před odchodem urovnej papíry na stole tak, aby oba ležely navrchu.*
+
+### Když je ticho
+
+Vyber si jednu větu a řekni ji spíš pro sebe.
+
+> Slyšíte to? Ne. Jistě že ne. Starý dům.
+
+> Smála se nahlas. Dámy se tak prý smát nemají.
+
+> Dcera má její oči. Měla. Poslední dobou se jí mění.
+
+## 5. Hráči přinesou prsten
+
+*Vezmi ho do obou dlaní. Dlouho mlč, tohle je tvoje nejsilnější chvíle.*
+
+> Je studený. U ní nikdy studený nebyl.
+
+*Podívej se na něj a pak ho hráčům rychle vrať.*
+
+> Ne. Vezměte si ho. Myslel jsem, že mi uleví, ale nemohu se na něj dívat.
+>
+> Mějte ho u sebe až do soudu. Ať je tam s vámi i kousek z ní.
+
+## 6. Odchod k dceři
+
+*Vstaň, poprvé od začátku vyprávění.*
+
+> Teď jděte za mou dcerou. Její pokoj je naproti. Dveře jsou zamčené, tak to doktor nařídil. Prý pro její bezpečí.
+
+*Hráči potřebují kód k zámku. Řekni jen jednu z těchto dvou vět:*
+
+> **[N]** Číslo k zámku jsem ovinul kolem prstenu. Věděl jsem, že bez něj k ní nikdo nepůjde.
+
+> Zámek se otevírá číslem **_ _ _ _**. *(Použij, když proužek s kódem u prstenu nebude. Číslo doplní Michal.)*
+
+*Nech je dojít ke dveřím a teprve potom řekni:*
+
+> Bratři. Mluvte na ni tiše. A kdyby se vám zdálo, že to není ona…
+
+*Odmlka.*
+
+> Je to pořád moje dcera.
+
+*Otoč se zpátky k oknu. Scéna končí, ty zůstáváš v komnatě.*
+
+## Na co se můžou zeptat
+
+| Otázka | Odpověď |
+| --- | --- |
+| Na co zemřela vaše žena? | „Na horečku. Víc vám k tomu neřeknu.“ |
+| Kde je pohřbená? | **[N]** „Dole.“ *Pak změň téma. Bez návrhu řekni:* „Nechte mrtvé spát.“ |
+| Co je dceři? | „Kdybych to věděl, neposílal bych pro doktora.“ *Uhni pohledem, víš to.* |
+| Věříte tomu doktorovi? | „Nemám nikoho jiného. To není totéž, já vím.“ |
+| Kdo k dceři chodí? | „Doktor. Každou noc. Nikdo jiný k ní nesmí.“ |
+| Proč obviňujete služku? | „Našel jsem ji u ní v noci. Co by tam dělala, kdyby měla čisté svědomí?“ |
+| Viděl jste ji čarovat? | „Ne. Viděl jsem ji držet mou dceru za ruku.“ *Zarazí tě, jak to zní.* |
+| Kdo je ta dáma v obýváku? | „Přítelkyně. Dělá mi společnost, když je dům příliš tichý.“ |
+| Co je ve sklepě? | „Víno.“ *Odpověz moc rychle.* |
+| Co znamená striga? | „Pověra. Zeptejte se vesničanů, ti jich znají plno.“ |
+| Cokoli, co nevíš | „Jsem unavený, bratře. Ptejte se těch, kdo v noci spí.“ |
+
+## Co nesmíš prozradit
+
+- Že žena žije a je ve sklepě. Hráči ji tam mají potkat sami.
+- Že se dcera mění ve strigu. Smíš jen uhýbat.
+- Že je viníkem doktor. Ty ho hájíš.
+- Kde přesně leží bedna nebo hlavolam. Od toho jsou nápovědy.
+
+## Mezi skupinami
+
+Z komnaty neodcházíš ani mezi skupinami. V areálu jsou vždy dvě, takže připrav všechno hned, jak první odejde.
+
+- [ ] Svitek zpátky do bedny, bednu na místo.
+- [ ] Účet a dopis zpátky mezi papíry na stole.
+- [ ] Truhla v komůrce zavřená, svíce rozsvícené.
+- [ ] Na chodbě připraví průvodce: prsten v hlavolamu, hlavolam zamčený a v komodě, UV lampa na místě. Prsten si hráči odnášejí, takže každá skupina potřebuje svůj.
+
+**Bezpečnostní slovo:** scénář navrhuje, že slovo „SVĚTLO“ okamžitě zastaví hru. V tomhle textu proto schválně není a při improvizaci říkej raději „svíce“ nebo „lampa“.
+
+## Tahák na jednu stranu
+
+1. **Příchod:** „Vy jste ti bratři, které poslal řád. Konečně.“
+2. **Žena:** veselý dům, horečka, „tak to stojí v knihách“.
+3. **Dcera:** stůně, doktor k ní chodí každou noc.
+4. **Služka:** přistihl jsem ji, suďte rychle.
+5. **Prsten:** jeden hráč na chodbu, ostatní hledají u mě.
+6. **Nápovědy:** zeptat se kolegy, stejné číslo, velká písmena, předmět na slovo.
+7. **Vrácení prstenu:** „Nemohu se na něj dívat. Mějte ho u sebe až do soudu.“
+8. **Odchod:** kód k zámku, „je to pořád moje dcera“.
