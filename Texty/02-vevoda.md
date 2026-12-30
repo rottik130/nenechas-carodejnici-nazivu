@@ -34,7 +34,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Hráč na chodbě najde jen čísla na křídlech vážky. Hráči u tebe podle nich poznají správný svitek a teprve v něm z velkých písmen složí slovo. To otevře hlavolam s prstenem na chodbě. Ty sedíš a přebíráš papíry.*
 
-**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat.
+**7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat. Když to nestačí: „Na chodbě je místo, kde se radí těm, kdo zabloudili.“
 
 *Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Přečtou slovo nahlas: „To slovo se v tomhle domě neříká.“ Účet a dopis nech ležet navrchu.*
 
@@ -126,7 +126,7 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 ### Když si nevědí rady
 
-Vždy řekni jen jednu nápovědu a pak chvíli mlč.
+Tvoje věty hráče jen postrčí. Skutečné nápovědy mají zvláštní místo na chodbě. Vždy řekni jen jednu větu a pak chvíli mlč.
 
 | Kde vázne hra | Co řekneš |
 | --- | --- |
@@ -134,6 +134,10 @@ Vždy řekni jen jednu nápovědu a pak chvíli mlč.
 | Mají čísla a nevědí, co s nimi | „Zkusil bych hledat něco se stejným číslem.“ **(podklady)** |
 | Mají svitek a nevidí slovo | „Psal jsem to třesoucí se rukou. Některá písmena mi vyrostla víc než jiná.“ |
 | Mají slovo a nevědí, kam s ním | „Zkusil bych hledat předmět, do kterého jde napsat toto slovo.“ **(podklady)** |
+
+*Když ani to nepomůže, pošli je k nápovědě na chodbu:*
+
+> Víc vám neporadím. Na chodbě je místo, kde se radí těm, kdo zabloudili. Jděte tam.
 
 ### Když něco udělají
 
@@ -224,7 +228,7 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 - Že žena žije a je ve sklepě. Hráči ji tam mají potkat sami.
 - Že se dcera mění ve strigu. Smíš jen uhýbat.
 - Že je viníkem doktor. Ty ho hájíš.
-- Kde přesně leží bedna nebo hlavolam. Od toho jsou nápovědy.
+- Kde přesně leží bedna nebo hlavolam. Od toho je nápověda na chodbě.
 
 ## Mezi skupinami
 
