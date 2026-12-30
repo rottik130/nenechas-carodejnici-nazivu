@@ -56,14 +56,16 @@ Každá skupina potřebuje vlastní sadu.
 
 - [ ] Pracovní stůl, knihy a rozházené dokumenty
 - [ ] Svíčky na dálkové ovládání
-- [ ] Komoda do komory na chodbě v 1. patře **[N]** (podle podkladů stála za zástěnou, ta pak není potřeba)
+- [ ] Komoda do komory na chodbě v 1. patře
 - [ ] Zarážka do dveří komory, aby zůstaly pootevřené **[N]**
 - [ ] UV lampička
 - [ ] Vážka nakreslená UV fixem v komodě, v křídlech čtyři čísla
-- [ ] Bedna se svitkem, na svitku stejná čtyři čísla a velká písmena STRIGA
+- [ ] Bedna se svitkem do vévodovy šatny, na svitku stejná čtyři čísla a velká písmena STRIGA
 - [ ] Další svitky s jinými čísly, aby bylo z čeho vybírat **[N]**
 - [ ] Da Vinciho hlavolam s heslem STRIGA, uvnitř prsten
-- [ ] Truhla s nechutným obsahem (sliz, vlasy z paruky) a pojistkou víka
+- [ ] Truhla s nechutným obsahem (sliz, vlasy z paruky) a pojistkou víka, do šatny u průchodu **[N]**
+- [ ] Harampádí do vévodovy šatny, nic ostrého
+- [ ] Tlumené světlo do vévodovy šatny **[N]**
 - [ ] Účet za alchymistovy nákupy
 - [ ] Dopis od manželky
 - [ ] Vytištěný tahák pro vévodu
@@ -74,7 +76,8 @@ Každá skupina potřebuje vlastní sadu.
 - [ ] Postel s filcem pod nohama
 - [ ] Svíticí znak pod postel
 - [ ] Žárovka nebo zásuvka na dálkové ovládání
-- [ ] Provaz na kotník se suchým zipem
+- [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny **[N]**
+- [ ] Tmavý závěs do hloubky šatny dcery, průchod zůstane volný **[N]**
 - [ ] Papír a tužka na obkreslení znaku **[S]**
 - [ ] Seznam přísad, poslední neškrtnutá položka „ampulka s krví“
 - [ ] Lékařský záznam se znakem alchymisty

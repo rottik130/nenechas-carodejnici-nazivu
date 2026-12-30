@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:20
+Stav k 30. 12. 2026, 19:27
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -65,18 +65,25 @@ V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve 
 
 ## Plánek 1. patra
 
-V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schody. Vedou z ní dveře k vévodovi, naproti k dceři, do komory na jednom konci a k alchymistovi na druhém. Sklad s přízrakem má jediné dveře, a to do laboratoře.
+V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schody. Vedou z ní dveře k vévodovi, naproti k dceři, do komory na jednom konci a k alchymistovi na druhém. Sklad s přízrakem má jediné dveře, a to do laboratoře. Vévoda i dcera mají v pokoji šatnu za příčkou, bez dveří, jen s průchodem. Komora leží mezi oběma šatnami.
 
 **Trasa:** schody, vévoda, přes chodbu dcera, chodbou k alchymistovi, sklad a zpátky, po schodech dolů do kuchyně.
 
 **Co z plánku plyne, návrh**
 
 - **V patře je vždy jen jedna skupina.** Druhá tam přijde, až když je první u milenky, takže se na chodbě nepotkají. Patro musí být prázdné, než průvodce další skupinu pustí po schodech nahoru.
-- **Prsten v komoře:** komoda s vážkou a hlavolamem se přesune ze zástěny do komory. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
+- **Prsten v komoře:** rozhodnuto. Komoda s vážkou a hlavolamem stojí v komoře, ne za zástěnou. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
 - **Průvodce na chodbě:** když hráči odcházejí od dcery, stojí mezi jejími dveřmi a schody, aby nikdo vyděšený neběžel dolů.
 - **Sklad:** hráč z něj uteče vždy do laboratoře, nikdy ke schodům. Cesta od skladu přes laboratoř na chodbu proto musí zůstat volná a obě dveře odemčené, i kvůli Elišce.
 - **Tenká stěna:** pokoj dcery sousedí se skladem. Dokud jsou hráči u dcery, je přízrak potichu.
 - **Pískání na chodbě:** alchymista si píská ukolébavku při otevřených dveřích, dokud k němu hráči nepřijdou. Nemusí se s nikým sladit a hráči melodii poznají dřív než jeho.
+
+**Jak využít šatny, návrh**
+
+- **Vévodova šatna** je komůrka z podkladů: harampádí a truhla. Truhla stojí hned u průchodu a vévoda má stůl natočený tak, aby na ni viděl. Jen tak pozná, kdy má bouchnout.
+- **Domluva přes zeď:** šatna sousedí s komorou, kde je hráč s vážkou. Bedna se svitkem je v šatně (rozhodnuto), takže si hráči můžou čísla říkat přes stěnu. Předem vyzkoušejte, jestli je slyšet. Jinak si je řeknou pootevřenými dveřmi komory.
+- **Šatna dcery** je její úkryt ve tmě. Hráči do ní nechodí a světlo tam nesvítí, takže nevidí, jak je hluboká.
+- **Dveře pokoje dcery** jsou hned vedle průchodu do šatny. Ela proto nikdy nestojí mezi hráči a dveřmi a zkolabuje směrem do šatny.
 
 ## Nápovědy v přízemí
 
@@ -134,9 +141,9 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a jednoho hráče pošle na chodbu. Návrh podle plánku: komoda stojí v komoře, zástěna není potřeba.
-3. Hráč najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
-4. Hráč u vévody hledá bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
+2. Zasteskne se mu po prstenu a jednoho hráče pošle do komory na chodbě.
+3. Hráč v komoře najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
+4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
 5. Slovo otevře hlavolam v komodě a v něm je prsten.
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
@@ -152,11 +159,11 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 - „Když tu doktor byl poprvé…“ Zarazí se. „Chci říct, když přijel.“
 - Když hráči nahlas přečtou STRIGA: „To slovo se v tomhle domě neříká.“
 
-**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Na plánku ale vévoda vlastní komůrku nemá, proto navrhuju dát truhlu přímo do jeho pokoje, aby na hráče viděl. Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
+**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Podle plánku to nejspíš je jeho šatna. Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 **Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
-**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle ani v komoře nesmí být nic ostrého.
+**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého.
 
 ## 3. Dcera (Ela)
 
@@ -180,11 +187,11 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 - „Mám hlad. Ale jídlo mi nechutná.“
 - Ve tmě, těsně u hráčů: „Voníš jako naše kuchařka.“
 
-**Lekačka:** první dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb.
+**Lekačka:** první dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb. Návrh podle plánku: po třetím zhasnutí je postel prázdná, provaz vede za příčku do šatny a teprve po chvíli se odtamtud ozve dech. Ela stojí v průchodu.
 
 **Atmosféra:** zatuchlá místnost, zakryté zrcadlo a pomalé kapání. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
 
-**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Tma trvá nejvýš deset sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
+**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš deset sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
 
 ## 4. Alchymista (Tanyny)
 
