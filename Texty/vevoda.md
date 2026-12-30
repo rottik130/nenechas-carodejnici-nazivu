@@ -44,7 +44,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Hráči si prsten nechají. Ty vstaneš.*
 
-**9. Odchod:** Pokoj dcery je naproti a zamčený. Řekni, jak získají kód k zámku.
+**9. Odchod:** Pokoj dcery je naproti a zamčený. „Zámek se otevírá číslem. Jeden z vás už ho na chodbě viděl.“ Nápověda: křídla vážky.
 
 *Hráči jdou ke dveřím. Zastav je ještě jednou větou.*
 
@@ -120,7 +120,7 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 *Seď u stolu a přebírej papíry. Nevstávej a nepomáhej, dokud se hráči nezaseknou. Správný postup je:*
 
-1. Hráč na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech.
+1. Hráč na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech. Stejná čísla později otevřou i pokoj dcery.
 2. Hráči u tebe najdou bednu se svitkem, na kterém jsou stejná čísla.
 3. Velká písmena ve svitku dají slovo STRIGA.
 4. Slovo otevře hlavolam v komodě na chodbě. V něm je prsten.
@@ -186,11 +186,13 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 
 > Teď jděte za mou dcerou. Její pokoj je naproti. Dveře jsou zamčené, tak to doktor nařídil. Prý pro její bezpečí.
 
-*Hráči potřebují kód k zámku. Řekni jen jednu z těchto dvou vět:*
+*Kód k zámku jsou čtyři čísla z křídel vážky, kterou hráč viděl v komodě na chodbě:*
 
-> **[N]** Číslo k zámku jsem ovinul kolem prstenu. Věděl jsem, že bez něj k ní nikdo nepůjde.
+> Zámek se otevírá číslem. Jeden z vás už ho na chodbě viděl.
 
-> Zámek se otevírá číslem **_ _ _ _**. *(Použij, když proužek s kódem u prstenu nebude. Číslo doplní Michal.)*
+*Když si nevzpomenou:*
+
+> Křídla, bratře. Vzpomeňte si na ta křídla.
 
 *Nech je dojít ke dveřím a teprve potom řekni:*
 
