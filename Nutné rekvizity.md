@@ -1,0 +1,179 @@
+# Nutné rekvizity
+
+Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se průběžně, hotové položky odškrtněte.
+
+**Pozor, prozrazuje děj.**
+
+## Jak číst
+
+- **[N]** patří k návrhu, který Michal ještě neschválil. Kupujte až po schválení.
+- **[S]** se u každé skupiny spotřebuje nebo ji hráči odnesou. Připravte tolik kusů, kolik půjde skupin, a jeden navíc.
+- Všechno ostatní stačí jednou, herec to po skupině vrátí na místo.
+- V areálu jsou vždy dvě skupiny najednou, proto se nic nepřenáší mezi místnostmi.
+
+## Pro celou hru
+
+- [ ] Zvací dopis pro hráče **[S]**
+- [ ] Baterka pro každého herce a průvodce
+- [ ] Svíticí páska na schody a hrany
+- [ ] Lékárnička
+- [ ] Svíčky na baterky, náhradní baterie
+- [ ] Vysílačky nebo telefony pro dva průvodce **[N]**
+- [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
+- [ ] Znak covenu na dveře ven, nad vchod do stanu a na kostýmy milenky, vězeňkyně a služky
+
+## Sedm artefaktů pro soud
+
+Každá skupina potřebuje vlastní sadu.
+
+- [ ] Prsten vévodkyně **[S]**
+- [ ] Ampulka s krví, znak alchymisty, na jedné malá vážka **[S]**
+- [ ] Svíticí kámen **[S]**, se znakem alchymisty **[N]**
+- [ ] Svazek sušených bylin **[S]**
+- [ ] Mašle se zaschlou krví, na druhé straně znak alchymisty **[S]**
+- [ ] Kůstka od kata **[S]**, s cedulkou s číslem dodávky **[N]**
+- [ ] Panenka z větviček **[S]**
+
+## 1. Manželský pár a brána
+
+- [ ] Panenka v dečce jako mrtvé dítě
+- [ ] Kresba služky s nápisem „Viděli jsme ji u okna, když dítě přestalo dýchat“
+- [ ] Černé kočičí chlupy (umělá kožešina)
+- [ ] Několik křížů, jeden s vážkou
+- [ ] Klec pro vesničana, která jde zevnitř otevřít, podložka a voda
+- [ ] Lucerna
+- [ ] Prázdná lahvička od sirupu se znakem alchymisty **[N]**
+
+## 2. Vévoda
+
+- [ ] Pracovní stůl, knihy a rozházené dokumenty
+- [ ] Svíčky na dálkové ovládání
+- [ ] Zástěna a komoda na chodbu
+- [ ] UV lampička
+- [ ] Vážka nakreslená UV fixem v komodě, v křídlech čtyři čísla
+- [ ] Bedna se svitkem, na svitku stejná čtyři čísla a velká písmena STRIGA
+- [ ] Další svitky s jinými čísly, aby bylo z čeho vybírat **[N]**
+- [ ] Da Vinciho hlavolam s heslem STRIGA, uvnitř prsten
+- [ ] Truhla s nechutným obsahem (sliz, vlasy z paruky) a pojistkou víka
+- [ ] Účet za alchymistovy nákupy
+- [ ] Dopis od manželky
+- [ ] Vytištěný tahák pro vévodu
+
+## 3. Dcera
+
+- [ ] Zámek na dveře s heslem STRIGA (šest písmen, před koupí ověřit, že na něm slovo jde nastavit)
+- [ ] Postel s filcem pod nohama
+- [ ] Svíticí znak pod postel
+- [ ] Žárovka nebo zásuvka na dálkové ovládání
+- [ ] Provaz na kotník se suchým zipem
+- [ ] Papír a tužka na obkreslení znaku **[S]**
+- [ ] Seznam přísad, poslední neškrtnutá položka „ampulka s krví“
+- [ ] Lékařský záznam se znakem alchymisty
+- [ ] Lékařské harampádí, plastové ampulky s barvenou vodou
+- [ ] Špinavá noční košile
+
+## 4. Alchymista
+
+- [ ] Baňky a sklenice s barevnou vodou (vývar z červeného zelí místo fenolftaleinu)
+- [ ] Barevné podsvícení
+- [ ] Gumové části těl do sklenic
+- [ ] Sypací hodiny
+- [ ] Nákresy lahviček, alespoň tři různé
+- [ ] Plyšová kočka k pitvě, plastový skalpel, náplň **[S]**
+- [ ] Černá barva kočky a vlasec na škubnutí tlapkou **[N]**
+- [ ] Vytištěný deník alchymisty, jeden výtisk navíc
+- [ ] Dopis katovi
+- [ ] Rozpracovaný protokol
+
+## 5. Přízrak
+
+- [ ] Police připevněné ke zdi, staré knihy, sušené bylinky
+- [ ] Plastové lahvičky různých tvarů, správná podle každého nákresu
+- [ ] Zatemnění oken
+- [ ] Svíticí tyčinka pro hráče, který se bojí tmy **[S] [N]**
+
+## 6. Kuchyně
+
+- [ ] Lžička s vážkou
+- [ ] Plato na 10 vajec, mísa na rozklepnutí, mísa s těstem
+- [ ] Vyfouklé vejce se žlutým bodem, uvnitř obrázek pro kostičky **[S]**
+- [ ] Vyfouklá vejce s falešnou krví, devět na skupinu **[S]**
+- [ ] Zalaminovaný obrázek se skládačkou z kostiček **[S]**
+- [ ] Recept na odvar
+- [ ] Dopis kuchařky o červeném mléku
+- [ ] Bochník chleba k polské replice **[N]**
+
+## 7. Sklep
+
+- [ ] Bedna s vínem, zámeček s ptáčky a klíč
+- [ ] Lahev „vína“ s hroznovým džusem **[S]**
+- [ ] Vyvařené a vysušené kuřecí kostičky na skládačku, nebo plastové
+- [ ] Měkké dlouhé drápy pro strigu
+- [ ] Plachta, pod kterou striga sedí **[N]**
+- [ ] Prkno s vyrytým nápisem
+- [ ] Lékařský záznam pacientky
+- [ ] Reproduktor na podprahovou hudbu
+- [ ] Deka, židle a termoska pro strigu
+
+## 8. Milenka
+
+- [ ] Obraz vévody, na něm stejná truhla jako v místnosti
+- [ ] Černá truhla se zlatým zdobením a otvorem z boku
+- [ ] Termokamera
+- [ ] Odporový drát za obraz, zdroj 12 V s pojistkou, nehořlavá podložka
+- [ ] Zrcadlo
+- [ ] Sklenka na víno
+- [ ] Deník milenky, na druhé straně hádanka
+- [ ] Dopis od matky
+- [ ] Seznam členek covenu
+- [ ] Kozí nebo beraní hlava jako dekorace a látka přes ni
+- [ ] UV líčení a UV světlo k zrcadlu **[N]**
+
+## 9. Mučírna
+
+- [ ] Pouta s rychlým rozepnutím
+- [ ] Cejch s červenou LED, studený
+- [ ] Atrapy mučicích nástrojů
+- [ ] Želatinový jazyk a miska **[S]**
+- [ ] Falešná krev
+- [ ] Účet za tři těla
+- [ ] Záznam výslechu služky
+- [ ] Výpověď vězeňkyně
+
+## 10. Vesničan
+
+Používá klec ze zastávky 1, nic dalšího není potřeba.
+
+## 11. Temný les
+
+- [ ] Stan, kotvení a zelené světlo
+- [ ] Tunel z větví, umělých rukou a sítě s pavučinami
+- [ ] Vodicí lano, karabiny a opasky pro hráče
+- [ ] Umělí pavouci a kostry
+- [ ] Seznam jmen se symboly, stejný jako u milenky
+- [ ] Čtyři panenky podle seznamu, na zadní straně části zprávy
+- [ ] Pátá panenka s vážkou pro škrtnuté jméno **[N]**
+- [ ] Tři až čtyři falešné panenky **[N]**
+- [ ] Zlomený náhrobek a mělký ohraničený hrob
+- [ ] Krabička s posledním důkazem: útržek zprávy, podivný dopis, návod na kletbu
+- [ ] Pevná bedna do půl metru a dlouhý plášť pro čarodějnici **[N]**
+
+## 12. Soud
+
+- [ ] Hnědý pečicí papír a silný fix na znak **[S]**
+- [ ] Kříž s LED páskem s efektem plamene
+- [ ] Papírové kartičky s pečetí sedmi artefaktů k pálení **[S] [N]**
+- [ ] Kovový koš nebo ohniště, jen pokud bude soud venku
+- [ ] Hasicí přístroj a kbelík vody
+- [ ] Reproduktor k Michalovu telefonu
+- [ ] Nahrávky čtyř konců stažené v telefonu
+- [ ] Přetržený provaz do dobrého konce **[N]**
+
+## Kostýmy
+
+- [ ] Kněz: klerika nebo černý plášť, kříž
+- [ ] Soudce: talár
+- [ ] Kat: kukla nebo kapuce, zástěra
+- [ ] Přízrak a striga: potrhané šaty, líčení
+- [ ] Služka: znak vážky i znak covenu
+- [ ] Kuchařka a kuchtička: zástěry
