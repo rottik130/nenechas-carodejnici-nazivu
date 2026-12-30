@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 20:06
+Stav k 30. 12. 2026, 20:08
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -514,16 +514,16 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | Spálí mašli nebo panenku, **Návrh** | Smích lesní čarodějnice se zlomí v křik. Pak se z reproduktoru ozve pískaná ukolébavka a nahraný hlas alchymisty: „Děkuji, pánové. Už se nemusím dělit.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
 
-**Návrh, tečka za dobrým koncem:** služka zvedne přetržený provaz od postele a z reproduktoru se ozve ukolébavka. Začne ji hlas matky a dozpívá ji dcera. Obě zůstávají ve svých místnostech, hlasy jsou nahrané předem.
+**Dobrý konec je bez nahrávky (rozhodnuto).** Kartička alchymisty shoří, nic se neozve a služka naživo poděkuje. Soudce nechá pár vteřin ticha, než začne mluvit. Po křiku a smíchu ostatních konců je ticho to, co hráčům řekne, že rozhodli správně.
 
-**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy kartička spadne do ohně, nebo hned po odsouzení služky. Každý konec je jeden soubor a nic se během něj nepřepíná.
+**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy kartička spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná.
 
 | Nahrávka | Co zazní | Kdy mluví služka |
 | --- | --- | --- |
 | 12-odsouzena-sluzka (0:12) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
 | 12-spaleny-nevinny (0:07) | Jen ďábelský smích stařeny, stejný jako u odsouzené služky | Až smích dozní |
 | 3\_spalili\_masli\_nebo\_panenku (0:50) | Smích čarodějnice přejde v 0:05 v křik, od 0:14 pískání, v 0:32 věta alchymisty, v 0:44 rána | Nemluví |
-| 4\_spalili\_alchymistu (1:04) | Oheň vzplane a utichne, od 0:19 zvonky, v 0:28 zpívá matka, od 0:38 dcera | Od 0:06 do 0:18 |
+| Spálený alchymista, bez nahrávky | Nic, jen ticho | Hned, poděkuje naživo |
 
 **Bezpečí u ohně**
 
@@ -568,7 +568,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
 - [ ] Dvě sady sedmi artefaktů a pro každou skupinu sedm papírových kartiček s pečetí k pálení
-- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik, ukolébavka hlasem matky a dcery, pískání a věta alchymisty k soudu
+- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik, pískání a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
 
