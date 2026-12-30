@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 21:00
+Stav k 30. 12. 2026, 21:02
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -224,7 +224,7 @@ Přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví 
 
 ### Nápověda
 
-Nápověda je společná se zastávkou 4 a hráč se pro ni vrací do laboratoře ke kolegovi. **Návrh:** když hráč dlouho bloudí, přízrak tiše ťukne o polici se správnou lahvičkou.
+Nápověda je společná se zastávkou 4 a hráč se pro ni vrací do laboratoře ke kolegovi. **Schváleno:** když hráč dlouho bloudí, přízrak tiše ťukne o polici se správnou lahvičkou.
 
 ## 6. Kuchyně (Karol, Verča)
 
@@ -429,7 +429,7 @@ Chybějící efekt může být ticho. Kat přiloží cejch, zasyčí to a věze�
 
 ### Nápověda
 
-Skupinu pošlete k herci v přízemí, když se hráči ptají pořád jen na služku. První stupeň, **návrh**: „Na koho jste se jí ještě nezeptali?“
+Skupinu pošlete k herci v přízemí, když se hráči ptají pořád jen na služku. První stupeň, **schváleno**: „Na koho jste se jí ještě nezeptali?“
 
 ## 10. Bláznivý vesničan (Jarda)
 
@@ -454,7 +454,7 @@ Jarda je celou dobu v jedné kleci. Skupina ho potká dvakrát: na začátku jí
 
 ### Atmosféra
 
-**Návrh:** po mučírně je v předsíni ticho. U klece svítí jedna lucerna a je slyšet jen vrzání mříže.
+**Schváleno:** po mučírně je v předsíni ticho. U klece svítí jedna lucerna a je slyšet jen vrzání mříže.
 
 ### Lekačka
 
@@ -462,7 +462,7 @@ Nic nového. Druhé setkání je děsivější, když je vesničan klidný, sed�
 
 ### Nápověda
 
-Hráči tu neplní žádný úkol. **Návrh:** kdo se v jeho řečech ztratí, dostane od průvodce větu „Dívejte se mu na ruce.“
+Hráči tu neplní žádný úkol. **Schváleno:** kdo se v jeho řečech ztratí, dostane od průvodce větu „Dívejte se mu na ruce.“
 
 ## 11. Temný les (Dana)
 
@@ -513,7 +513,7 @@ Jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem
 
 ### Nápověda
 
-Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysílačkou nebo telefonem. První stupeň, **návrh**: „Co mají seznam a panenky společného?“
+Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysílačkou nebo telefonem. První stupeň, **schváleno**: „Co mají seznam a panenky společného?“
 
 ## 12. Soud (Michal, Anička, pohunci)
 
@@ -586,11 +586,11 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 ### Atmosféra
 
-**Návrh:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba, takže je slyšet každý krok.
+**Schváleno:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba, takže je slyšet každý krok.
 
 ### Lekačka
 
-Žádná. Strach tu nahrazuje rozhodnutí.
+Žádná. Strach tu nahrazuje rozhodnutí (schváleno).
 
 ### Nápověda
 

@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 21:00
+Stav k 30. 12. 2026, 21:02
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -109,8 +109,8 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 | 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal alchymista?“ |
 | 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
 | 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
-| 9. Mučírna | Ptají se pořád jen na služku | „Na koho jste se jí ještě nezeptali?“ |
-| 11. Les, přes průvodce | Nevědí, co se seznamem a panenkami | „Co mají seznam a panenky společného?“ |
+| 9. Mučírna | Ptají se pořád jen na služku | „Na koho jste se jí ještě nezeptali?“ (schváleno) |
+| 11. Les, přes průvodce | Nevědí, co se seznamem a panenkami | „Co mají seznam a panenky společného?“ (schváleno) |
 
 Návrh pro les a soud: odtamtud se hráči nevracejí. Průvodce se herce zeptá vysílačkou nebo telefonem a nápovědu jim předá. Než skupina od alchymisty odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
