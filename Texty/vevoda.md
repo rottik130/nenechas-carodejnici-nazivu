@@ -32,7 +32,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **6. Ostatním:** „Co je zamčené tam, k tomu leží klíč tady. Klidně tu hledejte.“
 
-*Hráč na chodbě najde pod lampou vážku se čtyřmi čísly. U tebe najdou bednu se svitkem se stejnými čísly, z velkých písmen složí slovo a tím na chodbě otevřou hlavolam. Ty sedíš a přebíráš papíry.*
+*Hráč na chodbě najde jen čísla na křídlech vážky. Hráči u tebe podle nich poznají správný svitek a teprve v něm z velkých písmen složí slovo. To otevře hlavolam s prstenem na chodbě. Ty sedíš a přebíráš papíry.*
 
 **7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat.
 
@@ -44,7 +44,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 *Hráči si prsten nechají. Ty vstaneš.*
 
-**9. Odchod:** Pokoj dcery je naproti a zamčený. „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Nápověda: „Totéž slovo, které vám vydalo prsten.“
+**9. Odchod:** Pokoj dcery je naproti a zamčený. „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Je to slovo ze svitku, ne čísla z chodby. Nápověda: „Vraťte se ke svitku. To slovo je v něm.“
 
 *Hráči jdou ke dveřím. Zastav je ještě jednou větou.*
 
@@ -122,9 +122,9 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 *Seď u stolu a přebírej papíry. Nevstávej a nepomáhej, dokud se hráči nezaseknou. Správný postup je:*
 
-1. Hráč na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech.
-2. Hráči u tebe najdou bednu se svitkem, na kterém jsou stejná čísla.
-3. Velká písmena ve svitku dají slovo STRIGA.
+1. Hráč na chodbě posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech. Slovo na chodbě nenajde.
+2. Hráči u tebe najdou bednu a podle stejných čísel poznají správný svitek.
+3. Teprve velká písmena ve svitku dají slovo STRIGA.
 4. Slovo otevře hlavolam v komodě na chodbě. V něm je prsten. Stejné slovo pak otevře i pokoj dcery.
 
 ### Když si nevědí rady
@@ -188,13 +188,13 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 
 > Teď jděte za mou dcerou. Její pokoj je naproti. Dveře jsou zamčené, tak to doktor nařídil. Prý pro její bezpečí.
 
-*Kód na dveřích je slovo STRIGA. Nahlas ho neříkej:*
+*Kód na dveřích je slovo STRIGA, které hráči složili ze svitku. Čísla z chodby dveře neotevřou, ta jen určila správný svitek. Slovo sám nahlas neříkej:*
 
 > Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.
 
 *Když si nevzpomenou:*
 
-> Totéž slovo, které vám vydalo prsten.
+> Vraťte se ke svitku. To slovo je v něm.
 
 *Nech je dojít ke dveřím a teprve potom řekni:*
 
