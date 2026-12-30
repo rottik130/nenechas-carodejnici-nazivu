@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:06
+Stav k 30. 12. 2026, 19:15
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -63,16 +63,16 @@ V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve 
 - **Průvodci:** jsou potřeba dva, jeden na skupinu po celou cestu.
 - **Příprava po odchodu skupiny:** herec vrátí místnost do původního stavu sám. Vejce, provaz, lahvičky, kostičky, panenky a důkaz v hrobě mají náhradní sadu po ruce.
 
-## Nápovědy na chodbě
+## Nápovědy v přízemí
 
-Nápovědy mají vlastní místo na chodbě. Postavy v místnostech jen lehce postrčí větou z podkladů, a když to nestačí, průvodce odvede skupinu tam.
+Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. Postavy v místnostech jen lehce postrčí větou z podkladů, a když to nestačí, průvodce odvede skupinu tam.
 
 **Návrh, jak to má běžet**
 
-- **Místo:** jinde než zástěna s komodou, kde se hledá prsten. Podle podkladů byla nápověda minule právě tam.
-- **Kdo napovídá:** Tom, který podle podkladů napovídá i ke sklepu.
+- **Místo:** herec zůstává na svém místě celou hru. Prsten se hledá nahoře u vévody, takže se s nápovědou nekříží.
+- **Kdo napovídá:** nabízí se Tom, protože podle podkladů napovídá ke sklepu.
 - **Jedna skupina najednou:** rozsvícená lucerna znamená obsazeno. Druhý průvodce se před příchodem ozve a případně počká se skupinou v místnosti.
-- **Přednost má prsten:** dokud hráč od vévody hledá na chodbě, druhá skupina k nápovědě nechodí. Nejčastěji to hrozí, když je první skupina v mučírně a druhá u vévody.
+- **Schody:** z patra je to k nápovědě dál. Na schodech je vždy jen jedna skupina, svítí se tam a nikdo tam hráče neleká. Průvodci si průchod hlásí předem, hlavně když je druhá skupina u brány, v kuchyni nebo jde do sklepa.
 - **Tři stupně:** kam se dívat, co s tím udělat a teprve nakonec řešení. Vždy jen jeden stupeň na jednu návštěvu.
 - **Bez prozrazení děje:** nápověda pomáhá s úkolem, nikdy neříká, kdo je viník.
 
@@ -85,7 +85,7 @@ Nápovědy mají vlastní místo na chodbě. Postavy v místnostech jen lehce po
 | 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
 | 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
 
-U brány, v lese a u soudu napovídá přímo průvodce nebo soudce, protože chodba je odtamtud daleko. V mučírně nápověda není potřeba, hráči se tam jen ptají.
+Návrh pro les a soud: odtamtud se hráči nevracejí. Průvodce se herce zeptá vysílačkou nebo telefonem a nápovědu jim předá. Než skupina od alchymisty odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 

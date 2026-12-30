@@ -22,9 +22,11 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Znak covenu na dveře ven, nad vchod do stanu a na kostýmy milenky, vězeňkyně a služky
 
-## Nápovědy na chodbě
+## Nápovědy v přízemí
 
-- [ ] Stolek nebo koutek pro nápovědy, jinde než zástěna s komodou a prstenem
+- [ ] Stolek a židle pro herce s nápovědami
+- [ ] Vysílačka nebo telefon pro herce s nápovědami, kvůli lesu a soudu **[N]**
+- [ ] Trvalé světlo na schody mezi patry
 - [ ] Kartičky s nápovědami ve třech stupních **[N]**
 - [ ] Lucerna, která svítí, když je místo obsazené **[N]**
 
