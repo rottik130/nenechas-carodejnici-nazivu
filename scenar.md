@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 18:50
+Stav k 30. 12. 2026, 19:06
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -12,10 +12,10 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 
 1. Coven chce panství. Matka milenky, mocná čarodějnice, učí dceru, že vévoda je slabý muž. **Návrh:** matka je přímo čarodějnice z temného lesa, takže hráči na konci potkají autorku dopisů z obýváku.
 2. **Návrh:** coven dá alchymistovi návod na kletbu a on za to dostane lidi na pokusy. Coven získá vévodu bez manželky a bez dědičky.
-3. Vévodkyně onemocní. **Návrh:** vévoda si k ní alchymistu pozve poprvé. Ten jí každou noc podává lektvar, po kterém ztrácí vůli, jak píše ve svém dopise.
+3. Vévodkyně onemocní. **Schváleno:** vévoda si k ní alchymistu pozve poprvé. Ten jí každou noc podává lektvar, po kterém ztrácí vůli, jak píše ve svém dopise.
 4. Vévodkyně se promění ve strigu a zakousne svou služebnou, dnešní přízrak. Vévoda ji zavře do sklepa a všem řekne, že zemřela.
 5. Služka, která od covenu odešla, chce vévodkyni pustit ven. Vévoda jí v tom zabrání.
-6. Onemocní dcera a lékaři nepomohou. **Návrh:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
+6. Onemocní dcera a lékaři nepomohou. **Schváleno:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
 7. Služka chodí tajně za dcerou a kuchařka jí každou noc dává bylinkový odvar, který proměnu zpomaluje.
 8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Návrh:** dítě zabil sirup, který rodičům poslal alchymista. Služka to zjistila a přišla pozdě.
 9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí.
@@ -30,7 +30,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 | Co nesedí | Návrh řešení | Co se změní |
 | --- | --- | --- |
 | Striga ve sklepě mluví, ale podle deníku „není schopna lidské řeči“. | Striga mlčí jen před alchymistou. Jeho protokol přiznává, že si subjekt „zachoval vzpomínky“, takže se v deníku zkrátka spletl. | Připsat do deníku: „Mlčí. Nebo mlčí jen přede mnou?“ |
-| Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
+| Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Schváleno: alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
 | Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
 | Alchymistův znak je na ampulce i na mašli, od něj samotného mají kámen. | Znak na cizí věci ukazuje, na co sáhl. Jeho vlastní věc je kámen. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
 | Není jasné, kdo zabil dítě z první scény. | Sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
@@ -50,7 +50,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 **Jak dávkovat strach.** Po každé silné lekačce následuje klidnější scéna, jinak si hráči zvyknou. Vrcholy jsou čtyři: dcera, přízrak, sklep a les. Kuchyně a začátek u milenky jsou schválně teplé a vtipné, protože po nich sklep a rituál zapůsobí víc.
 
-**Jeden zvuk pro celý zámek.** Škrábání drápů po kameni zazní poprvé u dcery, kde nehty škrábe o postel ona sama. Pak se ozve pod podlahou kuchyně a naplno ve sklepě. U vévody nezažní, protože pod jeho pokojem je kuchyně. Hráči si spojí, že dcera a stvůra ve sklepě dělají stejný zvuk.
+**Jeden zvuk pro celý zámek.** Škrábání drápů po kameni zazní poprvé u dcery, kde nehty škrábe o postel ona sama. Pak se ozve pod podlahou kuchyně a naplno ve sklepě. U vévody nezazní, protože pod jeho pokojem je kuchyně. Hráči si spojí, že dcera a stvůra ve sklepě dělají stejný zvuk.
 
 ## Dvě skupiny v areálu
 
@@ -62,6 +62,30 @@ V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve 
 - **Kněz:** nejdřív odbaví první skupinu v mučírně a u lana, pak jde k dceři. Když nestihne dojít, scéna u dcery proběhne bez něj.
 - **Průvodci:** jsou potřeba dva, jeden na skupinu po celou cestu.
 - **Příprava po odchodu skupiny:** herec vrátí místnost do původního stavu sám. Vejce, provaz, lahvičky, kostičky, panenky a důkaz v hrobě mají náhradní sadu po ruce.
+
+## Nápovědy na chodbě
+
+Nápovědy mají vlastní místo na chodbě. Postavy v místnostech jen lehce postrčí větou z podkladů, a když to nestačí, průvodce odvede skupinu tam.
+
+**Návrh, jak to má běžet**
+
+- **Místo:** jinde než zástěna s komodou, kde se hledá prsten. Podle podkladů byla nápověda minule právě tam.
+- **Kdo napovídá:** Tom, který podle podkladů napovídá i ke sklepu.
+- **Jedna skupina najednou:** rozsvícená lucerna znamená obsazeno. Druhý průvodce se před příchodem ozve a případně počká se skupinou v místnosti.
+- **Přednost má prsten:** dokud hráč od vévody hledá na chodbě, druhá skupina k nápovědě nechodí. Nejčastěji to hrozí, když je první skupina v mučírně a druhá u vévody.
+- **Tři stupně:** kam se dívat, co s tím udělat a teprve nakonec řešení. Vždy jen jeden stupeň na jednu návštěvu.
+- **Bez prozrazení děje:** nápověda pomáhá s úkolem, nikdy neříká, kdo je viník.
+
+| Zastávka | Kdy tam poslat | První stupeň, návrh |
+| --- | --- | --- |
+| 2. Vévoda | Nepomohly ani jeho tři věty | „Co mají společného křídla a svitek?“ |
+| 3. Dcera | Nenapadne je odsunout postel | „Odkud to světlo ve tmě vychází?“ |
+| 4. a 5. Lahvička | Hodiny doběhly podruhé | „Popisuj tvar, ne barvu. Ve tmě barva není.“ |
+| 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal alchymista?“ |
+| 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | „Kdo jí každý večer česal vlasy?“ |
+| 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
+
+U brány, v lese a u soudu napovídá přímo průvodce nebo soudce, protože chodba je odtamtud daleko. V mučírně nápověda není potřeba, hráči se tam jen ptají.
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 
@@ -108,15 +132,14 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 - „Zkusil bych hledat něco se stejným číslem.“
 - „Zkusil bych hledat předmět, do kterého jde napsat toto slovo.“
 
-**Repliky, návrh**
+**Repliky, schválené**
 
 - „Když tu doktor byl poprvé…“ Zarazí se. „Chci říct, když přijel.“
 - Když hráči nahlas přečtou STRIGA: „To slovo se v tomhle domě neříká.“
-- Na otázku, kde je manželka pohřbená: „Dole.“ A změní téma.
 
-**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“
+**Lekačka:** v truhle v komůrce je něco nechutného (z podkladů). Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
-**Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže. Z chodby od pokoje dcery se z reproduktoru ozve tlumený dívčí sten a on ho okatě přeslechne.
+**Atmosféra:** svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
 **Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V komůrce nesmí být nic ostrého.
 
@@ -485,7 +508,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
 - [ ] Dvě sady sedmi artefaktů a pro každou skupinu sedm papírových kartiček s pečetí k pálení
-- [ ] Nahrávky: škrábání, dívčí sten, dech, podprahový tón, smích, křik, ukolébavka hlasem matky a dcery, pískání a věta alchymisty k soudu
+- [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik, ukolébavka hlasem matky a dcery, pískání a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
 
