@@ -6,7 +6,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 ## Tahák na stůl
 
-Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. [N] je návrh, který Michal ještě neschválil. Verze k tisku na jednu stranu A4: [vevoda-tahak.pdf](vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
+Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. [N] je návrh, který Michal ještě neschválil. Verze k tisku na jednu stranu A4: [02-vevoda-tahak.pdf](02-vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
 
 *Stojíš u okna zády ke dveřím. Hráči vejdou, chvíli je nech čekat a otoč se.*
 
