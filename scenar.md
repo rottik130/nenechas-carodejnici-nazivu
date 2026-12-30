@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:40
+Stav k 30. 12. 2026, 22:44
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -18,6 +18,8 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Schváleno:** dítě zabil sirup, který rodičům poslal alchymista. **Návrh:** služka to zjistila a přišla pozdě.
 9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí.
 10. Přijíždějí hráči.
+
+**Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
 
 **Vážka je osobní znak služky (rozhodnuto).** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Pod postelí dcery slouží jako ochranný znak (rozhodnuto). **Návrh:** kde je vážka, tam služka pomáhala. Dceru chrání svým vlastním znakem, a když služka zemře, ochrana padne. Hráči to pochopí až u soudu, když vážku uvidí na obviněné.
 
@@ -308,7 +310,7 @@ Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zá
 1. Milenka je zpraží, vezme si víno a s každým lokem prozradí víc: majetek, výměna personálu, plány se zámkem.
 2. Hráči čtou její deník s hádankou. Odpověď je teplo, respektive termokamera.
 3. Milenka stále ukazuje na obraz vévody. Truhla na obraze vypadá stejně jako ta v místnosti a uvnitř je termokamera.
-4. Na obraze termokamera ukáže nápis: „Podle (znak) poznáš čarodějnici.“ Milenka má znak covenu na sobě.
+4. Na obraze termokamera ukáže nápis: „Podle (lunice) poznáš čarodějnici.“ Místo slova v závorce je nakreslená lunice, znak covenu. Milenka má lunici na sobě.
 5. Když se zeptají „Ty jsi čarodějnice?“, světla potemní. Mluví cizím jazykem, kreslí prstem na zrcadlo a její obličej se změní.
 6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu.
 
@@ -351,7 +353,7 @@ Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. 
 
 1. Kat přivítá hráče a představí vězeňkyni. Vést výslech odmítne, to je práce hráčů.
 2. Ptají se jen hráči. Kat vězeňkyni u toho pouze mučí.
-3. Vězeňkyně se „prořekne“ a obviní služku. Obě nosí znak covenu.
+3. Vězeňkyně se „prořekne“ a obviní služku. Obě nosí lunici, znak covenu.
 4. **Návrh:** když se hráči zeptají na muže z laboratoře nebo na dívku, změní tón a řekne pravdu. Odměna je tedy za dobrou otázku, ne za další bolest.
 5. K nalezení je účet za tři těla, záznam výslechu a výpověď vězeňkyně.
 6. **Návrh:** kůstku dá hráčům kat jako „pozornost podniku“. Je na ní cedulka s číslem dodávky z účtu. V podkladech kůstka je, ale chybí, jak se k ní dostanou.
@@ -430,7 +432,7 @@ Hráči tu neplní žádný úkol. **Schváleno:** kdo se v jeho řečech ztrat�
 
 Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou venku, ve tmě a na laně.
 
-1. Kněz hráče připoutá k vodicímu lanu. Na dveřích ven je znak covenu.
+1. Kněz hráče připoutá k vodicímu lanu. Na dveřích ven je lunice, znak covenu.
 2. Prolezou po čtyřech zeleně nasvíceným tunelem se sítí, větvemi a rukama.
 3. Najdou seznam jmen a k nim panenky se stejnými symboly. Vzadu na nich jsou části zprávy.
 4. Zpráva zní: „Tam, kde kořeny objímají mrtvé.“ Ukazuje na starý hrob se zlomeným náhrobkem.
@@ -483,7 +485,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soud začíná.
 2. Hráči musí nakreslit znak zpod postele, tedy ochrannou vážku se sedmi konci, a na každý konec položit jeden ze sedmi artefaktů (rozhodnuto).
-3. **Schváleno, podle situace:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
+3. **Schváleno, podle situace:** služka odhrne rukáv a hráči uvidí vážku vedle lunice, znaku covenu.
 4. Než se hráči rozhodnou, soudce jim vždy položí svou otázku (schváleno, celé znění je v Replikách). Potom hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
 
 **Konce**

@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 22:34
+Stav k 30. 12. 2026, 22:44
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -81,11 +81,11 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesnič
 - **Mučírna sousedí s milenkou.** Dokud je skupina u milenky, kat i vězeňkyně jsou potichu.
 - **Vesničan po mučírně:** klec je hned naproti dveřím katovny, takže druhé setkání vyjde samo cestou ven.
 - **V tunelu, v lese a na zahradě je dohromady vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
-- **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
+- **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je lunice, znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
 - **Nápověda na konci chodby** neleží nikomu v cestě, společný je jen kousek chodby u schodů. Potkat se tam může jen druhá skupina, která jde z patra pro nápovědu, s první, která odchází od milenky. Průvodce v patře se proto nejdřív ozve a počká, dokud první skupina není v mučírně nebo nezůstává u milenky za zavřenými dveřmi.
 - **Nápověda potichu:** dveře do kuchyně i k milence jsou hned vedle. Herec proto podá kartičku s nápovědou a nahlas mluví co nejméně. Oboje dveře jsou zavřené a milence hraje gramofon.
 - **Vstup do sklepa pod schody:** dveře jsou zavřené, dokud do sklepa nejde skupina s průvodcem. Světlo na schodech do sklepa ovládá průvodce (rozhodnuto). Nízký strop nad schodištěm označte a obalte pěnou.
-- **Východ schovaný za závěsem:** chodbička je z předsíně vidět hned od začátku. Tmavý závěs za dveřmi katovny schová východ i znak covenu a kněz ho odhrne až po mučírně. Závěs jde snadno odsunout, nic za ním nestojí a dveře ven jsou odemčené, protože je to nejkratší cesta ven v nouzi.
+- **Východ schovaný za závěsem:** chodbička je z předsíně vidět hned od začátku. Tmavý závěs za dveřmi katovny schová východ i lunici, znak covenu, a kněz ho odhrne až po mučírně. Závěs jde snadno odsunout, nic za ním nestojí a dveře ven jsou odemčené, protože je to nejkratší cesta ven v nouzi.
 - **Čekání na zahradu:** když je první skupina ještě u soudu, druhá počká s knězem v chodbičce za závěsem.
 
 ## Nápovědy v přízemí
@@ -163,4 +163,4 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Kdo u soudu pustí řev strigy z reproduktoru u domu? Uslyší ho i druhá skupina, která čeká v domě.
 - [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
 - [ ] Kdo bude ve sklepě ovládat zvuk škrábání?
-- [ ] Proč vážka chrání? Rozhodnuto je, že vážka je osobní znak služky a ochranný znak pod postelí dcery, ne znak covenu. Návrh: služka chrání dceru vlastním znakem, a když služka zemře, ochrana padne. Michal to probere s kolegy.
+- [ ] Proč vážka chrání? Rozhodnuto je, že vážka je osobní znak služky a ochranný znak pod postelí dcery, znakem covenu je lunice. Návrh: služka chrání dceru vlastním znakem, a když služka zemře, ochrana padne. Michal to probere s kolegy.
