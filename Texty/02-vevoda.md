@@ -6,7 +6,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 ## Tahák na stůl
 
-Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. [N] je návrh, který Michal ještě neschválil. Verze k tisku na jednu stranu A4: [02-vevoda-tahak.pdf](02-vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
+Číslované body říkáš ty. Kurzívou je, co se děje mezi nimi. Verze k tisku na jednu stranu A4: [02-vevoda-tahak.pdf](02-vevoda-tahak.pdf). Měj ho pod jinými papíry nebo v deskách, protože hráči budou stůl prohledávat a tahák prozrazuje řešení.
 
 *Stojíš u okna zády ke dveřím. Hráči vejdou, chvíli je nech čekat a otoč se.*
 
@@ -16,9 +16,9 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **2. Žena:** Veselý dům, horečka. „Zemřela. Tak to stojí v knihách.“
 
-*Odmlka, uhneš pohledem. [N] Z chodby se ozve dívčí sten a ty ho okatě přeslechneš.*
+*Odmlka, uhneš pohledem.*
 
-**3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc.
+**3. Dcera:** Stůně, lékaři odjeli. Zůstal doktor, chodí k ní každou noc. Přeřekni se: „Když tu byl poprvé… Chci říct, když přijel.“
 
 *Podíváš se ke dveřím, směrem k pokoji dcery. Hlas ti ztvrdne.*
 
@@ -36,7 +36,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat.
 
-*Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Účet a dopis nech ležet navrchu.*
+*Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Přečtou slovo nahlas: „To slovo se v tomhle domě neříká.“ Účet a dopis nech ležet navrchu.*
 
 *Hráč se vrátí z chodby a podá ti prsten.*
 
@@ -57,7 +57,6 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 - Odsazený text říkáš nahlas. Nemusíš ho umět slovo od slova, drž hlavně pořadí a smysl.
 - *Kurzíva* je pokyn, co dělat.
 - **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
-- **[N]** stojí na návrhu, který Michal ještě neschválil. Každá taková věta je samostatně a dá se škrtnout, aniž by se zbytek rozpadl.
 
 ## Kdo jsi
 
@@ -92,11 +91,9 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 > Jednoho rána už tu nebyla. Zemřela. Tak to stojí v knihách.
 
-**[N]** *Z chodby od pokoje dcery se ozve tlumený dívčí sten. Okatě ho přeslechneš a mluvíš dál.*
-
 > A teď stůně moje dcera. Nejí, nespí a před svící si zakrývá oči. Lékaři odjeli jeden po druhém. Zůstal jen doktor, který se nebojí zkoušet věci, o nichž jiní nechtějí ani slyšet. Chodí k ní každou noc.
 
-> **[N]** Když tu byl poprvé… *Zarazíš se.* Chci říct, když přijel. Když přijel, dal mi naději.
+> Když tu byl poprvé… *Zarazíš se.* Chci říct, když přijel. Když přijel, dal mi naději.
 
 > A tu služku jsem u ní přistihl sám. V noci, potají, s nějakým odvarem v ruce. Dcera ji měla ráda. Já jí věřil. Proto jste tady, bratři. Suďte ji. Ale suďte rychle, moje dcera nemá mnoho času.
 
@@ -140,7 +137,7 @@ Vždy řekni jen jednu nápovědu a pak chvíli mlč.
 
 ### Když něco udělají
 
-*Hledají v komůrce a sáhnou do truhly s nechutným obsahem. Bouchni pěstí do stolu:* **[N]**
+*Hledají v komůrce a sáhnou do truhly s nechutným obsahem. Bouchni pěstí do stolu:*
 
 > To bylo její!
 
@@ -150,7 +147,7 @@ Vždy řekni jen jednu nápovědu a pak chvíli mlč.
 
 *Přečtou nahlas slovo STRIGA. Prudce zvedneš hlavu:*
 
-> **[N]** To slovo se v tomhle domě neříká.
+> To slovo se v tomhle domě neříká.
 
 *Najdou účet za doktorovy nákupy:*
 
@@ -211,7 +208,7 @@ Vyber si jednu větu a řekni ji spíš pro sebe.
 | Otázka | Odpověď |
 | --- | --- |
 | Na co zemřela vaše žena? | „Na horečku. Víc vám k tomu neřeknu.“ |
-| Kde je pohřbená? | **[N]** „Dole.“ *Pak změň téma. Bez návrhu řekni:* „Nechte mrtvé spát.“ |
+| Kde je pohřbená? | „Nechte mrtvé spát.“ *Pak změň téma.* |
 | Co je dceři? | „Kdybych to věděl, neposílal bych pro doktora.“ *Uhni pohledem, víš to.* |
 | Věříte tomu doktorovi? | „Nemám nikoho jiného. To není totéž, já vím.“ |
 | Kdo k dceři chodí? | „Doktor. Každou noc. Nikdo jiný k ní nesmí.“ |
