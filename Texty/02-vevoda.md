@@ -36,7 +36,7 @@ Zastávka 2, velký pokoj v patře. Text jde v pořadí, jak scéna běží, od 
 
 **7. Nápovědy:** Vždy jen jednu: zeptat se kolegy, co vidí / hledat stejné číslo / všimnout si velkých písmen / najít předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. Je tam někdo, kdo radí těm, kdo zabloudili.“
 
-*Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Přečtou slovo nahlas: „To slovo se v tomhle domě neříká.“ Účet a dopis nech ležet navrchu.*
+*Sleduj šatnu. Sáhnou do truhly: bouchni do stolu, „To bylo její!“ Najdou účet: „Neptal jsem se.“ Najdou dopis: „Její ruka.“ Přečtou slovo nahlas: „To slovo se v tomhle domě neříká.“ Účet a dopis nech ležet navrchu.*
 
 *Hráč se vrátí z chodby a podá ti prsten.*
 
@@ -103,7 +103,7 @@ Zlomený, zdvořilý muž, který celou dobu něco tají. Mluvíš pomalu a tiš
 
 > Mívala prsten. Dal jsem jí ho v den, kdy sem přišla. Kdybych ho mohl ještě jednou držet v ruce…
 >
-> Zamkl jsem ho na chodbě, v komodě za zástěnou. Sám před sebou. Já tam nedojdu, nohy mě k ní nenesou.
+> Zamkl jsem ho v komodě na chodbě. Sám před sebou. Já tam nedojdu, nohy mě k ní nenesou.
 
 *Vyber jednoho hráče a ukaž na něj.*
 
@@ -141,7 +141,7 @@ Tvoje věty hráče jen postrčí. Skutečnou nápovědu dává pro všechny mí
 
 ### Když něco udělají
 
-*Hledají v komůrce a sáhnou do truhly s nechutným obsahem. Bouchni pěstí do stolu:*
+*Hledají v šatně za příčkou a sáhnou do truhly s nechutným obsahem. Od stolu sleduj průchod do šatny. Jakmile hráč strčí ruku dovnitř, bouchni pěstí do stolu. Když na truhlu nevidíš, řiď se vrznutím víka a v duchu napočítej do tří:*
 
 > To bylo její!
 
@@ -236,7 +236,7 @@ Z komnaty neodcházíš ani mezi skupinami. V areálu jsou vždy dvě, takže p�
 
 - [ ] Svitek zpátky do bedny, bednu na místo.
 - [ ] Účet a dopis zpátky mezi papíry na stole.
-- [ ] Truhla v komůrce zavřená, svíce rozsvícené.
+- [ ] Truhla v šatně zavřená a naproti průchodu, stůl stojí tak, abys na ni viděl, svíce rozsvícené.
 - [ ] Na chodbě připraví průvodce: prsten v hlavolamu, hlavolam zamčený a v komodě, UV lampa na místě. Prsten si hráči odnášejí, takže každá skupina potřebuje svůj.
 
 **Bezpečnostní slovo:** scénář navrhuje, že slovo „SVĚTLO“ okamžitě zastaví hru. V tomhle textu proto schválně není a při improvizaci říkej raději „svíce“ nebo „lampa“.
