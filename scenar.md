@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:16
+Stav k 30. 12. 2026, 22:23
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -523,7 +523,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 | Rozhodnutí hráčů | Co se stane |
 | --- | --- |
 | Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
-| Spálí artefakt někoho nevinného | Vzplane kříž, ozve se smích. „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ |
+| Spálí artefakt někoho nevinného | (platí zatím) Chvíli je ticho a pak se od domu ozve řev strigy. Služka vykřikne: „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ Dav začne řvát, pohunci služku odtáhnou, vzplane kříž a dav ji upálí. Nakonec zazní ďábelský smích. |
 | Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
 
@@ -549,14 +549,15 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Cesta od kůlny k soudu je rovná, bez kamenů a kabelů a osvětlená. Hráči stojí alespoň dva metry stranou.
 - Když Anička dvakrát stiskne pohunkovi ruku, oba hned zastaví. Stop slovo platí i tady. Před hrou to jednou projděte pomalu a za světla.
 
-**Lynčující dav (rozhodnuto):** dav křičí před začátkem soudu a po jeho konci. Během soudu dav mlčí. **Návrh:** na konci dav začne křičet, až dozní nahrávka nebo až služka domluví, aby je nepřekřičel.
+**Lynčující dav (rozhodnuto):** dav křičí před začátkem soudu a po jeho konci. Během soudu dav mlčí. **Návrh:** na konci dav začne křičet, až dozní nahrávka nebo až služka domluví, aby je nepřekřičel. Když hráči spálí nevinného, dav začne řvát hned po výkřiku služky (platí zatím).
 
-**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy artefakt spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná.
+**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy artefakt spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná. Výjimkou je spálený nevinný: po chvíli ticha zazní nejdřív řev strigy z druhého reproduktoru u domu a smích až po upálení služky.
 
 | Nahrávka | Co zazní | Kdy mluví služka |
 | --- | --- | --- |
 | 12-odsouzena-sluzka (0:12) | Ďábelský ženský smích a po něm: „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ | Nemluví |
-| 12-spaleny-nevinny (0:07) | Jen ďábelský smích stařeny, stejný jako u odsouzené služky | Až smích dozní |
+| 12-rev-strigy (0:07) | Spálený nevinný, od domu: řev strigy, který přejde v úpění | Hned po řevu |
+| 12-spaleny-nevinny (0:07) | Spálený nevinný, po upálení: jen ďábelský smích stařeny, stejný jako u odsouzené služky | Nemluví |
 | 12-spalena-masle-nebo-panenka (0:17) | Smích stařeny, v 0:03 přejde v bolestivý skřek, od 0:07 děkuje alchymista | Nemluví |
 | Spálený alchymista, bez nahrávky | Nic, jen ticho | Hned, poděkuje naživo |
 

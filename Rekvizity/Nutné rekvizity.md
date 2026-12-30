@@ -209,7 +209,8 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Kovový koš nebo ohniště na pálení artefaktů
 - [ ] Hasicí přístroj a kbelík vody, na dosah hasiče, který u soudu hraje
 - [ ] Reproduktor k Michalovu telefonu, na zahradu, tedy na baterii
-- [ ] Nahrávky ze složky Zvuky stažené v telefonu: odsouzená služka, spálený nevinný a spálená mašle nebo panenka (dobrý konec je bez zvuku)
+- [ ] Druhý, hlasitý reproduktor u domu na řev strigy
+- [ ] Nahrávky ze složky Zvuky stažené v telefonu: odsouzená služka, spálený nevinný a spálená mašle nebo panenka, k tomu řev strigy pro reproduktor u domu (dobrý konec je bez zvuku)
 
 ## Kostýmy
 
