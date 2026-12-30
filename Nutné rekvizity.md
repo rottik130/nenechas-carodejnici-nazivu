@@ -56,11 +56,11 @@ Každá skupina potřebuje vlastní sadu.
 
 - [ ] Pracovní stůl, knihy a rozházené dokumenty
 - [ ] Svíčky na dálkové ovládání
-- [ ] Komoda do komory na chodbě v 1. patře **[N]** (podle podkladů stála za zástěnou, ta pak není potřeba)
+- [ ] Komoda do komory na chodbě v 1. patře
 - [ ] Zarážka do dveří komory, aby zůstaly pootevřené **[N]**
 - [ ] UV lampička
 - [ ] Vážka nakreslená UV fixem v komodě, v křídlech čtyři čísla
-- [ ] Bedna se svitkem, na svitku stejná čtyři čísla a velká písmena STRIGA
+- [ ] Bedna se svitkem do vévodovy šatny, na svitku stejná čtyři čísla a velká písmena STRIGA
 - [ ] Další svitky s jinými čísly, aby bylo z čeho vybírat **[N]**
 - [ ] Da Vinciho hlavolam s heslem STRIGA, uvnitř prsten
 - [ ] Truhla s nechutným obsahem (sliz, vlasy z paruky) a pojistkou víka, do šatny u průchodu **[N]**

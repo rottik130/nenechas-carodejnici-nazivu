@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 19:25
+Stav k 30. 12. 2026, 19:27
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -72,7 +72,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 **Co z plánku plyne, návrh**
 
 - **V patře je vždy jen jedna skupina.** Druhá tam přijde, až když je první u milenky, takže se na chodbě nepotkají. Patro musí být prázdné, než průvodce další skupinu pustí po schodech nahoru.
-- **Prsten v komoře:** komoda s vážkou a hlavolamem se přesune ze zástěny do komory. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
+- **Prsten v komoře:** rozhodnuto. Komoda s vážkou a hlavolamem stojí v komoře, ne za zástěnou. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
 - **Průvodce na chodbě:** když hráči odcházejí od dcery, stojí mezi jejími dveřmi a schody, aby nikdo vyděšený neběžel dolů.
 - **Sklad:** hráč z něj uteče vždy do laboratoře, nikdy ke schodům. Cesta od skladu přes laboratoř na chodbu proto musí zůstat volná a obě dveře odemčené, i kvůli Elišce.
 - **Tenká stěna:** pokoj dcery sousedí se skladem. Dokud jsou hráči u dcery, je přízrak potichu.
@@ -81,7 +81,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 **Jak využít šatny, návrh**
 
 - **Vévodova šatna** je komůrka z podkladů: harampádí a truhla. Truhla stojí hned u průchodu a vévoda má stůl natočený tak, aby na ni viděl. Jen tak pozná, kdy má bouchnout.
-- **Domluva přes zeď:** šatna sousedí s komorou, kde je hráč s vážkou. Když bude bedna se svitky v šatně, můžou si hráči čísla říkat přes stěnu. Předem vyzkoušejte, jestli je slyšet. Jinak si je řeknou pootevřenými dveřmi komory.
+- **Domluva přes zeď:** šatna sousedí s komorou, kde je hráč s vážkou. Bedna se svitkem je v šatně (rozhodnuto), takže si hráči můžou čísla říkat přes stěnu. Předem vyzkoušejte, jestli je slyšet. Jinak si je řeknou pootevřenými dveřmi komory.
 - **Šatna dcery** je její úkryt ve tmě. Hráči do ní nechodí a světlo tam nesvítí, takže nevidí, jak je hluboká.
 - **Dveře pokoje dcery** jsou hned vedle průchodu do šatny. Ela proto nikdy nestojí mezi hráči a dveřmi a zkolabuje směrem do šatny.
 
@@ -141,9 +141,9 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a jednoho hráče pošle na chodbu. Návrh podle plánku: komoda stojí v komoře, zástěna není potřeba.
-3. Hráč najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
-4. Hráč u vévody hledá bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
+2. Zasteskne se mu po prstenu a jednoho hráče pošle do komory na chodbě.
+3. Hráč v komoře najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
+4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
 5. Slovo otevře hlavolam v komodě a v něm je prsten.
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
