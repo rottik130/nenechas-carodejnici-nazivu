@@ -6,253 +6,265 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 ## Tahák
 
-Číslované body říkáš nebo hraješ ty. Kurzívou je, co se děje mezi nimi. **[N1]** až **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [03-dcera-tahak.pdf](03-dcera-tahak.pdf).
+Číslované body říká nebo hraje Ela. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [03-dcera-tahak.pdf](03-dcera-tahak.pdf).
 
-**Kam s ním:** pověs ho v šatně na vnitřní stranu příčky, do výšky očí. Hráči tam nechodí a ty tam za světla uskakuješ, takže se na něj podíváš. Z postele ho neuvidíš a ve tmě ho nepřečteš. Body 1 až 5 proto uměj zpaměti a zbytek si pamatuj jako pět slov:
+**Kam s tahákem:** Ela tahák pověsí v šatně na vnitřní stranu příčky, do výšky očí. Hráči do šatny nechodí a Ela tam za světla uskakuje, takže se na tahák podívá. Z postele Ela tahák neuvidí a ve tmě ho nepřečte. Body 1 až 5 proto Ela umí zpaměti a zbytek si pamatuje jako pět slov:
 
-**MLUVÍM. ŠEPTÁM. MIZÍM. BLÍŽÍM SE. PADÁM.**
+**ELA: MLUVÍ, ŠEPTÁ, MIZÍ, BLÍŽÍ SE, PADÁ.**
 
-*Ležíš v posteli zády ke dveřím, za kotník přivázaná k posteli. Hráči odemknou a vejdou. Chvíli se nehýbej.*
+*Ela leží v posteli zády ke dveřím, za kotník přivázaná k posteli. Hráči odemknou a vejdou. Ela se chvíli nehýbe.*
 
-**1. Příchod (MLUVÍM):** „Tatínku?“ Otoč se. „Vy nejste tatínek. A nejste ani on.“
+**1. Příchod (Ela mluví):** „Tatínku?“ Ela se otočí. „Vy nejste tatínek. A nejste ani ten, co chodí v noci.“
 
-*Hráči se představí a ptají se. Odpovídej krátce a slabě, zakrývej si oči.*
+*Hráči se představí a ptají se. Ela odpovídá krátce a slabě a zakrývá si oči.*
 
-**2. Nemoc:** „Mám hlad. Ale jídlo mi nechutná.“ Ukaž provaz: „To je prý pro moje dobro.“
+**2. Nemoc:** „Mám hlad. Ale jídlo mi nechutná.“ Ela ukáže na provaz: „Ten provaz je prý pro moje dobro.“
 
-*Hráči si prohlížejí stolek a ampulky. Uprostřed věty přestaň mluvit a zadívej se skrz ně.*
+*Hráči si prohlížejí stolek a ampulky. Ela uprostřed věty zmlkne a zadívá se skrz hráče.*
 
-**3. Trans (ŠEPTÁM):** „Ona byla hodná, chovala se ke mně mile… když přišel on, přinášel jen bolest.“ „V noci slyším zvuky ze sklepa… jako by mě volaly.“
+**3. Trans (Ela šeptá):** „Ona byla hodná, chovala se ke mně mile… když přišel on, přinášel jen bolest.“ „V noci slyším zvuky ze sklepa… jako by mě volaly.“
 
-*[N2] Třikrát přejedeš nehty po rámu postele. Pak zmlkneš. [N1] Zhasneš ovladačem v dlani.*
+*„Ona“ je služka, „on“ je alchymista. Ela ale hráčům neřekne, koho myslí. [N2] Ela třikrát přejede nehty po rámu postele a zmlkne. [N1] Ela zhasne ovladačem v dlani.*
 
-**4. Tma 1 a 2:** Nic neříkej. [N3] Ani se nehni.
+**4. Tma 1 a 2:** Ela nic neříká. [N3] Ela se ani nehne.
 
-*Pod postelí svítí znak. Je úplné ticho. Rozsvítíš, ležíš stejně jako předtím. Hráči čekají, co přijde.*
+*Pod postelí svítí znak. V pokoji je úplné ticho. Ela rozsvítí a leží stejně jako předtím. Hráči čekají, co přijde.*
 
-**5. Tma 3 (MIZÍM):** Potichu vstaň a přejdi podél příčky. [N4] Zůstaň stát v průchodu do šatny, zkroucená, a nahlas dýchej.
+**5. Tma 3 (Ela mizí):** Ela potichu vstane a přejde podél příčky. [N4] Ela zůstane stát v průchodu do šatny, zkroucená, a nahlas dýchá.
 
-*Rozsvítíš. Postel je prázdná a hráči tě hledají. Nech je najít tě a couvni do šatny.*
+*Ela rozsvítí. Postel je prázdná a hráči Elu hledají. Až hráči Elu najdou, Ela couvne do šatny.*
 
-**6. Postel:** Když je nenapadne ji odsunout: „Pode mnou něco je. Cítím to skrz matraci.“
+**6. Postel:** Když hráče nenapadne postel odsunout, Ela řekne: „Pod mou postelí něco je. Cítím to i skrz matraci.“
 
-*Dva hráči odsouvají postel. Celou dobu nech rozsvíceno a stůj v šatně. Pak začnou obkreslovat znak.*
+*Dva hráči odsouvají postel. Ela celou dobu nechá rozsvíceno a stojí v šatně. Hráči pak začnou obkreslovat znak.*
 
-**7. Další tmy (BLÍŽÍM SE):** Ve tmě o krok blíž, za světla uskoč do šatny. Nejblíž na metr. Jednou zašeptej: [N5] „Voníš jako naše kuchařka.“
+**7. Další tmy (Ela se blíží):** Ve tmě jde Ela o krok blíž k hráčům, za světla Ela uskočí do šatny. Ela má od hráčů vždy aspoň metr. Jednou Ela zašeptá: [N5] „Voníš jako naše kuchařka.“
 
-*Střídej asi půl minuty světla a nejvýš osm sekund tmy, dokud nemají znak hotový. Když nekreslí: „Vezměte si ho s sebou. Ať už není pode mnou.“*
+*Ela střídá asi půl minuty světla a nejvýš osm sekund tmy, dokud hráči nemají znak hotový. Když hráči nekreslí, Ela řekne: „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“*
 
-**8. Poslední tma (PADÁM):** [N6] Trhni nohou, provaz povolí. Rozsvítíš a stojíš metr od nich. „Pomozte mi.“
+**8. Poslední tma (Ela padá):** [N6] Ela trhne nohou a provaz povolí. Ela rozsvítí a stojí metr od hráčů. „Pomozte mi.“
 
-*Klekneš a sesuneš se na bok směrem do šatny. Od teď zůstane rozsvíceno. Možná vejde kněz a začne se modlit za tvou smrt.*
+*Ela klekne a sesune se na bok směrem do šatny. Od teď Ela nechá rozsvíceno. Možná vejde kněz a začne se modlit za smrt dcery.*
 
-**9. Ampulka:** Slabě: „Na stolku nechal seznam. Poslední věc si ještě neodnesl.“ Ke knězi: „Slyším, za co se modlíte.“
+**9. Ampulka:** Ela slabě řekne hráčům: „Ten, co chodí v noci, nechal na stolku seznam. Poslední věc ze seznamu tu pořád leží.“ Knězi Ela řekne: „Otče, já slyším, za co se modlíte.“
 
-*Hráči si vezmou ampulku s krví a obkreslený znak. Jdou ke dveřím.*
+*Hráči si vezmou ampulku s krví a obkreslený znak. Hráči jdou ke dveřím.*
 
-**10. Poslední slova:** „Nedávejte mu všechnu.“
+**10. Poslední slova:** „Nedávejte všechnu moji krev tomu, kdo ji chce.“
 
-*Zůstaneš ležet, dokud se nezavřou dveře. Pak připrav pokoj pro další skupinu.*
+*Ela zůstane ležet, dokud hráči nezavřou dveře. Pak Ela připraví pokoj pro další skupinu.*
 
-**Kdykoli zazní „SVĚTLO“:** rozsviť, přestaň hrát a zůstaň stát.
+**Kdykoli hráč nebo herec řekne „SVĚTLO“:** Ela rozsvítí, přestane hrát a zůstane stát.
 
 ## Jak číst
 
-- Odsazený text říkáš nahlas. Nemusíš ho umět slovo od slova, drž hlavně pořadí a smysl.
-- *Kurzíva* je pokyn, co dělat.
+- Odsazený text říká Ela nahlas. Ela ho nemusí umět slovo od slova, důležité je hlavně pořadí a smysl.
+- *Kurzíva* je pokyn, co kdo dělá.
 - **(podklady)** je věta z původních podkladů. Ostatní repliky jsou nové.
-- **[N]** s číslem je návrh, který Michal ještě neschválil. Přehled je na konci.
+- **[N]** s číslem je návrh, který Michal ještě neschválil. Přehled návrhů je na konci.
 
-## Kdo jsi
+## Koho Ela hraje
 
-Nemocná dívka, která ví, že se s ní něco děje, a nikdo jí neřekne co. Hráči se tě mají bát, a přitom odejít s pocitem, že jsi oběť.
+Ela hraje nemocnou dívku, která ví, že se s ní něco děje, a nikdo jí neřekne co. Hráči se mají dcery bát, a přitom odejít s pocitem, že dcera je oběť.
 
-- **Dokud vnímáš:** mluvíš slabě, zdvořile a hráčům vykáš.
-- **V transu:** mluvíš šeptem a bez výrazu, díváš se skrz hráče a tykáš jim. Díky tomu poznají, že už to nejsi ty.
-- **Co víš:** každou noc za tebou chodí on, dává ti pít něco hořkého a bere ti krev. Ona ti nosila odvar z bylin a držela tě za ruku.
-- **Co nevíš:** že se měníš ve strigu a že tvá matka žije ve sklepě. Jen tě odtamtud něco volá.
+- **Dokud dcera vnímá:** Ela mluví slabě a zdvořile a hráčům vyká.
+- **Když je dcera v transu:** Ela mluví šeptem a bez výrazu, dívá se skrz hráče a tyká jim. Hráči díky tomu poznají, že už to není ona.
+- **Co dcera ví:** alchymista za ní chodí každou noc, dává jí pít něco hořkého a bere jí krev. Služka nosila dceři odvar z bylin a držela dceru za ruku.
+- **Co dcera neví:** že se mění ve strigu a že její matka žije ve sklepě. Dcera jen cítí, že ji ze sklepa něco volá.
+
+**Kdo je kdo v replikách**
+
+| Ela řekne | Ela tím myslí |
+| --- | --- |
+| „on“, „ten, co chodí v noci“ | alchymistu, kterému na zámku říkají doktor |
+| „ona“, „ta, co mi nosila teplé pití“ | služku obviněnou z čarodějnictví |
+| „tatínek“ | vévodu |
+
+Hráčům Ela jména neprozradí. Hráči si alchymistu mají spojit se znakem na ampulce a na záznamu.
 
 ## 1. Příchod
 
-*Ležíš na boku zády ke dveřím, přikrytá, provaz je vidět. Hráči odemknou slovem a vejdou. Počkej, až budou všichni uvnitř.*
+*Ela leží na boku zády ke dveřím, přikrytá, provaz je vidět. Hráči odemknou slovem ze svitku a vejdou. Ela počká, až budou všichni hráči uvnitř.*
 
 > Tatínku?
 
-*Pomalu se otoč a zakryj si oči před lampou.*
+*Ela se pomalu otočí a zakryje si oči před lampou.*
 
-> Vy nejste tatínek. A nejste ani on.
+> Vy nejste tatínek. A nejste ani ten, co chodí v noci.
 
-*Nech hráče říct, kdo jsou.*
+*Ela nechá hráče říct, kdo jsou.*
 
 > Odpusťte, že nevstanu. Nedojdu daleko.
 
-*Pohni nohou, ať je vidět provaz.*
+*Ela pohne nohou, aby hráči viděli provaz.*
 
-> To je prý pro moje dobro.
+> Ten provaz je prý pro moje dobro.
 
 > Mám hlad. Pořád mám hlad. Ale jídlo mi nechutná.
 
-*Odpověz na jednu nebo dvě otázky, odpovědi máš v tabulce níže. Pak uprostřed věty zmlkni.*
+*Ela hráčům odpoví na jednu nebo dvě otázky, odpovědi jsou v tabulce níže. Pak Ela uprostřed věty zmlkne.*
 
 ## 2. Trans
 
-*Zadívej se skrz hráče, někam za ně. Hlavu nech pomalu klesnout na stranu. Šeptej tak potichu, aby museli přijít blíž.*
+*Ela se zadívá skrz hráče, někam za ně. Ela nechá hlavu pomalu klesnout na stranu a šeptá tak potichu, aby hráči museli přijít blíž.*
 
 > Ona byla hodná, chovala se ke mně mile… když přišel on, přinášel jen bolest. **(podklady)**
 
+*Slovem „ona“ myslí Ela služku, slovem „on“ alchymistu. Věta má zůstat tajemná, proto Ela hráčům neřekne, o kom mluví.*
+
 > V noci slyším zvuky ze sklepa… jako by mě volaly. **(podklady)**
 
-*Můžeš věty opakovat a přeházet, dokud všichni neztichnou.*
+*Zvuky dělá matka dcery, která je ve sklepě zavřená. Dcera to neví. Ela může obě věty opakovat a přeházet, dokud všichni hráči neztichnou.*
 
-*[N2] Třikrát pomalu přejeď nehty po rámu postele. Stejný zvuk hráči později uslyší v kuchyni zpod podlahy a ve sklepě.*
+*[N2] Ela třikrát pomalu přejede nehty po rámu postele. Stejný zvuk hráči později uslyší v kuchyni zpod podlahy a ve sklepě.*
 
 ## 3. Zhasnutí
 
-*[N1] Světlo ovládáš sama ovladačem v dlani, takže se nemusíš s nikým sladit. Když ho bude mít v ruce někdo jiný, musí být v pokoji a znát stejné pořadí.*
+*[N1] Ela ovládá světlo sama ovladačem v dlani, takže se nemusí s nikým sladit. Když bude mít ovladač někdo jiný, musí být v pokoji a znát stejné pořadí.*
 
-| Zhasnutí | Co děláš | Co hráči uvidí po rozsvícení |
+| Zhasnutí | Co dělá Ela | Co hráči uvidí po rozsvícení |
 | --- | --- | --- |
-| 1. | Vůbec nic. **[N3]** | Ležíš stejně. Pod postelí svítil znak. |
-| 2. | Zase nic. **[N3]** | Ležíš stejně. |
-| 3. | Vstaneš a přejdeš podél příčky do průchodu do šatny. **[N4]** | Postel je prázdná. Provaz vede za příčku a odtamtud je slyšet dech. |
+| 1. | Ela se vůbec nehne. **[N3]** | Ela leží stejně. Za tmy pod postelí svítil znak. |
+| 2. | Ela se zase nehne. **[N3]** | Ela leží stejně. |
+| 3. | Ela vstane a přejde podél příčky do průchodu do šatny. **[N4]** | Postel je prázdná. Provaz vede za příčku a hráči odtamtud slyší dech. |
 
-*Ve tmě v duchu počítej, nejdéle do osmi. Mezi zhasnutími nech aspoň pět sekund světlo, nikdy neblikej rychle za sebou.*
+*Ela ve tmě v duchu počítá, nejdéle do osmi. Mezi zhasnutími nechá Ela aspoň pět sekund světlo a nikdy nebliká rychle za sebou.*
 
-*Až tě najdou, stůj zkrouceně: rameno u ucha, hlava na stranu, zápěstí ohnuté dovnitř, špičky k sobě. Vydrž pár vteřin a couvni do šatny. Zkruť se jen tak, aby tě to nebolelo.*
+*Až hráči Elu najdou, Ela stojí zkrouceně: rameno u ucha, hlava na stranu, zápěstí ohnuté dovnitř, špičky k sobě. Ela tak vydrží pár vteřin a couvne do šatny. Ela se zkroutí jen tak, aby ji to nebolelo.*
 
-*Když [N4] nebude platit, stoupni si ve tmě k nohám postele na stranu u příčky. Zbytek scény je stejný.*
+*Když [N4] nebude platit, Ela si ve tmě stoupne k nohám postele na stranu u příčky. Zbytek scény je stejný.*
 
 ## 4. Postel a znak
 
-*Hráči mají odsunout postel a obkreslit znak z podlahy. Dokud se postel hýbe, nech rozsvíceno a stůj v šatně.*
+*Hráči mají odsunout postel a obkreslit znak z podlahy. Dokud hráči hýbou postelí, Ela nechá rozsvíceno a stojí v šatně.*
 
-*Když začnou kreslit, střídej asi půl minuty světla a nejvýš osm sekund tmy:*
+*Když hráči začnou kreslit, Ela střídá asi půl minuty světla a nejvýš osm sekund tmy:*
 
-- *Ve tmě se o krok přiblížíš. Znak na podlaze svítí, takže proti němu vidíš obrysy hráčů. Nikdy nejdi blíž než na metr.*
-- *Hned po rozsvícení zasyčíš, zakryješ si oči a uskočíš zpátky do šatny.*
+- *Ve tmě se Ela o krok přiblíží k hráčům. Znak na podlaze svítí, takže Ela proti němu vidí obrysy hráčů. Ela má od hráčů vždy aspoň metr.*
+- *Hned po rozsvícení Ela zasyčí, zakryje si oči a uskočí zpátky do šatny.*
 
-*Jednou, když jsi nejblíž, zašeptej [N5]:*
+*Jednou, když je Ela hráčům nejblíž, Ela zašeptá [N5]:*
 
 > Voníš jako naše kuchařka.
 
-### Když si nevědí rady
+### Když si hráči nevědí rady
 
-Vždy řekni jen jednu větu a pak chvíli mlč. Skutečnou nápovědu dává pro všechny místnosti herec v přízemí.
+Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dává pro všechny místnosti herec v přízemí.
 
-| Kde vázne hra | Co řekneš |
+| Kde hráči váznou | Co řekne Ela |
 | --- | --- |
-| Nenapadne je odsunout postel | „Pode mnou něco je. Cítím to skrz matraci.“ |
-| Odsunuli postel, ale nekreslí | „Vezměte si ho s sebou. Ať už není pode mnou.“ |
-| Nevědí, co si mají odnést | „Na stolku nechal seznam. Poslední věc si ještě neodnesl.“ |
+| Hráče nenapadne odsunout postel | „Pod mou postelí něco je. Cítím to i skrz matraci.“ |
+| Hráči odsunuli postel, ale nekreslí | „Ten znak si vezměte s sebou. Ať už ten znak není pode mnou.“ |
+| Hráči nevědí, co si mají odnést | „Ten, co chodí v noci, nechal na stolku seznam. Poslední věc ze seznamu tu pořád leží.“ |
 
-*Když ani to nepomůže, pošli je dolů. Nech rozsvíceno a počkej v šatně, než se vrátí:*
+*Když hráčům nepomůže ani to, Ela pošle hráče dolů. Hráče odvede průvodce. Ela nechá rozsvíceno a počká v šatně, než se hráči vrátí:*
 
-> Dole je někdo, kdo radí těm, kdo zabloudili. Běžte. Já neuteču.
+> Dole v přízemí je někdo, kdo radí těm, kdo zabloudili. Běžte tam. Já neuteču.
 
-### Když něco udělají
+### Když hráči něco udělají
 
-*Chtějí tě rozvázat:*
+*Hráč chce Elu rozvázat. Ela řekne:*
 
-> Ne. Nesahejte na to. Nevím, co bych vám udělala.
+> Ne. Na ten provaz nesahejte. Já nevím, co bych vám udělala.
 
-*Provaz přesto povolí dřív: nevadí. Couvni do šatny, pokračuj ve scéně a v posledním zhasnutí už jen řekni „Pomozte mi.“*
+*Provaz přesto povolí dřív: nevadí. Ela couvne do šatny a pokračuje ve scéně. Po posledním zhasnutí Ela už jen řekne „Pomozte mi.“*
 
-*Míří za tebou do šatny. Zvedni ruku a zasyč:*
+*Hráč míří za Elou do šatny. Ela zvedne ruku a zasyčí:*
 
-> Tam ne. Tam je moje tma.
+> Do šatny ne. Tam je moje tma.
 
-*Někdo se opravdu bojí, pláče nebo utíká: rozsviť, couvni do šatny a mluv zase normálně a tiše. Další zhasnutí vynech a pokračuj částí 5.*
+*Hráč se opravdu bojí, pláče nebo utíká: Ela rozsvítí, couvne do šatny a mluví zase normálně a tiše. Další zhasnutí Ela vynechá a pokračuje částí 5 při rozsvíceném světle.*
 
 ## 5. Přetržený provaz
 
-*Začni, až mají hráči celý znak na papíře. Zhasni naposledy. [N6] Ve tmě prudce trhni nohou, suchý zip hlasitě povolí. Zůstaň stát metr od nich.*
+*Ela začne, až mají hráči celý znak na papíře. Ela naposledy zhasne. [N6] Ela ve tmě prudce trhne nohou a suchý zip hlasitě povolí. Ela zůstane stát metr od hráčů.*
 
-*Rozsviť. Neskákej na ně a nekřič. Všichni čekají útok, ty se jen podíváš na svůj kotník a potom na ně. Mluv zase svým hlasem a vykej:*
+*Ela rozsvítí. Ela na hráče neskočí a nekřičí. Hráči čekají útok, ale Ela se jen podívá na svůj kotník a potom na hráče. Ela mluví zase svým hlasem a hráčům vyká:*
 
 > Pomozte mi.
 
-*Klekni na obě kolena a sesuň se na bok na podložku, směrem do šatny. Už nezhasínej.*
+*Ela klekne na obě kolena a sesune se na bok na podložku, směrem do šatny. Ela už nezhasíná.*
 
-*Když [N6] nebude platit, provaz drží a jen řekneš „Pomozte mi.“*
+*Když [N6] nebude platit, provaz drží a Ela jen řekne „Pomozte mi.“*
 
 ## 6. Kněz a ampulka
 
-*Kněz chodí mezi místnostmi a někdy k tobě nestihne dojít. Když přijde, postaví se mezi tebe a hráče a modlí se za tvou smrt. Nech ho mluvit a pak tiše:*
+*Kněz chodí mezi místnostmi a někdy k dceři nestihne dojít. Když kněz přijde, postaví se mezi Elu a hráče a modlí se za smrt dcery. Ela nechá kněze mluvit a pak knězi tiše řekne:*
 
-> Slyším, za co se modlíte.
+> Otče, já slyším, za co se modlíte.
 
-*Obrať se na hráče:*
+*Ela se obrátí na hráče:*
 
-> On taky říká, že to bude brzy za mnou.
+> Tenhle kněz mi taky říká, že brzy bude po všem.
 
-*Když kněz nepřijde, obě věty vynech.*
+*Když kněz nepřijde, Ela obě věty vynechá.*
 
-*Hráči si mají vzít ampulku s krví podle seznamu na stolku. Jestli ji ještě nemají:*
+*Hráči si mají podle seznamu na stolku vzít ampulku s krví. Když hráči ampulku ještě nemají, Ela řekne:*
 
-> Na stolku nechal seznam. Poslední věc si ještě neodnesl.
+> Ten, co chodí v noci, nechal na stolku seznam. Poslední věc ze seznamu tu pořád leží.
 
 ## 7. Odchod
 
-*Nech je dojít ke dveřím. Nezvedej hlavu:*
+*Ela nechá hráče dojít ke dveřím. Ela nezvedne hlavu. Slovy „kdo ji chce“ myslí Ela alchymistu:*
 
-> Nedávejte mu všechnu.
+> Nedávejte všechnu moji krev tomu, kdo ji chce.
 
-*Zavři oči. Ležíš, dokud se nezavřou dveře. Na chodbě si hráče převezme průvodce.*
+*Ela zavře oči a leží, dokud hráči nezavřou dveře. Na chodbě si hráče převezme průvodce.*
 
-## Na co se můžou zeptat
+## Na co se hráči můžou zeptat
 
-| Otázka | Odpověď |
+| Hráč se zeptá | Ela odpoví |
 | --- | --- |
-| Co je vám? | „Nikdo mi to neřekne. Jen se přestali ptát, jestli mi je líp.“ |
-| Kdo je on? | *Podívej se ke dveřím.* „Chodí v noci. Slyším ho pískat.“ |
-| Co vám dává? | „Je to hořké. A ráno si nepamatuju noc.“ |
-| Kdo je ona? | „Držela mě za ruku. Pak ji tatínek odvedl.“ |
-| Je služka čarodějnice? | „Nosila mi teplé pití. Voněla mateřídouškou.“ |
-| Kde máte matku? | „Tatínek říká, že umřela. Nikdy mi neukázal kde.“ |
-| Co je ve sklepě? | „Tatínek říká, že víno.“ *Odmlka.* „Víno neškrábe.“ |
-| Proč jste přivázaná? | „Ráno jsem se probudila na schodech do sklepa. Od té doby.“ |
-| Co je to za znak? | „Já ho vidím, jen když zavřu oči.“ |
-| Co znamená striga? | „To slovo tatínek neříká. Jen se na mě tak dívá.“ |
-| Cokoli, co nevíš | *Zadívej se skrz ně.* „Slyšíte to taky?“ |
+| Co je vám? | „Nikdo mi neřekne, co mi je. Lékaři se jen přestali ptát, jestli je mi líp.“ |
+| Kdo je on? | *Ela se podívá ke dveřím.* „Ten, co chodí v noci. Než ten člověk vejde, slyším jeho pískání.“ |
+| Co vám ten člověk dává? | „Hořké pití. A ráno si nepamatuju noc.“ |
+| Kdo je ona? | „Ta, co mi nosila teplé pití a držela mě za ruku. Pak tu ženu tatínek odvedl.“ |
+| Je služka čarodějnice? | „Služka mi nosila teplé pití. To pití vonělo mateřídouškou.“ |
+| Kde máte matku? | „Tatínek říká, že maminka umřela. Tatínek mi nikdy neukázal, kde maminka leží.“ |
+| Co je ve sklepě? | „Tatínek říká, že víno.“ *Ela se odmlčí.* „Víno neškrábe.“ |
+| Proč jste přivázaná? | „Ráno jsem se probudila na schodech do sklepa. Od té doby mě tatínek nechává přivázanou.“ |
+| Co je to za znak? | „Já ten znak vidím, jen když zavřu oči.“ |
+| Co znamená striga? | „To slovo tatínek neříká. Tatínek se na mě jen tak dívá.“ |
+| Cokoli, co Ela neví | *Ela se zadívá skrz hráče.* „Slyšíte ty zvuky taky?“ |
 
-## Co nesmíš prozradit
+## Co Ela nesmí prozradit
 
-- Že se měníš ve strigu. Hráčům to má dojít samo.
-- Že je ve sklepě tvoje matka.
-- Že „on“ je doktor. Říkej jen „on“, spojit si to mají se znakem na ampulce a záznamu.
-- Slovo „světlo“ ve scéně neříkej, je to stop slovo. Říkej „svíce“ nebo „lampa“.
+- Že se dcera mění ve strigu. Hráčům to má dojít samo.
+- Že je ve sklepě matka dcery.
+- Že „on“ a „ten, co chodí v noci“ je alchymista. Slova „doktor“ a „alchymista“ Ela neříká.
+- Slovo „světlo“ Ela ve scéně neříká, je to stop slovo. Ela říká „svíce“ nebo „lampa“.
 
 ## Bezpečí
 
-- **Provaz** drží na suchý zip a povolí tahem. Než přijdou hráči, jednou ho zkus. Leží podél příčky, kam hráči nechodí.
-- **Ve tmě** nohy sunuj po zemi a nezvedej je, ať nezakopneš o provaz a nešlápneš někomu na ruku. Hráči u znaku klečí.
-- **Dveře** jsou hned vedle průchodu do šatny. Nikdy nestůj mezi hráči a dveřmi.
-- **Hráčů se nedotýkej** a měj od nich aspoň metr.
-- **Postel** se hýbe jen za světla a ty u ní nestojíš.
-- **Baterku** měj v šatně hned u průchodu, kdyby lampa nebo ovladač selhaly.
-- **„SVĚTLO“** končí scénu hned, ať to řekne kdokoli, i ty.
+- **Provaz** drží na suchý zip a povolí tahem. Ela ho jednou vyzkouší, než hráči přijdou. Provaz leží podél příčky, kam hráči nechodí.
+- **Ve tmě** Ela sune nohy po zemi a nezvedá je, aby nezakopla o provaz a nešlápla hráči na ruku. Hráči u znaku klečí.
+- **Dveře** jsou hned vedle průchodu do šatny. Ela nikdy nestojí mezi hráči a dveřmi.
+- **Odstup:** Ela se hráčů nedotýká a má od nich aspoň metr.
+- **Postel** hráči odsouvají jen za světla a Ela u ní přitom nestojí.
+- **Baterku** má Ela v šatně hned u průchodu, kdyby lampa nebo ovladač selhaly.
+- **„SVĚTLO“** končí scénu hned, ať to řekne hráč, průvodce, kněz, nebo Ela.
 
-**Vyzkoušejte předem s postelí na místě:** jestli provaz stačí i po odsunutí postele, jestli odsunutá postel nezavazí u dveří a jestli je za tmy z průchodu vidět na znak.
+**Ela s průvodcem předem vyzkouší s postelí na místě:** jestli provaz stačí i po odsunutí postele, jestli odsunutá postel nezavazí u dveří a jestli Ela za tmy z průchodu vidí na znak.
 
 ## Mezi skupinami
 
-Z pokoje neodcházíš ani mezi skupinami. V areálu jsou vždy dvě, takže připrav všechno hned, jak první odejde.
+Ela z pokoje neodchází ani mezi skupinami. V areálu jsou vždy dvě skupiny, takže Ela připraví všechno hned, jak první skupina odejde.
 
-- [ ] Postel zpátky nad znak, znak není zpod ní vidět.
-- [ ] Pokud znak svítí jen po nasvícení, dlouze ho nasviť, než přes něj postel vrátíš. Pod postelí se sám nenabije.
-- [ ] Suchý zip na provaze zapnutý, provaz podél příčky.
-- [ ] Na stolku seznam přísad, záznam se znakem, nová ampulka s krví, čistý papír a tužka.
-- [ ] Ovladač v ruce a vyzkoušený, baterka v šatně, podložka u průchodu.
-- [ ] Dveře zavřené a zámek rozházený. Zvenku to udělá průvodce.
-- [ ] Napít se a protáhnout. Lehnout si, až když průvodce ohlásí, že další skupina je u vévody.
+- [ ] Ela dlouze nasvítí znak, pokud znak svítí jen po nasvícení. Pod postelí se znak sám nenabije.
+- [ ] Ela s průvodcem vrátí postel nad znak. Znak zpod postele není vidět.
+- [ ] Ela zapne suchý zip a položí provaz podél příčky.
+- [ ] Ela dá na stolek seznam přísad, záznam se znakem, novou ampulku s krví, čistý papír a tužku.
+- [ ] Ela vyzkouší ovladač a zkontroluje baterku v šatně a podložku u průchodu.
+- [ ] Průvodce zvenku zavře dveře a rozhází zámek.
+- [ ] Ela se napije a protáhne. Ela si lehne, až když průvodce ohlásí, že další skupina je u vévody.
 
 ## Neschválené návrhy
 
-| Značka | Návrh | Když neplatí |
+| Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Světlo ovládáš sama ovladačem v dlani | Ovládá ho někdo, kdo je v pokoji |
-| [N2] | Škrábeš nehty o postel | Vynech |
-| [N3] | První dvě zhasnutí se nic nestane | Přemísti se hned při prvním |
-| [N4] | Při třetím zmizíš z postele do průchodu do šatny | Stojíš u nohou postele |
-| [N5] | „Voníš jako naše kuchařka.“ | Vynech |
-| [N6] | Provaz při posledním zhasnutí povolí | Provaz drží, řekneš jen „Pomozte mi.“ |
+| [N1] | Ela ovládá světlo sama ovladačem v dlani | Světlo ovládá někdo jiný, kdo je v pokoji |
+| [N2] | Ela škrábe nehty o postel | Ela škrábání vynechá |
+| [N3] | Při prvních dvou zhasnutích se Ela nehne | Ela se přemístí hned při prvním zhasnutí |
+| [N4] | Při třetím zhasnutí Ela zmizí z postele do průchodu do šatny | Ela stojí u nohou postele |
+| [N5] | Ela zašeptá „Voníš jako naše kuchařka.“ | Ela větu vynechá |
+| [N6] | Provaz při posledním zhasnutí povolí | Provaz drží, Ela řekne jen „Pomozte mi.“ |
