@@ -8,21 +8,21 @@ Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dv
 
 ### Desky
 
-> **O proměně**
+> **O vítězství nad smrtí**
 >
-> Zápisky z pozorování
+> Zápisky největšího lékaře své doby
 >
-> *Kdo čteš a nejsi já, polož.*
+> *Kdo čteš a nejsi já, stejně neporozumíš.*
 
 ### Subjekt A
 
-> **Noc 1.** Subjekt A, žena. Slabá, v horečce. Slíbil jsem jí uzdravení. Vypila všechno.
+> **Noc 1.** Lékaři se modlí, já počítám. Naleznu lék na smrt a králové mi za něj zaplatí zlatem. Subjekt A, žena. Slabá, v horečce. Vhodná.
 >
-> **Noc 6.** Pláče, že po mém léku ztrácí vlastní vůli. Pít odmítá. Dávku dostává i tak, každou noc z mé ruky.
+> **Noc 6.** Pláče, že po mém léku ztrácí vlastní vůli. Vůli k objevu nepotřebuji, stačí tělo. Dávku dostává každou noc z mé ruky.
 >
-> **Noc 13.** Nehty tmavnou a tvrdnou. Plamen svíčky ji bolí. Kámen na mém stole se poprvé rozsvítil. Od této noci ho nosím u sebe.
+> **Noc 13.** Horečka zmizela. Nehty tmavnou a tvrdnou, plamen svíčky ji bolí. Drobnost. Kámen na mém stole se poprvé rozsvítil. Nosím ho u sebe jako důkaz svého génia.
 >
-> **Noc 20.** V komnatě je krev. Není její. Pokoj po služebné je teď volný, bude z něj dobrý sklad.
+> **Noc 20.** Služebná je mrtvá. Škoda koberce. Její pokoj bude dobrý sklad.
 >
 > **Noc 21.** Subjekt A – žena. Výsledek uspokojivý. Přeměna dokončena. Subjekt již není schopen lidské řeči.
 >
@@ -30,27 +30,31 @@ Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dv
 
 ### Subjekt B
 
-> **Noc 1.** Zavolali mě sem znovu. Začaly to ony, ale dokončit to umím jen já.
+> **Noc 1.** Zavolali mě sem znovu. Ovšem, koho jiného? Začaly to ony, ale dokončit to umím jen já.
 >
-> **Noc 4.** Poslední tělo od kata bylo k ničemu. Napsat mu. Potřebuji čerstvější.
+> **Noc 4.** Kat dodal špatné tělo. Kolik jich ještě bude třeba? Tolik, kolik bude třeba. Na jména se neptám.
 >
 > **Noc 9.** Subjekt B – dcera. Proces probíhá. Je nutné zvýšit dávkování.
 >
-> **Noc 12.** Někdo mi kazí práci. Ráno je subjekt dál od cíle, než byl večer. Mezi mými vzorky krve stojí jeden cizí. Je na něm vážka.
+> **Noc 12.** Někdo mi kazí práci. Mezi mými vzorky krve stojí cizí a je na něm vážka. Hlupáci léčí jednoho člověka. Já vyléčím všechny.
 >
-> **Noc 14.** Sirup jsem vyzkoušel ve vsi na dítěti. Příliš silný. Peníze jsem si od rodičů nevzal.
+> **Noc 14.** Sirup vyzkoušen ve vsi na dítěti. Příliš silný. Jedno dítě za tisíce zachráněných, to je levné. Rodiče mi ještě děkovali.
 >
-> **Noc 17.** Vážku odvedli. Viní ji i z toho dítěte. Nemusel jsem říct ani slovo. Zůstala po ní černá kočka, bude se hodit.
+> **Noc 17.** Vážku odvedli. Viní ji i z toho dítěte. Mohl jsem promluvit, ale génius nepatří do vězení. Zůstala po ní černá kočka, bude se hodit.
 
 ### Poslední zápis
 
 > **Dnes.** Přijíždějí páni od církve. Výborně, potřebuji ruce navíc.
 >
-> Na dnešní dávku mi chybí krev subjektu B a jedna lahvička ze skladu. Přinesou mi obojí.
+> Na dnešní dávku mi chybí krev subjektu B a jedna lahvička ze skladu. Přinesou mi obojí. Řeknu jim, že je to lék. Jednou to bude pravda.
 >
-> Řeknu jim, že je to lék. Lidé rádi pomáhají, když se tomu řekne lék.
+> Jestli dívka zemře, najdu jinou. Až budu stát před králem, nikdo se nezeptá, kolik jich bylo.
 >
-> **Ještě tři noci.**
+> **Ještě tři noci. Pak bude celý svět znát mé jméno.**
+
+## Jaký je alchymista
+
+Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby získal slávu a bohatství. Na lidech samotných mu nezáleží a účel u něj světí prostředky. Tentýž tón se hodí i pro hraní v laboratoři.
 
 ## Co mají hráči pochopit
 
@@ -77,10 +81,10 @@ Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dv
 | Kámen má alchymista od prvního pokusu | Noc 13 | Škrtnout poslední dvě věty. |
 | Striga mlčí jen před alchymistou | přípisek u noci 21 | Škrtnout přípisek. |
 | Alchymista přijel dvakrát | Noc 1 (B), „znovu“ | Začít větou „Začaly to ony, …“ |
-| Dítě zabil sirup | noci 14 a 17 | Škrtnout noc 14 a v noci 17 větu o dítěti. |
+| Dítě zabil sirup | noci 14 a 17 | Škrtnout noc 14 a v noci 17 větu „Viní ji i z toho dítěte.“ |
 | Pitvaná kočka patřila služce | konec noci 17 | Škrtnout poslední větu. |
 
-**Úplně nové:** poslední zápis. Dělá z hráčů nevědomé pomocníky a z „ještě tři noci“ důvod spěchat.
+**Úplně nové:** lék na smrt jako alchymistův cíl a poslední zápis. Ten dělá z hráčů nevědomé pomocníky a z „ještě tři noci“ důvod spěchat.
 
 ## Jak ho použít
 
