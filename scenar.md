@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:04
+Stav k 30. 12. 2026, 22:05
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -514,10 +514,9 @@ Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysíl
 Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
 
 1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soud začíná.
-2. Hráči nakreslí znak zpod postele a do cípů položí sedm artefaktů.
-3. **Návrh:** u každého artefaktu řeknou jednou větou, komu patří a co dokazuje. Soudce jejich tvrzení zpochybňuje.
-4. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
-5. Hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
+2. Hráči musí nakreslit znak zpod postele, který má sedm cípů, a do každého cípu položit jeden ze sedmi artefaktů (rozhodnuto).
+3. **Návrh:** služka odhrne rukáv a hráči uvidí vážku vedle znaku covenu.
+4. Hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
 
 **Konce**
 

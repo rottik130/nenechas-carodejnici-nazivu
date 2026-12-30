@@ -82,7 +82,7 @@ Každá skupina potřebuje vlastní sadu.
 
 - [ ] Zámek na dveře s heslem STRIGA (šest písmen, před koupí ověřit, že na něm slovo jde nastavit)
 - [ ] Postel s filcem pod nohama
-- [ ] Svíticí znak pod postel
+- [ ] Svíticí znak se sedmi cípy pod postel, stejný hráči kreslí u soudu
 - [ ] Žárovka nebo zásuvka na dálkové ovládání
 - [ ] Malý ovladač k žárovce, který se Ele vejde do dlaně
 - [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny
