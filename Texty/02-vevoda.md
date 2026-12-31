@@ -110,7 +110,7 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 
 > Vy máte klidné oči. Vy tam půjdete za mě. U dveří komory je knoflík. Dokud ten knoflík budete držet, lampa vám ukáže, co oko nevidí. Dobře se dívejte.
 
-*Knoflík rozsvítí UV lampu v komoře a zároveň světlo ve vévodově šatně (rozhodnuto). Při stisknutí knoflíku se navíc rozesměje panenka, která v komoře sedí (rozhodnuto). O světle v šatně ani o panence vévoda hráčům neřekne. Znění věty o knoflíku je návrh.*
+*Knoflík rozsvítí UV lampu v komoře a zároveň světlo ve vévodově šatně (rozhodnuto). Při každém stisknutí knoflíku se navíc rozesměje dětská panenka přivázaná k židli (rozhodnuto). O světle v šatně ani o panence vévoda hráčům neřekne. Znění věty o knoflíku je návrh.*
 
 *Vybraný hráč odejde do komory. Vévoda si hned zavolá ostatní hráče k sobě ke stolu. Hráči u stolu stojí čelem k průchodu do šatny a v šatně je zatím tma (rozhodnuto, že hráči musí rozsvícení vidět).*
 
