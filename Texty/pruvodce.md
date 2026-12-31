@@ -6,7 +6,7 @@ Pro oba průvodce, každý vede jednu skupinu od vchodu až po soud. V textu je 
 
 ## Tahák
 
-Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Průvodce má tahák v deskách a hráčům desky nepůjčuje. Značky **[N6]** až **[N8]** jsou návrhy, které Michal ještě neschválil. Jejich seznam je na konci.
+Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Průvodce má tahák v deskách a hráčům desky nepůjčuje. Značky **[N7]** a **[N8]** jsou návrhy, které Michal ještě neschválil. Jejich seznam je na konci.
 
 **Před každými dveřmi průvodce udělá čtyři věci:**
 
@@ -64,10 +64,10 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 **Průvodce s hráči, ještě před vchodem:**
 
 - [ ] Průvodce vysvětlí stop slovo „SVĚTLO“ a nechá každého hráče slovo zopakovat.
-- [ ] Průvodce upozorní, že ve hře je tma, lekačky, stísněný tunel a scéna s mrtvým dítětem. Kdo s něčím z toho má potíž, řekne to průvodci stranou.
-- [ ] Průvodce se zeptá na epilepsii, srdeční potíže, těhotenství, klaustrofobii, astma, strach z pavouků a alergie, hlavně na vejce a bylinky.
+- [ ] Průvodce hráčům řekne, co je čeká: tma, blikání, lekačky, stísněný tunel, pavouci, vejce, bylinky a scéna s mrtvým dítětem.
+- [ ] **Každý hráč potvrdí, že nemá zdravotní problémy, které by mu ve hře vadily (rozhodnuto).** Kdo to potvrdit nemůže nebo má nějaké omezení, řekne to průvodci stranou.
 - [ ] Průvodce se zeptá, komu nevadí tma, kdo by šel někam sám a koho se smí herec lehce dotknout na rameni.
-- [ ] Průvodce si odpovědi zapíše a potichu je předá hercům, kterých se týkají. Do společné konverzace průvodce nepíše zdravotní potíže se jménem, stačí „bez doteku“ nebo „mírnější verze“.
+- [ ] **Případná omezení průvodce napíše hercům přes Messenger (rozhodnuto).** Stačí napsat, co hráč nesmí, například „hráč v zelené bundě nepůjde do skladu“, „bez doteku“ nebo „mírnější verze u rodičů“.
 
 **Oba průvodci spolu:**
 
@@ -225,7 +225,7 @@ Průvodci si píšou volně, pevné znění zpráv není (rozhodnuto). Druhý pr
 **Skupina vchází do hry, když ji dovezou (rozhodnuto).** Na zprávu od druhého průvodce se u vchodu nečeká. Dál do domu ale skupina jde podle tabulky nahoře.
 
 - Když je předchozí skupina ještě v patře, v kuchyni nebo ve sklepě, nová skupina zůstane u Adél a Tondy, dokud předchozí skupina není u milenky za zavřenými dveřmi.
-- Když je průvodce nové skupiny ještě u soudu nebo roznáší artefakty, skupina na něj počká před vchodem. Bez průvodce a bez otázek na zdraví dovnitř nejde.
+- Když je průvodce nové skupiny ještě u soudu nebo roznáší artefakty, skupina na něj počká před vchodem. Bez průvodce a bez potvrzení o zdraví dovnitř nejde.
 - **Rozestup, odhad [N7]:** skupina dojde k milence asi za 95 minut a k tomu přechody. Nejméně se čeká, když skupiny přijíždějí zhruba po 100 minutách.
 
 ## Kdo půjde sám
@@ -234,13 +234,13 @@ Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvo
 
 **Pravidlo (rozhodnuto):** do komory a do skladu nejde stejný hráč. Poznávacím znamením je prsten.
 
-1. **Komora na chodbě (zastávka 2):** hráče vybere vévoda, komu ukáže, je na něm. Průvodce Milanovi předem napíše jen to, koho vybrat nesmí, tedy hráče s klaustrofobií. Když vybraný hráč nechce, vévoda ukáže na jiného.
+1. **Komora na chodbě (zastávka 2):** hráče vybere vévoda, komu ukáže, je na něm. Když má některý hráč omezení, průvodce Milanovi předem napíše, koho nevybírat. Když vybraný hráč nechce, vévoda ukáže na jiného.
 2. **Prsten:** vévoda vrátí prsten hráči, který byl v komoře. Tenhle hráč nosí prsten na prstu nebo na šňůrce na zápěstí až k soudu a nikomu ho nepůjčuje.
 3. **Sklad s přízrakem (zastávka 5):** alchymista vybere hráče, který prsten nemá. **Průvodce před dveřmi laboratoře zkontroluje, že prsten má opravdu hráč z komory.** Když ho má někdo jiný, průvodce prsten vrátí hráči z komory.
 4. **Pojistka (rozhodnuto):** když hráči vejdou do laboratoře, průvodce zůstane chvíli ve dveřích a za zády hráčů nenápadně ukáže alchymistovi na hráče, který už byl někde sám. Platí to i tehdy, když prsten není vidět.
 5. **Před soudem** hráč prsten sundá, protože prsten je jeden ze sedmi artefaktů.
 
-**Do skladu nesmí [N6]** ani hráč s klaustrofobií, astmatem, srdečními potížemi nebo epilepsií, těhotná hráčka a nikdo, kdo váhá. Průvodce to Tanyny napíše předem a popíše hráče podle oblečení, bez zdravotního důvodu: „Ne ten v zelené bundě.“
+**Omezení:** když má některý hráč omezení, průvodce napíše Tanyny předem, koho do skladu neposílat. Do skladu nejde ani nikdo, kdo sám nechce.
 
 **Dotek:** průvodce napíše Elišce „dotek ano“ jen tehdy, když s dotekem souhlasili všichni hráči, kteří můžou do skladu jít. Jinak platí „bez doteku“.
 
@@ -267,7 +267,7 @@ Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvo
 
 **Gesta si průvodce a herec domluví sami (rozhodnuto).** Předem spolu vyzkoušejí, že na sebe vidí, hlavně ve sklepě, v lese a u dcery za tmy.
 
-**Nezkracuje se bezpečí.** Průvodce hráče nehoní po schodech ani v tunelu a nikdy nezkracuje otázky na zdraví. Tma u dcery trvá nejvýš osm sekund, i když se zpomaluje.
+**Nezkracuje se bezpečí.** Průvodce hráče nehoní po schodech ani v tunelu a nikdy nevynechá potvrzení o zdraví. Tma u dcery trvá nejvýš osm sekund, i když se zpomaluje.
 
 ### Po místnostech [N7]
 
@@ -333,11 +333,10 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 ## Návrhy, které čekají na schválení
 
-**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně. Hasič zajišťuje jen bezpečí osob a nic neřídí. Po soudu hráči odcházejí na parkoviště k odvozu.
+**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně. Hráči před vstupem potvrdí, že nemají zdravotní problémy, a případná omezení se posílají přes Messenger. Hasič zajišťuje jen bezpečí osob a nic neřídí. Po soudu hráči odcházejí na parkoviště k odvozu.
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N6] | Kdo do skladu nesmí a jak to průvodce hercům napíše. | Průvodce to hercům řekne jinak, zdravotní omezení ale platí vždy. |
 | [N7] | Minuty a způsoby zrychlení a zpomalení po místnostech. | Doplní se po první zkoušce. |
 | [N8] | V oběhu jsou dvě sady artefaktů a náhradní kusy. | Každá skupina má vlastní novou sadu. |
 
