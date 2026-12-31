@@ -38,7 +38,7 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 | 2. Vévoda | „Ta dívka je pořád moje dcera.“ | prsten, nosí ho hráč z komory |
 | 3. Dcera | „Nedávejte všechnu moji krev tomu, kdo ji chce.“ | ampulku, papír s vážkou |
 | 4. a 5. Alchymista | hráči řekli „žlutá“ a doktor je poslal do kuchyně | kámen, ampulku |
-| 6. Kuchyně | „Včera to dole zpívalo.“ | byliny, obrázek z vejce |
+| 6. Kuchyně | „Kdo jde do sklepa, ten si vždycky zpívá.“ | byliny, obrázek z vejce |
 | 7. Sklep | „Neříkejte doktorovi, že já mluvím.“ | víno |
 | 8. Milenka | „A komu to řeknete? Soudci?“ a další skupina je nahoře, pokud už je v domě | mašli |
 | 9. Mučírna | kat hodil do misky jazyk | kůstku |
@@ -126,7 +126,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Po dvou špatných vejcích průvodce odvede hráče k nápovědě a potom zpátky.
 
-> **ODCHOD:** Kuchařka dala hráčům byliny a kuchtičce uklouzlo: **„Včera to dole zpívalo.“** **[N]** Kuchařka ji okřikla.
+> **ODCHOD:** Kuchařka dala hráčům byliny a kuchtičce uklouzlo: **„Kdo jde do sklepa, ten si vždycky zpívá.“** Kuchařka ji okřikla.
 >
 > Hráči mají **byliny** a **obrázek z vejce**.
 
