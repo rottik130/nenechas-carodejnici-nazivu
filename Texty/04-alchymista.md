@@ -6,13 +6,13 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 ## Tahák
 
-Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N5]**, **[N9]** a **[N10]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
+Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N5]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
 
 **Kam s tahákem:** Tanyny má tahák v kožených deskách s nápisem „Receptura“. Alchymista desky nosí v ruce nebo desky opře o stojánek textem k sobě. Když chce hráč do desek nahlédnout, alchymista desky zaklapne: „Do mých receptur smí nahlížet jen dějiny.“
 
 *Dveře na chodbu jsou otevřené. Alchymista stojí u stolu nad kočkou a píská si ukolébavku. Hráči vejdou a alchymista přestane pískat.*
 
-**1. Příchod:** „Pojďte dál, jdete akorát! [N9] Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.“
+**1. Příchod:** „Pojďte dál, jdete akorát! Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.“
 
 *Hráči se představí. Alchymista hráče neposlouchá a ukazuje hráčům sklenice.*
 
@@ -93,7 +93,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Alchymista si píská ukolébavku při otevřených dveřích, takže hráči melodii slyší už z chodby. Je to stejná ukolébavka, jakou si u brány brouká Adél. Hráči vejdou. Alchymista přestane pískat uprostřed tónu.*
 
-> Pojďte dál, pojďte, jdete akorát! [N9] Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.
+> Pojďte dál, pojďte, jdete akorát! Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.
 
 *Hráči se představí. Alchymista mávne rukou.*
 
@@ -286,7 +286,7 @@ Odpovědi platí, dokud hráči nepřečtou deník. Podle nich se hráči mají 
 | Na co zemřela vévodkyně? | „Vévodkyně zemřela na horečku. Tak to stojí v knihách.“ *Alchymista hned změní téma:* „Kde máte ten nákres?“ |
 | Byl jste tu už dřív? | „Géniové přicházejí, když jsou potřeba. Někdy i dvakrát.“ |
 | Co si myslíte o služce? | „Služka vařila té dívce byliny. Byliny! Já jsem studoval a ta služka trhala trávu.“ |
-| Vy jste alchymista? | [N10] „Já jsem doktor. Alchymisté kámen teprve hledají.“ *Alchymista si poklepe na kapsu.* |
+| Vy jste alchymista? | „Já jsem doktor. Alchymisté kámen teprve hledají.“ *Alchymista si poklepe na kapsu.* |
 | Je služka čarodějnice? | „To posuďte vy. Já vím jen to, že mi služka kazila práci.“ |
 | Čí jsou ty kusy těl? | „Moje. Koupil jsem je.“ |
 | Odkud máte ta těla? | „Od dodavatele. Dodavatel je spolehlivý, ale zboží bývá pomačkané.“ |
@@ -341,5 +341,3 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 | [N3] | Alchymista hlasitě volá číslo nákresu a Eliška podle čísla pozná správnou lahvičku. | Eliška musí správnou lahvičku poznat jinak, třeba z popisu hráče u stolu. |
 | [N4] | Žlutá se objeví zatřepáním zkumavky, barvivo je ukryté ve víčku. | Alchymista slovo „žlutá“ jen řekne. |
 | [N5] | Deník leží pod podnosem spolu s dopisem a protokolem. Dopis pod podnosem Michal schválil, místo pro deník ještě není rozhodnuté. | Deník leží jinde a pod podnosem zůstane jen dopis a protokol. |
-| [N9] | Alchymista se hráčům představí: „Jsem zdejší doktor.“ | Alchymista větu vynechá. Že je doktor, vědí hráči od rodičů a od vévody. |
-| [N10] | Na otázku, jestli je alchymista, odpoví narážkou na kámen, který má v kapse. | Alchymista řekne jen: „Já jsem doktor.“ |
