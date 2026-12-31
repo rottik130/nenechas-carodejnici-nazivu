@@ -10,7 +10,7 @@ Sklep má dvě místnosti, kotelnu a sklad uhlí. Hráči jsou v kotelně, kde s
 
 ## Tahák
 
-U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]**, **[N5]** a **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [07-striga-tahak.pdf](07-striga-tahak.pdf).
+U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N5]**, **[N6]** a **[N7]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [07-striga-tahak.pdf](07-striga-tahak.pdf).
 
 **Kam s tahákem:** tahák leží ve skladu uhlí na židli pod dekou. Hráči do skladu uhlí nechodí, takže tahák nenajdou. Při hře si herečka pamatuje pět slov:
 
@@ -18,7 +18,7 @@ U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi čí
 
 *Striga je schovaná ve skladu uhlí. Průvodce rozsvítí schody a hráči sejdou do kotelny. Když poslední hráč stojí na rovné zemi, průvodce na schodech zhasne.*
 
-**1. Číhá:** Striga mlčí a ve skladu uhlí pomalu škrábe drápy po podlaze [N1].
+**1. Číhá:** Striga mlčí a ve skladu uhlí pomalu škrábe po podlaze [N7].
 
 *Hráči najdou bednu s vínem. Striga přestane škrábat a zůstane stát ve tmě skladu uhlí, dva kroky za průchodem. První hráč se dotkne zámečku.*
 
@@ -63,7 +63,7 @@ U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi čí
 - Odsazený text říká striga nahlas. Herečka nemusí text umět slovo od slova, důležité je pořadí a smysl.
 - *Kurzíva* popisuje, co kdo dělá.
 - **(podklady)** označuje větu z původních podkladů, **(scénář)** repliku navrženou ve scénáři.
-- **[N1]**, **[N5]** a **[N6]** jsou nové neschválené návrhy. O návrzích s ostatními čísly už Michal rozhodl. Seznam návrhů je na konci i s tím, co hrát místo nich.
+- **[N5]**, **[N6]** a **[N7]** jsou nové neschválené návrhy. O návrzích s ostatními čísly už Michal rozhodl. Seznam návrhů je na konci i s tím, co hrát místo nich.
 
 ## Kdo je striga
 
@@ -81,7 +81,7 @@ Striga je vévodkyně, o které vévoda všem řekl, že zemřela. Hráči se ma
 
 *Podprahová hudba hraje celou dobu, velmi hluboko a tiše. Striga je schovaná ve tmě ve skladu uhlí. Průvodce otevře dveře pod schody, rozsvítí schodiště a zůstane nahoře u otevřených dveří. Hráči sejdou do kotelny.*
 
-*Průvodce počká, až poslední hráč stojí na rovné zemi. Teprve potom průvodce na schodech zhasne. Striga mlčí a pomalu škrábe drápy po podlaze [N1], takže hráči slyší, že ve skladu uhlí něco je.*
+*Průvodce počká, až poslední hráč stojí na rovné zemi. Teprve potom průvodce na schodech zhasne. Striga mlčí a pomalu škrábe po podlaze, takže hráči slyší, že ve skladu uhlí něco je. Škrábání dělá striga sama naživo, žádný reproduktor není potřeba. Měkké drápy skoro nejsou slyšet, proto striga ve skladu uhlí škrábe starou vidličkou o cihlu a vidličku odloží, než vyjde ke hráčům [N7].*
 
 ## 2. Lekačka
 
@@ -206,7 +206,7 @@ Striga ze sklepa neodchází ani mezi skupinami. V areálu jsou vždy dvě skupi
 - [ ] Herečka zamkne bednu a dá si klíč do kapsy.
 - [ ] Herečka rozebere obrazec, spočítá kostičky a dá kostičky na hromádku.
 - [ ] Herečka vrátí na místo prkno a lékařský záznam.
-- [ ] Herečka zkontroluje drápy a baterku.
+- [ ] Herečka zkontroluje drápy, vidličku s cihlou a baterku.
 - [ ] Průvodce vyzkouší světlo na schodech.
 - [ ] Herečka se schová ve skladu uhlí, až průvodce shora ohlásí další skupinu.
 
@@ -214,11 +214,11 @@ Striga ze sklepa neodchází ani mezi skupinami. V areálu jsou vždy dvě skupi
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Striga škrábe naživo ze skladu uhlí, takže není potřeba reproduktor na škrábání. | Škrábání se ozývá z reproduktoru u bedny a striga ve skladu uhlí mlčí. Kdo zvuk pouští, se teprve rozhodne. |
 | [N5] | Odpovědi v tabulce otázek. | Striga na všechno odpoví „Tik ťak, tik ťak“ nebo si brouká. |
 | [N6] | Když je obrazec hotový dřív než hádanka, striga hádanku zopakuje ze skladu uhlí a po správné odpovědi vysune klíč z průchodu. | Striga se po dokončení obrazce jen stáhne do průchodu a do skladu uhlí se schová, až vydá klíč. |
+| [N7] | Ve skladu uhlí striga škrábe starou vidličkou o cihlu, protože bezpečné měkké drápy skoro nejsou slyšet. | Striga škrábe jen drápy. Herečka předem vyzkouší, jestli je škrábání slyšet až ke schodům. |
 
-**Rozhodnuto Michalem 30. a 31. 12. 2026:** světlo na schodech ovládá průvodce, bedna s vínem stojí v kotelně vedle průchodu do skladu uhlí, striga se schovává ve skladu uhlí a po dokončení obrazce se tam vrací, klíč striga vydá jen za hádanku a na přehlédnuté stopy striga neupozorňuje.
+**Rozhodnuto Michalem 30. a 31. 12. 2026:** světlo na schodech ovládá průvodce, bedna s vínem stojí v kotelně vedle průchodu do skladu uhlí, striga se schovává ve skladu uhlí a škrábe tam sama naživo, po dokončení obrazce se striga do skladu uhlí vrací, klíč striga vydá jen za hádanku a na přehlédnuté stopy striga neupozorňuje.
 
 Neschválené jsou i věty označené **(scénář)**, ve scénáři jsou vedené jako návrh. Tři z nich jsou tu upravené, aby bylo jasné, o kom striga mluví:
 
