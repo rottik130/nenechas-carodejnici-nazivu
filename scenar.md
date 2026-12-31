@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 11:12
+Stav k 31. 12. 2026, 11:38
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -122,7 +122,7 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
 5. Hráči odsunou postel a obkreslují vážku z podlahy. Za tmy se dcera blíží, za světla uskočí.
 6. **Schváleno:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
-7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Na stole je lékařský záznam se znakem alchymisty.
+7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Je na ní vážka, ne znak alchymisty (rozhodnuto). Na stole je lékařský záznam se znakem alchymisty.
 
 ### Instrukce pro herce
 

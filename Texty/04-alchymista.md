@@ -115,17 +115,11 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Připravuji lék pro tu ubohou dívku. Dnešní dávka musí být hotová do večera. Chybí mi krev té dívky. Nesete mi tu krev?
 
-*Hráči dají alchymistovi ampulku. Alchymista zvedne ampulku proti lampě a prohlédne si znak.*
-
-**Ampulka s malou vážkou:**
+*Hráči dají alchymistovi ampulku. Alchymista zvedne ampulku proti lampě a prohlédne si vážku, která je na ampulce.*
 
 > Tento vzorek jsem neodebíral já, ale tak co už, zkusíme to… ale tato krev se mi zdá nějaká zkažená. **(podklady)**
 
 > To víte, ona tam taky chodila. Hrála si na lékaře. Víte, o kom mluvím. Ta služka. **(podklady)**
-
-**Ampulka bez vážky:**
-
-> Můj znak, můj vzorek, moje práce. Krása. Ještě že se k té ampulce nedostala ta služka. Služka k té dívce taky chodila a hrála si na lékaře.
 
 *Alchymista kápne pár kapek do lektvaru a ampulku hned vrátí hráčům, aby ampulka v laboratoři nezůstala. Ampulku hráči potřebují u soudu.*
 

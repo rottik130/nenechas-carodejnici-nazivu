@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 11:12
+Stav k 31. 12. 2026, 11:38
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -15,7 +15,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 | Striga ve sklepě mluví, ale podle deníku „pravděpodobně není schopna lidské řeči“. | Striga mlčí jen před alchymistou. Jeho protokol přiznává, že si subjekt „zachoval vzpomínky“, takže se v deníku zkrátka spletl. Slovo „pravděpodobně“ (změna od Michala) ukazuje, že si nebyl jistý. | Připsat do deníku: „Mlčí. Nebo mlčí jen přede mnou?“ |
 | Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Schváleno: alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
 | Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Schváleno: soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
-| Alchymistův znak je na ampulce i na mašli, od něj samotného mají kámen. | Znak na cizí věci ukazuje, na co sáhl. Jeho vlastní věc je kámen. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
+| Alchymistův znak byl v podkladech na ampulce i na mašli, od něj samotného mají hráči kámen. | Rozhodnuto: na mašli znak nebude a na ampulce bude vážka. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
 | Není jasné, kdo zabil dítě z první scény. | Schváleno: sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
 
 ## Pravidla pro všechny scény
@@ -133,10 +133,10 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 | Artefakt | Od koho | Co dokazuje |
 | --- | --- | --- |
 | Prsten | vévoda | Zatajil, že jeho žena žije. |
-| Lahvička s krví | dcera | Je oběť, někdo jí krev odebírá. |
+| Lahvička s krví | dcera | Je oběť, někdo jí krev odebírá. Na lahvičce je vážka, takže stopa vede ke služce, ale neříká, co s krví dělala. |
 | Svítící kámen | alchymista | Patří pravému viníkovi. |
 | Svazek bylin | kuchařka | Někdo proměnu zpomaluje. |
-| Mašle | milenka | Coven s alchymistou spolupracoval. |
+| Mašle | milenka | Je na ní zaschlá krev. Milenka patří ke covenu. |
 | Kůstka | kat | Dodával alchymistovi těla. |
 | Panenka z větviček | les | Coven kletbu začal. |
 

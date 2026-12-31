@@ -36,10 +36,10 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 **Návrh provedení [N].** Všechno je ze dřeva, papíru, slaného těsta, bavlny nebo bylin. Nepatří sem plast, uzavřené sklo, drátky, tavné lepidlo, lak ani barvy ve spreji. Od každého druhu předem spalte jeden kus venku u hasiče.
 
 - [ ] Prsten vévodkyně **[S]**: dřevěný kroužek obarvený čajem nebo mořidlem na vodní bázi, vypálený ornament a místo drahokamu vyřezaný výstupek obarvený potravinářskou barvou **[N]**
-- [ ] Ampulka s krví, znak alchymisty, na jedné malá vážka **[S]**: bambusová nebo dřevěná trubička s korkem, uvnitř vytřená včelím voskem, znak vypálený do dřeva. Krev je voda se škrobem a potravinářskou barvou, stačí na pár kapek pro alchymistu. Před vhozením do ohně se vytáhne korek, jinak by v ní pára mohla zvednout tlak. Těsnost předem vyzkoušejte **[N]**
+- [ ] Ampulka s krví a s malou vážkou, bez znaku alchymisty **[S]**: bambusová nebo dřevěná trubička s korkem, uvnitř vytřená včelím voskem, znak vypálený do dřeva. Krev je voda se škrobem a potravinářskou barvou, stačí na pár kapek pro alchymistu. Před vhozením do ohně se vytáhne korek, jinak by v ní pára mohla zvednout tlak. Těsnost předem vyzkoušejte **[N]**
 - [ ] Svíticí kámen **[S]**, se znakem alchymisty **[N]**: kus měkkého dřeva obroušený do tvaru oblázku, natřený škrobovým lepidlem s fotoluminiscenčním práškem (hlinitan strontnatý). Prášek sám nehoří, dřevo pod ním ano. Při míchání noste respirátor, kámen nesmí zmoknout a před každou skupinou se nasvítí lampou **[N]**
 - [ ] Svazek sušených bylin **[S]**: jen kuchyňské byliny svázané bavlněnou nití, nic jedovatého **[N]**
-- [ ] Mašle se zaschlou krví, na druhé straně znak alchymisty **[S]**: čistá bavlna nebo len, ne saténová stuha z polyesteru, krev z potravinářské barvy. Vzplane rychle **[N]**
+- [ ] Mašle se zaschlou krví, bez znaku **[S]**: čistá bavlna nebo len, ne saténová stuha z polyesteru, krev z potravinářské barvy. Vzplane rychle **[N]**
 - [ ] Kůstka od kata **[S]**, s cedulkou s číslem dodávky **[N]**: slané těsto usušené úplně doprostřed, protože vlhké může v ohni praskat, nebo vyřezaná ze dřeva. Cedulka papírová na bavlněné niti **[N]**
 - [ ] Panenka z větviček **[S]**: suché větvičky svázané jutovým nebo bavlněným provázkem **[N]**
 

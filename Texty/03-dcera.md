@@ -80,7 +80,7 @@ Ela hraje nemocnou dívku, která ví, že se s ní něco děje, a nikdo jí ne�
 | „ona“, „ta, co mi nosila teplé pití“ | služku obviněnou z čarodějnictví |
 | „tatínek“ | vévodu |
 
-Hráčům Ela tyhle osoby neprozradí. Hráči si alchymistu mají spojit se znakem na ampulce a na záznamu.
+Hráčům Ela tyhle osoby neprozradí. Hráči si alchymistu mají spojit se znakem na záznamu. Na ampulce je vážka.
 
 ## 1. Příchod
 
