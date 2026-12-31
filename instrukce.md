@@ -22,7 +22,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 **Stop slovo je „SVĚTLO“.** Kdokoli ho řekne, hráč i herec, a scéna hned končí, rozsvítí se a průvodce přijde. Průvodce ho hráčům řekne ještě před dveřmi a nechá je ho zopakovat.
 
-**Před hrou se průvodce zeptá** na epilepsii, srdeční potíže, těhotenství, klaustrofobii, astma, strach z pavouků a alergie, hlavně na vejce a bylinky. Komu něco nesedí, ten jde na kritickém místě jinou cestou.
+**Před vstupem do hry hráči potvrdí,** že nemají zdravotní problémy (rozhodnuto). Průvodce jim předtím řekne, co je čeká. Případná omezení pošle hercům přes Messenger a takový hráč jde na kritickém místě jinou cestou.
 
 - **Doktor, ne alchymista:** alchymista se vydává za doktora (rozhodnuto). Před hráči mu proto každý herec i průvodce říká „doktor“.
 - **Dotek:** herci se hráčů nedotýkají. Výjimkou je přízrak, jen na rameno nebo předloktí a jen u toho, kdo s tím předem souhlasil.
@@ -40,7 +40,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve své místnosti. Co se má z jiné postavy ozvat jinde, jde z reproduktoru. Mezi místnostmi chodí jen průvodci a kněz, který je putovní už v podkladech.
 
-**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce přes Messenger, ne hodiny. Od třetí skupiny musí být navíc předchozí skupina po soudu a artefakty vrácené na místech.
+**Kdy vchází další skupina:** když ji dovezou (rozhodnuto). Od brány dál pokračuje, až když je předchozí skupina u milenky (zastávka 8) za zavřenými dveřmi. Průvodci se domlouvají volně přes Messenger.
 
 - **Vesničan:** druhá skupina projde kolem klece dřív, než první přijde k mučírně. Než průvodce přivede svou skupinu ke kleci, ověří u druhého, že je volná.
 - **Kněz:** nejdřív odbaví první skupinu v mučírně a u lana, pak jde k dceři. Když nestihne dojít, scéna u dcery proběhne bez něj.

@@ -6,7 +6,7 @@ Pro oba průvodce, každý vede jednu skupinu od vchodu až po soud. V textu je 
 
 ## Tahák
 
-Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Průvodce má tahák v deskách a hráčům desky nepůjčuje. Značky **[N1]** a **[N3]** až **[N8]** jsou návrhy, které Michal ještě neschválil. Jejich seznam je na konci.
+Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Průvodce má tahák v deskách a hráčům desky nepůjčuje. Značka **[N7]** je návrh, který Michal ještě neschválil, vysvětlení je na konci.
 
 **Před každými dveřmi průvodce udělá čtyři věci:**
 
@@ -15,21 +15,20 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 3. **Sám:** před alchymistou průvodce zkontroluje, že prsten má hráč, který byl v komoře. Hráč s prstenem do skladu nejde.
 4. **Hlášení:** průvodce napíše, kam skupina jde, a poznamená si čas.
 
-**Pět míst, kde průvodce čeká na zprávu:**
+**Čtyři místa, kde průvodce čeká na druhého průvodce:**
 
-| Průvodce chce | Průvodce čeká na zprávu |
+| Průvodce chce | Průvodce počká, až |
 | --- | --- |
-| pustit další skupinu do hry [N3] | „Skupina je u milenky“ a „Artefakty jsou vrácené“ |
-| jít kolem klece ke schodům | „Skupina je u milenky, dveře zavřené“ |
-| odejít se skupinou od milenky | „Skupina je nahoře u vévody“ |
-| sejít z patra pro nápovědu | „Chodba je volná“ |
-| vyjít se skupinou do tunelu | „Zahrada je volná“ |
+| jít kolem klece ke schodům | předchozí skupina je u milenky za zavřenými dveřmi |
+| odejít se skupinou od milenky | další skupina je nahoře u vévody, pokud už je v domě |
+| sejít z patra pro nápovědu | je chodba v přízemí volná |
+| vyjít se skupinou do tunelu | soud skončil a zahrada je volná |
 
 **Kdo jde sám:** do komory (zastávka 2) hráč, kterého si vybere vévoda. Tenhle hráč potom nosí prsten. Do skladu k přízraku (zastávka 5) jiný hráč, **bez prstenu**. Kdo nechce, nejde.
 
 **Schody do sklepa:** průvodce rozsvítí, než hráči vstoupí na schody. Průvodce zhasne, až když poslední hráč stojí dole. Před odchodem průvodce zase rozsvítí. Dokud je na schodech kdokoli, průvodce nezhasíná.
 
-**Tempo:** jedno zaklepání na dveře znamená „zrychlit“, dvě zaklepání znamenají „zpomalit“ [N4].
+**Tempo:** průvodce ukáže herci domluveným gestem, jestli má zrychlit, nebo zpomalit. Gesta si průvodce a herec domluví sami před hrou.
 
 **Kdy mají hráči odejít:**
 
@@ -39,40 +38,41 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 | 2. Vévoda | „Ta dívka je pořád moje dcera.“ | prsten, nosí ho hráč z komory |
 | 3. Dcera | „Nedávejte všechnu moji krev tomu, kdo ji chce.“ | ampulku, papír s vážkou |
 | 4. a 5. Alchymista | hráči řekli „žlutá“ a doktor je poslal do kuchyně | kámen, ampulku |
-| 6. Kuchyně | „Včera to dole zpívalo.“ | byliny, obrázek z vejce |
+| 6. Kuchyně | „Kdo jde do sklepa, ten si vždycky zpívá.“ | byliny, obrázek z vejce |
 | 7. Sklep | „Neříkejte doktorovi, že já mluvím.“ | víno |
-| 8. Milenka | „A komu to řeknete? Soudci?“ a další skupina je nahoře | mašli |
+| 8. Milenka | „A komu to řeknete? Soudci?“ a další skupina je nahoře, pokud už je v domě | mašli |
 | 9. Mučírna | kat hodil do misky jazyk | kůstku |
 | 10. Vesničan | kněz připnul hráče k lanu a zahrada je volná | |
 | 11. Les | čarodějnice dokončila vystoupení | panenku, obsah krabičky |
 | 12. Soud | soudce soud ukončil | |
 
-**Po soudu:** hasič dá svolení, průvodce posbírá artefakty, spočítá je, doplní spálený kus ze zásoby a každý artefakt vrátí na jeho místo.
+**Po soudu:** průvodce posbírá artefakty, spočítá je, odvede hráče na parkoviště k odvozu, nahradí spálený kus z rezervy a každý artefakt vrátí na jeho místo.
 
 **Kdykoli kdokoli řekne „SVĚTLO“:** průvodce přijde do místnosti, rozsvítí, zeptá se, co se děje, a hra pokračuje, až když s tím hráč souhlasí.
 
 ## Kdo je průvodce ve hře
 
-**Návrh [N1]:** průvodce hraje písaře řádu, který vyšetřovatele doprovází a zapisuje důkazy. Písař má důvod počítat artefakty, popohánět hráče i hlídat, kdo kam půjde. Desky s tahákem a časy jsou písařovy zápisky.
+**Průvodce je organizátor a žádnou postavu nehraje (rozhodnuto).** S hráči mluví normálně a co nejméně, aby nerušil atmosféru.
 
 - Průvodce říká alchymistovi **doktor**, slovo alchymista před hráči nepoužívá.
 - Průvodce nikdy neřekne, kdo je viník, a hráče neupozorňuje na stopy, které hráči ve sklepě přehlédli.
 - Průvodce v běžné řeči neříká slovo „světlo“, protože je to stop slovo. Místo něj říká „lampa“ nebo „svíce“.
-- Během scény průvodce stojí za dveřmi. Do místnosti průvodce vstoupí jen kvůli bezpečí, když hráče odvádí nebo když herci ukazuje, kdo už byl sám.
+- Během scény průvodce stojí za dveřmi. Do místnosti průvodce vstoupí jen kvůli bezpečí, když hráče odvádí nebo když herci něco ukazuje gestem.
 
 ## Než hra začne
 
 **Průvodce s hráči, ještě před vchodem:**
 
 - [ ] Průvodce vysvětlí stop slovo „SVĚTLO“ a nechá každého hráče slovo zopakovat.
-- [ ] Průvodce upozorní, že ve hře je tma, lekačky, stísněný tunel a scéna s mrtvým dítětem. Kdo s něčím z toho má potíž, řekne to průvodci stranou.
-- [ ] Průvodce se zeptá na epilepsii, srdeční potíže, těhotenství, klaustrofobii, astma, strach z pavouků a alergie, hlavně na vejce a bylinky.
+- [ ] Průvodce hráčům řekne, co je čeká: tma, blikání, lekačky, stísněný tunel, pavouci, vejce, bylinky a scéna s mrtvým dítětem.
+- [ ] **Každý hráč potvrdí, že nemá zdravotní problémy, které by mu ve hře vadily (rozhodnuto).** Kdo to potvrdit nemůže nebo má nějaké omezení, řekne to průvodci stranou.
 - [ ] Průvodce se zeptá, komu nevadí tma, kdo by šel někam sám a koho se smí herec lehce dotknout na rameni.
-- [ ] Průvodce si odpovědi zapíše a potichu je předá hercům, kterých se týkají. Do společné konverzace průvodce nepíše zdravotní potíže se jménem, stačí „bez doteku“ nebo „mírnější verze“.
+- [ ] **Případná omezení průvodce napíše hercům přes Messenger (rozhodnuto).** Stačí napsat, co hráč nesmí, například „hráč v zelené bundě nepůjde do skladu“, „bez doteku“ nebo „mírnější verze u rodičů“.
 
 **Oba průvodci spolu:**
 
 - [ ] Průvodci vyzkoušejí Messenger na všech místech, hlavně ve sklepě, v tunelu a v lese. Kde signál není, tam se domluví, odkud se zpráva pošle.
+- [ ] Průvodce se s každým hercem domluví na gestu pro „zrychlit“ a pro „zpomalit“ a na tom, kam se má herec dívat.
 - [ ] Průvodci mají telefon bez zvuku, jen s vibrací, nabitý a se ztlumeným displejem.
 - [ ] Průvodci mají baterku, tahák, tužku a vědí, kde je lékárnička.
 
@@ -104,7 +104,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Dívka leží přivázaná za kotník, upadá do transu a světlo zhasíná. Ve tmě pod postelí svítí znak vážky. Hráči postel odsunou a vážku obkreslí, dívka se jim ve tmě přibližuje. Nakonec provaz praskne, ale dívka jen řekne „Pomozte mi“ a zhroutí se. Hráči si vezmou ampulku s její krví.
 
-**Průvodce:** Zámek otvírají hráči. Dokud jsou hráči uvnitř, průvodce připraví komoru: vrátí UV lampu, zamkne hlavolam a vloží do něj prsten z druhé sady. Když druhý prsten ještě není zpátky od soudu, průvodce ho vloží až při vracení artefaktů. Pak se průvodce postaví mezi dveře a schody, aby nikdo vyděšený neběžel dolů.
+**Průvodce:** Zámek otvírají hráči. Dokud jsou hráči uvnitř, průvodce připraví komoru: vrátí UV lampu, zamkne hlavolam a vloží do něj prsten z rezervy, kterou má u sebe. Pak se průvodce postaví mezi dveře a schody, aby nikdo vyděšený neběžel dolů.
 
 > **ODCHOD:** Dívka se zhroutila a řekla: **„Nedávejte všechnu moji krev tomu, kdo ji chce.“** Dívka zavřela oči.
 >
@@ -126,7 +126,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Po dvou špatných vejcích průvodce odvede hráče k nápovědě a potom zpátky.
 
-> **ODCHOD:** Kuchařka dala hráčům byliny a kuchtičce uklouzlo: **„Včera to dole zpívalo.“** **[N]** Kuchařka ji okřikla.
+> **ODCHOD:** Kuchařka dala hráčům byliny a kuchtičce uklouzlo: **„Kdo jde do sklepa, ten si vždycky zpívá.“** Kuchařka ji okřikla.
 >
 > Hráči mají **byliny** a **obrázek z vejce**.
 
@@ -151,11 +151,11 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Milenka si vezme víno a s každým lokem prozradí víc o tom, jak chce získat zámek. Hráči vyluští hádanku z jejího deníku, v truhle najdou termokameru a na obraze objeví nápis o znaku čarodějnic, lunici. Milenka lunici sama nosí. Když se jí hráči zeptají, jestli je čarodějnice, začne rituál u zrcadla.
 
-**Průvodce:** Průvodce napíše „U milenky, dveře zavřené“. Od té chvíle může do hry další skupina, pokud jsou artefakty vrácené a zahrada volná. Ven průvodce hráče pustí až po zprávě, že je další skupina nahoře. Když už žádná další skupina nejde, průvodce nečeká.
+**Průvodce:** Průvodce napíše druhému průvodci, že je skupina u milenky za zavřenými dveřmi. Když už je v domě další skupina, průvodce hráče pustí ven, až když je další skupina nahoře. Když další skupina ještě nepřijela, průvodce nečeká.
 
 > **ODCHOD:** Rituál skončil a milenka hráče se smíchem vyprovází: **„A komu to řeknete? Soudci?“** **[N]**
 >
-> Hráči mají **mašli** a **další skupina je nahoře**.
+> Hráči mají **mašli**. Když už je v domě další skupina, **musí být nahoře**.
 
 ### 9. Mučírna
 
@@ -173,7 +173,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Průvodce ověří, že je zahrada volná, a určí, kdo půjde kolem tunelu a kdo poleze poslední.
 
-> **ODCHOD:** **Kněz odhrnul závěs a připnul všechny hráče k lanu** a průvodce má zprávu **„Zahrada je volná“**. Chybí-li jedno z toho, hráči čekají u vesničana nebo s knězem v chodbičce.
+> **ODCHOD:** **Kněz odhrnul závěs a připnul všechny hráče k lanu** a průvodce ví, že **je zahrada volná**. Chybí-li jedno z toho, hráči čekají u vesničana nebo s knězem v chodbičce.
 
 ### 11. Tunel a temný les
 
@@ -191,7 +191,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Než hráči předstoupí před soudce, průvodce spočítá všech sedm artefaktů, připomene hráči s prstenem, aby prsten sundal, a zkontroluje papír s vážkou. Během soudu průvodce stojí stranou a mlčí.
 
-> **ODCHOD:** **Konec dozněl a soudce soud ukončil.** Dokud soudce mluví, průvodce nezasahuje. Potom následuje sběr artefaktů.
+> **ODCHOD:** **Konec dozněl a soudce soud ukončil.** Dokud soudce mluví, průvodce nezasahuje. Potom průvodce sebere artefakty a hráči odcházejí **na parkoviště, kde čeká odvoz**.
 
 ## Kdo kam chodí
 
@@ -201,25 +201,32 @@ V areálu jsou dvě skupiny. **První skupina** je ta vpředu, **druhá skupina*
 
 | Kde to hrozí | Co průvodci udělají |
 | --- | --- |
-| **Předsíň s klecí** | Druhá skupina projde kolem klece jen tehdy, když je první skupina u milenky za zavřenými dveřmi. První skupina od milenky odejde, až když je druhá skupina nahoře. |
+| **Předsíň s klecí** | Druhá skupina projde kolem klece jen tehdy, když je první skupina u milenky za zavřenými dveřmi. První skupina od milenky odejde, až když je druhá skupina nahoře. Když druhá skupina ještě nepřijela, první nečeká. |
 | **Schody a patro** | V patře je jen jedna skupina a na schodech také. |
 | **Chodba v přízemí s nápovědou** | Průvodce z patra se nejdřív ozve. Průvodce sejde, až když je první skupina v mučírně nebo u milenky za zavřenými dveřmi. Rozsvícená lucerna u nápovědy znamená obsazeno. |
-| **Tunel, les, zahrada, soud** | Je tu jen jedna skupina. Druhá skupina čeká v domě, dokud nepřijde zpráva „Zahrada je volná“. |
+| **Tunel, les, zahrada, soud** | Je tu jen jedna skupina. Druhá skupina čeká v domě, dokud soud neskončí a zahrada není prázdná. |
 
 **Kde se dá čekat:** skupina čeká vždy v místnosti s hercem, který scénu prodlouží. Na chodbě ani na schodech skupina nečeká. Výjimkou je chodbička k zahradě, kde na hráče dohlíží kněz.
 
 **Kněz** chodí mezi místnostmi. Průvodce mu píše, kdy skupina vchází k dceři, do mučírny a do chodbičky k zahradě. Když kněz nestíhá, průvodce na něj nečeká u dcery ani v mučírně. V chodbičce k zahradě průvodce na kněze počká, protože kněz tam hráče připne k lanu.
 
-### Zprávy v Messengeru [N5]
+### Domluva v Messengeru
 
-Jedna společná konverzace, krátké a pořád stejné zprávy. Na začátku je vždy číslo skupiny.
+Průvodci si píšou volně, pevné znění zpráv není (rozhodnuto). Druhý průvodce potřebuje vždy vědět:
 
-- „2 u vévody“ (skupina 2 vešla k vévodovi)
-- „1 u milenky, dveře zavřené“
-- „2 potřebuje nápovědu“ a odpověď „Chodba je volná“ nebo „Počkej“
-- „1 u soudu“, potom „Zahrada je volná“
-- „Artefakty jsou vrácené“
-- „STOP“ a místo, když je potřeba pomoc
+- že je skupina u milenky za zavřenými dveřmi,
+- že je skupina nahoře u vévody,
+- že skupina jde pro nápovědu,
+- že soud skončil a zahrada je prázdná,
+- že jsou artefakty zpátky na místech.
+
+### Příjezd skupin
+
+**Skupina vchází do hry, když ji dovezou (rozhodnuto).** Na zprávu od druhého průvodce se u vchodu nečeká. Dál do domu ale skupina jde podle tabulky nahoře.
+
+- Když je předchozí skupina ještě v patře, v kuchyni nebo ve sklepě, nová skupina zůstane u Adél a Tondy, dokud předchozí skupina není u milenky za zavřenými dveřmi.
+- Když je průvodce nové skupiny ještě u soudu nebo roznáší artefakty, skupina na něj počká před vchodem. Bez průvodce a bez potvrzení o zdraví dovnitř nejde.
+- **Rozestup, odhad [N7]:** skupina dojde k milence asi za 95 minut a k tomu přechody. Nejméně se čeká, když skupiny přijíždějí zhruba po 100 minutách.
 
 ## Kdo půjde sám
 
@@ -227,13 +234,13 @@ Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvo
 
 **Pravidlo (rozhodnuto):** do komory a do skladu nejde stejný hráč. Poznávacím znamením je prsten.
 
-1. **Komora na chodbě (zastávka 2):** hráče vybere vévoda, komu ukáže, je na něm. Průvodce Milanovi předem napíše jen to, koho vybrat nesmí, tedy hráče s klaustrofobií. Když vybraný hráč nechce, vévoda ukáže na jiného.
+1. **Komora na chodbě (zastávka 2):** hráče vybere vévoda, komu ukáže, je na něm. Když má některý hráč omezení, průvodce Milanovi předem napíše, koho nevybírat. Když vybraný hráč nechce, vévoda ukáže na jiného.
 2. **Prsten:** vévoda vrátí prsten hráči, který byl v komoře. Tenhle hráč nosí prsten na prstu nebo na šňůrce na zápěstí až k soudu a nikomu ho nepůjčuje.
 3. **Sklad s přízrakem (zastávka 5):** alchymista vybere hráče, který prsten nemá. **Průvodce před dveřmi laboratoře zkontroluje, že prsten má opravdu hráč z komory.** Když ho má někdo jiný, průvodce prsten vrátí hráči z komory.
 4. **Pojistka (rozhodnuto):** když hráči vejdou do laboratoře, průvodce zůstane chvíli ve dveřích a za zády hráčů nenápadně ukáže alchymistovi na hráče, který už byl někde sám. Platí to i tehdy, když prsten není vidět.
 5. **Před soudem** hráč prsten sundá, protože prsten je jeden ze sedmi artefaktů.
 
-**Do skladu nesmí [N6]** ani hráč s klaustrofobií, astmatem, srdečními potížemi nebo epilepsií, těhotná hráčka a nikdo, kdo váhá. Průvodce to Tanyny napíše předem a popíše hráče podle oblečení, bez zdravotního důvodu: „Ne ten v zelené bundě.“
+**Omezení:** když má některý hráč omezení, průvodce napíše Tanyny předem, koho do skladu neposílat. Do skladu nejde ani nikdo, kdo sám nechce.
 
 **Dotek:** průvodce napíše Elišce „dotek ano“ jen tehdy, když s dotekem souhlasili všichni hráči, kteří můžou do skladu jít. Jinak platí „bez doteku“.
 
@@ -252,13 +259,15 @@ Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvo
 
 **Postup při zrychlení, vždy po jednom kroku:**
 
-1. Průvodce jednou zaklepe na dveře [N4]. Herec přeskočí to, co se smí vynechat, a řekne silnější nápovědu.
+1. Průvodce ukáže herci gesto pro „zrychlit“. Herec přeskočí to, co se smí vynechat, a řekne silnější nápovědu.
 2. Když to do dvou minut nepomůže, průvodce odvede hráče k nápovědě v přízemí. Od brány a z lesa se k nápovědě nechodí.
-3. Když nepomůže ani to, průvodce zaklepe znovu jednou. Herec úkol dokončí za hráče a dá hráčům artefakt.
+3. Když nepomůže ani to, průvodce gesto zopakuje. Herec úkol dokončí za hráče a dá hráčům artefakt.
 
-**Postup při zpomalení:** průvodce zaklepe dvakrát. Herec přidá, co je v tabulce, a pokračuje, dokud průvodce neotevře dveře. Ve sklepě průvodce klepe na otevřené dveře nahoře. Dana v lese klepání neslyší, proto jí průvodce tempo napíše, než hráči vlezou do tunelu.
+**Postup při zpomalení:** průvodce ukáže herci gesto pro „zpomalit“. Herec přidá, co je v tabulce, a pokračuje, dokud průvodce neukáže, že je volno.
 
-**Nezkracuje se bezpečí.** Průvodce hráče nehoní po schodech ani v tunelu a nikdy nezkracuje otázky na zdraví. Tma u dcery trvá nejvýš osm sekund, i když se zpomaluje.
+**Gesta si průvodce a herec domluví sami (rozhodnuto).** Předem spolu vyzkoušejí, že na sebe vidí, hlavně ve sklepě, v lese a u dcery za tmy.
+
+**Nezkracuje se bezpečí.** Průvodce hráče nehoní po schodech ani v tunelu a nikdy nevynechá potvrzení o zdraví. Tma u dcery trvá nejvýš osm sekund, i když se zpomaluje.
 
 ### Po místnostech [N7]
 
@@ -284,7 +293,7 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 | Artefakt | Hráči ho mají od | Kam ho průvodce vrátí |
 | --- | --- | --- |
-| Prsten | zastávka 2 | do hlavolamu v komoře na chodbě, hlavolam průvodce zamkne |
+| Prsten | zastávka 2 | průvodci do rezervy, prsten do hlavolamu vkládá on |
 | Ampulka s krví | zastávka 3 | Ele na stolek, chybějící krev doplní Ela |
 | Svíticí kámen | zastávka 4 | Tanyny do kapsy, před hrou ho Tanyny nasvítí |
 | Svazek bylin | zastávka 6 | Karol do zástěry |
@@ -294,20 +303,22 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 **Hned po soudu:**
 
-1. Průvodce počká, až to hasič u ohně dovolí [N8]. Do ohně ani do koše průvodce nikdy nesahá.
+1. Průvodce začne sbírat, jakmile soudce soud ukončí. Do ohně ani do koše průvodce nikdy nesahá. Hasič sběr neřídí, zajišťuje jen bezpečí Aničky a ostatních osob (rozhodnuto).
 2. Průvodce posbírá artefakty z vážky a od hráčů a spočítá je. **Po spálení jich má být šest. Když hráči odsoudili služku a nic nespálili, má jich být sedm.**
-3. Průvodce se s hráči rozloučí a odvede je mimo zahradu. Teprve potom napíše „Zahrada je volná“.
-4. Průvodce prohlédne, jestli není něco mokré, zlomené nebo ohořelé. Spálený nebo poškozený kus nahradí ze zásoby.
+3. Průvodce odvede hráče **na parkoviště, kde čeká odvoz** (rozhodnuto). Hráči nejdou přes dům, protože v něm může hrát další skupina. Teprve potom průvodce napíše, že je zahrada volná.
+4. Průvodce prohlédne, jestli není něco mokré, zlomené nebo ohořelé. Spálený nebo poškozený kus vyřadí, náhrada je v rezervě.
 5. Průvodce artefakty roznese. Do místnosti vejde jen tehdy, když v ní nejsou hráči, a na schody se nejdřív zeptá druhého průvodce.
-6. Průvodce napíše „Artefakty jsou vrácené“. Dokud zpráva nepřijde, další skupina do hry nejde.
+6. Průvodce napíše, že jsou artefakty zpátky.
+
+**Když další skupina přijede dřív, než jsou artefakty zpátky,** hra na ně nečeká. Herec dá hráčům kus z rezervy a vrácený artefakt si potom do rezervy uloží.
 
 **Pořadí roznášení, návrh:** les, mučírna, milenka, patro, kuchyně. Druhá skupina je v tu dobu nejspíš v kuchyni nebo ve sklepě, takže přední část domu i patro jsou prázdné. Kuchyně přijde na řadu, až když hráči sejdou do sklepa.
 
-**Kolik kusů, návrh [N8]:** ve hře jsou dvě celé sady, jedna pro každou skupinu, která je v areálu. K tomu je v komoře v přízemí krabice s náhradními kusy. Předem se neví, co hráči spálí, proto je od každého druhu aspoň jeden náhradní kus.
+**Kolik kusů:** artefakty se vyrobí s velkou rezervou (rozhodnuto), proto se na žádný nemusí čekat. **Návrh:** každý herec má rezervu svého artefaktu u sebe v místnosti. Průvodce má u sebe několik prstenů, protože v komoře žádný herec není. Zbytek rezervy je v krabici v komoře v přízemí.
 
 **Spolu s artefakty průvodce posbírá:** lana, karabiny a opasky (zpátky do komory v přízemí), obrázek z vejce (Verče) a papír s vážkou.
 
-**Po poslední skupině** průvodci společně spočítají obě sady i náhradní kusy, uloží je do krabice a zapíšou, co je potřeba vyrobit znovu.
+**Po poslední skupině** průvodci společně spočítají všechny artefakty, uloží je do krabice a zapíšou, co je potřeba vyrobit znovu.
 
 ## Když se něco pokazí
 
@@ -315,23 +326,17 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 | --- | --- |
 | Hráč řekne „SVĚTLO“ | Průvodce scénu zastaví, rozsvítí a zůstane s hráčem. Hráč může pokračovat, jít jinou cestou, nebo skončit. |
 | Hráč chce skončit úplně | Průvodce hráče odvede ven a ozve se druhému průvodci. Ostatní počkají s hercem v místnosti. |
-| Hráči chybí artefakt | Průvodce se pro něj s hráči vrátí, dokud jsou na stejném patře. Později průvodce vezme náhradní kus. |
+| Hráči chybí artefakt | Průvodce se pro něj s hráči vrátí, dokud jsou na stejném patře. Později průvodce vezme kus z rezervy. |
 | Skupiny jsou moc blízko | Skupina vzadu zůstane v místnosti a její herec zpomaluje. Skupina vpředu zrychlí. |
 | Skupiny se přesto potkají | Průvodci hráče mlčky odvedou každý na svou stranu a dál to neřeší. |
 | Messenger nefunguje | Průvodce se skupinou zůstane, kde je, dokud nedostane potvrzení jinak, třeba telefonátem. |
 
 ## Návrhy, které čekají na schválení
 
-**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Bílá páska [N2] proto odpadla.
+**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně. Hráči před vstupem potvrdí, že nemají zdravotní problémy, a případná omezení se posílají přes Messenger. Artefakty se vyrobí s velkou rezervou. Hasič zajišťuje jen bezpečí osob a nic neřídí. Po soudu hráči odcházejí na parkoviště k odvozu.
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Průvodce hraje písaře řádu. | Průvodce je jen organizátor bez role. |
-| [N3] | Průvodce pustí další skupinu, až když je předchozí u milenky a artefakty jsou vrácené. | Průvodci pouštějí skupiny podle domluveného času. |
-| [N4] | Jedno zaklepání znamená zrychlit, dvě zpomalit. | Průvodce vejde a řekne to větou v roli. |
-| [N5] | Společná konverzace a pevné zprávy. | Průvodci si píšou volně. |
-| [N6] | Kdo do skladu nesmí a jak to průvodce hercům napíše. | Průvodce to hercům řekne jinak, zdravotní omezení ale platí vždy. |
 | [N7] | Minuty a způsoby zrychlení a zpomalení po místnostech. | Doplní se po první zkoušce. |
-| [N8] | Artefakty se sbírají po svolení hasiče, obíhají dvě sady a náhradní kusy. | Každá skupina má vlastní novou sadu. Svolení hasiče platí i tak. |
 
-**Co ještě není rozhodnuté:** kdo jsou oba průvodci, kolik skupin se za večer vystřídá, jak velké jsou a kam hráči odejdou po soudu, aby nešli přes dům, kde ještě hraje další skupina.
+**Co ještě není rozhodnuté:** kdo jsou oba průvodci, kolik skupin se za večer vystřídá a jak velké jsou.
