@@ -279,7 +279,7 @@ Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvo
 | **2. Vévoda** | 20 | Vévoda dává své nápovědy hned po sobě. Průvodce řekne hráči v komoře: „Řekněte kolegům ta čísla.“ | Vévoda vzpomíná na ženu a déle mlčí nad prstenem. | Přeřeknutí o doktorovi, slovo STRIGA, prsten |
 | **3. Dcera** | 15 | Ela hned napoví postel. Stačí hrubý obrys vážky se všemi sedmi konci. | Ela odpovídá na otázky a nechává delší pauzy za světla. Kněz se déle modlí. | Vážka na papíře, ampulka, „Pomozte mi.“ |
 | **4. a 5. Alchymista a sklad** | 20 | Alchymista po prvním doběhnutí písku hodiny pořád otáčí. Alchymista vynechá vtipy při pitvě. | Alchymista se chlubí a nechá hráče déle číst deník. | Dvě minuty na deník, žlutá barva, kámen, vrácená ampulka |
-| **6. Kuchyně** | 15 | Kuchtička najde lžičku hned. Kuchařka vynechá chleba a připomene barvu od doktora. | Hledání lžičky, chleba, drby a mytí rukou. | Obhajoba služky, obrázek z vejce, byliny |
+| **6. Kuchyně** | 15 | Kuchtička najde lžičku hned. Kuchařka zkrátí drby a připomene barvu od doktora. | Hledání lžičky, drby a mytí rukou. | Obhajoba služky, obrázek z vejce, byliny |
 | **7. Sklep** | 15 | Obrazec z kostiček není nutný, ke klíči stačí hádanka. | Striga vzpomíná na dceru a brouká si. | Setkání s vévodkyní, víno |
 | **8. Milenka** | 15 | Milenka se podívá na obraz a pak na truhlu. | Milenka pije a pomlouvá. **Tady se čeká nejlépe,** protože každý lok vína něco prozradí. | Lunice, dopis od matky, mašle |
 | **9. Mučírna** | 10 | Průvodce mezi dveřmi: „Na koho jste se jí ještě nezeptali?“ Kat dá kůstku. | Vězeňkyně se rozpovídá, kněz jí skáče do řeči. | Výpověď o služce, účet za těla, kůstka |
