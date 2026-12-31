@@ -27,6 +27,8 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 
 **Kdo jde sám:** do komory (zastávka 2) hráč, kterého si vybere vévoda. Tenhle hráč potom nosí prsten. Do skladu k přízraku (zastávka 5) jiný hráč, **bez prstenu**. Kdo nechce, nejde.
 
+**Schody do sklepa:** průvodce rozsvítí, než hráči vstoupí na schody. Průvodce zhasne, až když poslední hráč stojí dole. Před odchodem průvodce zase rozsvítí. Dokud je na schodech kdokoli, průvodce nezhasíná.
+
 **Tempo:** jedno zaklepání na dveře znamená „zrychlit“, dvě zaklepání znamenají „zpomalit“ [N4].
 
 **Kdy mají hráči odejít:**
@@ -132,9 +134,16 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Hráči jdou pro víno a najdou strigu, tedy vévodkyni, která měla být mrtvá. Striga dá hádanku a za správnou odpověď vydá klíč od bedny s vínem. Z kostiček hráči skládají obrazec, který strigu zažene do skladu uhlí. Striga vzpomíná na svou dceru.
 
-**Průvodce:** Průvodce rozsvítí schody, zůstane nahoře u otevřených dveří a schody ztlumí, až když poslední hráč stojí dole na rovné zemi. Před odchodem hráčů průvodce schody zase naplno rozsvítí. Obrázek z vejce si průvodce od hráčů vezme a později ho vrátí do kuchyně.
+**Průvodce:** Průvodce stojí celou scénu nahoře u otevřených dveří s rukou u vypínače a ovládá světlo na schodech:
 
-> **ODCHOD:** Bedna je otevřená a striga potichu řekla: **„Neříkejte doktorovi, že já mluvím.“** Průvodce rozsvítí schody naplno a teprve potom jdou hráči nahoru.
+1. **Rozsvítí,** než první hráč vstoupí na schody.
+2. **Zhasne,** až když poslední hráč stojí dole na rovné zemi. Teprve potom začne striga strašit.
+3. **Rozsvítí,** jakmile striga řekne „Neříkejte doktorovi, že já mluvím“, a hráči jdou nahoru.
+4. **Zhasne,** až když je nahoře poslední hráč.
+
+**Dokud je na schodech kdokoli, průvodce nikdy nezhasíná.** Průvodce rozsvítí hned i tehdy, když někdo zamíří ke schodům dřív, když jdou hráči pro nápovědu, nebo když někdo řekne stop slovo. Po návratu z nápovědy zase zhasne, až když jsou všichni dole. Obrázek z vejce si průvodce od hráčů vezme a později ho vrátí do kuchyně.
+
+> **ODCHOD:** Bedna je otevřená a striga potichu řekla: **„Neříkejte doktorovi, že já mluvím.“** **Průvodce na schodech rozsvítí** a teprve potom jdou hráči nahoru.
 >
 > Hráči mají **lahev vína**. Artefakt tu žádný není.
 
