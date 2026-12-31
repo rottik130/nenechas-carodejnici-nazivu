@@ -36,7 +36,7 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 *Hráč ve skladu najde správnou lahvičku, přízrak zařve a hráč vyběhne do laboratoře. Alchymista nechá cestu volnou a klidně míchá.*
 
-**7. Návrat ze skladu:** „Neběhejte mi po laboratoři. Máte tu lahvičku?“ O křiku: „Ve skladu nikdo není. Dřív tam bydlela služebná. Teď už tam nebydlí.“
+**7. Návrat ze skladu:** „Neběhejte mi po laboratoři. Máte tu lahvičku?“ O křiku: „Ve skladu nikdo není. Dřív tam bydlela komorná. Teď už tam nebydlí.“
 
 *Alchymista nalije přísadu do lektvaru a zbytek do zkumavky.*
 
@@ -203,7 +203,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Hráč ze skladu popisuje, co slyšel nebo viděl. Alchymista pokrčí rameny:*
 
-> Ve skladu nikdo není. Dřív v tom pokoji bydlela služebná. Teď už tam ta služebná nebydlí.
+> Ve skladu nikdo není. Dřív v tom pokoji bydlela komorná. Teď už tam ta komorná nebydlí.
 
 *Alchymista vezme lahvičku, většinu přísady nalije do lektvaru a zbytek přísady nalije do zkumavky.*
 

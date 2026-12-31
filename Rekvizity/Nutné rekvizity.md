@@ -170,7 +170,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Zrcadlo
 - [ ] Sklenka na víno
 - [ ] Deník milenky, na druhé straně hádanka
-- [ ] Dopis od matky
+- [ ] Dopis od matky. Obviněná je v něm „služka“, ne „služebná“ jako v podkladech: „Služka nám překáží…“
 - [ ] Seznam členek covenu
 - [ ] Kozí nebo beraní hlava jako dekorace a látka přes ni
 - [ ] UV líčení a UV světlo k zrcadlu **[N]**

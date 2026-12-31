@@ -22,7 +22,7 @@ Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dv
 >
 > **Noc 13.** Horečka zmizela. Nehty tmavnou a tvrdnou, plamen svíčky ji bolí. Drobnost. Kámen na mém stole se poprvé rozsvítil. Nosím ho u sebe jako důkaz svého génia.
 >
-> **Noc 20.** Služebná je mrtvá. Škoda koberce. Její pokoj bude dobrý sklad.
+> **Noc 20.** Komorná je mrtvá. Škoda koberce. Její pokoj bude dobrý sklad.
 >
 > **Noc 21.** Subjekt A – žena. Výsledek uspokojivý. Přeměna dokončena. Subjekt pravděpodobně není schopen lidské řeči.
 >
@@ -62,7 +62,7 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 | --- | --- |
 | Noc 6 | Dopis vévodkyně u vévody. Dávku podává každou noc alchymista, na což se ptá soudce. |
 | Noc 13 | Svíticí kámen, který hráči dostanou, patří jemu. |
-| Noc 20 | Přízrak ve skladu je služebná, kterou zabila její proměněná paní. |
+| Noc 20 | Přízrak ve skladu je komorná, kterou zabila její proměněná paní. |
 | Noc 1 (B) | Proměnu dívky začal někdo jiný. Deník neříká kdo, že to byl coven, hráči zjistí až u milenky a v lese. |
 | Noc 12 a 17 | Vážka je služka a snažila se pomoct. Deník ji schválně nejmenuje, vážku na ní hráči uvidí až u soudu. |
 | Noc 14 | Dítě z první scény nezabila čarodějnice. |

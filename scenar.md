@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 10:21
+Stav k 31. 12. 2026, 11:06
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -11,7 +11,7 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 1. Coven chce panství. Matka milenky, mocná čarodějnice, učí dceru, že vévoda je slabý muž. **Návrh:** matka je přímo čarodějnice z temného lesa, takže hráči na konci potkají autorku dopisů z obýváku.
 2. **Návrh:** coven dá alchymistovi návod na kletbu a on za to dostane lidi na pokusy. Coven získá vévodu bez manželky a bez dědičky.
 3. Vévodkyně onemocní. **Schváleno:** vévoda si k ní alchymistu pozve poprvé. Ten jí každou noc podává lektvar, po kterém ztrácí vůli, jak píše ve svém dopise.
-4. Vévodkyně se promění ve strigu a zakousne svou služebnou, dnešní přízrak. Vévoda ji zavře do sklepa a všem řekne, že zemřela.
+4. Vévodkyně se promění ve strigu a zakousne svou komornou, dnešní přízrak. Vévoda ji zavře do sklepa a všem řekne, že zemřela.
 5. Služka, která od covenu odešla, chce vévodkyni pustit ven. Vévoda jí v tom zabrání.
 6. Onemocní dcera a lékaři nepomohou. **Schváleno:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
 7. Služka chodí tajně za dcerou a kuchařka jí každou noc dává bylinkový odvar, který proměnu zpomaluje.
