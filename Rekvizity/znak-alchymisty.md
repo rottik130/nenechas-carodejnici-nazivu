@@ -25,7 +25,9 @@ Soubor PDF tiskněte na 100 %, ne „přizpůsobit stránce“.
 | Svíticí kámen | zjednodušený znak |
 | Prázdná lahvička od sirupu | zjednodušený znak |
 
-**Zbývá rozhodnout:** jestli bude znak i na ampulce s krví a na mašli.
+Na mašli znak nebude (rozhodl Michal).
+
+**Zbývá rozhodnout:** jestli bude znak i na ampulce s krví.
 
 ## Jak znak nakreslit rukou
 
