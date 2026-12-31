@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 15:59
+Stav k 31. 12. 2026, 16:10
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -79,10 +79,10 @@ Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči p�
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. V komoře je zvonkový vypínač a jen dokud ho tam hráč drží, svítí se u vévody v šatně (rozhodnuto).
-3. Hráč v komoře jednou rukou drží vypínač, druhou svítí UV lampou do otevřené komody. Najde vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
-4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
-5. Slovo otevře hlavolam v komodě a v něm je prsten. Na hlavolam jsou potřeba obě ruce, světlo v šatně už ale nikdo nepotřebuje.
+2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. Ostatní si vévoda zavolá k sobě ke stolu, odkud je vidět do tmavé šatny.
+3. V komoře je zvonkový vypínač. Dokud ho hráč drží, svítí v komoře UV lampa a u vévody v šatně světlo (rozhodnuto). Při každém stisknutí se navíc rozesměje dětská panenka přivázaná k židli (rozhodnuto). Hráč v komoře uvidí v komodě vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
+4. Hráči u vévody stojí tak, aby si všimli, že se v šatně rozsvítilo (rozhodnuto). Jdou tam a hledají bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
+5. Slovo otevře hlavolam v komodě a v něm je prsten. Po puštění vypínače obě světla zhasnou, hráč si proto s hlavolamem stoupne k pootevřeným dveřím do chodby (návrh).
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
@@ -92,7 +92,7 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 - Vévoda mluví pomalu a zdvořile. Truhlu v šatně celou dobu sleduje od stolu.
 - Skutečnou nápovědu nedává, hráče jen postrčí větou z textu.
 
-**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého. Světlo v šatně může kdykoli zhasnout, proto je cesta od průchodu k truhle a k bedně volná a harampádí stojí jen u stěn.
+**Bezpečí:** UV lampa je připevněná a míří jen do zásuvky komody, ne do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého. Světlo v šatně může kdykoli zhasnout, proto je cesta od průchodu k truhle a k bedně volná a harampádí stojí jen u stěn.
 
 ### Repliky
 
@@ -104,9 +104,13 @@ Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
 ### Lekačka
 
-V truhle v šatně je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
+**V komoře (rozhodnuto):** hráč je sám, stiskne vypínač a dětská panenka přivázaná k židli se rozesměje. Směje se při každém stisknutí. Reproduktor je schovaný za ní. **Návrh:** smích je krátký, asi tři vteřiny. Kdo se lekne a vypínač pustí, zhasne sobě i ostatním a musí ho stisknout podruhé, i když už ví, co přijde.
+
+**V šatně:** v truhle je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 ### Nápověda
+
+Když se hráči ztratí, vévoda napoví: „U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“ (rozhodnuto). Sám od sebe o vypínači předem nemluví.
 
 Skupinu pošlete k herci v přízemí, když nepomohly ani vévodovy věty. První stupeň, **návrh**: „Co mají společného křídla a svitek?“
 
@@ -279,7 +283,7 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 
 **Dvě místnosti:** sklep tvoří kotelna a sklad uhlí. Striga patří do skladu, vychází z něj k hráčům a po složení obrazce se tam zase schová.
 
-**Návrh:** bedna s vínem i kostičky jsou v kotelně, bedna naproti průchodu do skladu. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
+**Rozhodnuto:** bedna s vínem stojí v kotelně vedle průchodu do skladu uhlí. **Návrh:** kostičky jsou také v kotelně. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
 
 **Světlo a zvuk:** světlo na schodech ovládá průvodce. Zhasne, až když jsou všichni dole, a rozsvítí, než někdo vstoupí na schody. Kdo bude ovládat zvuk, se teprve rozhodne.
 
@@ -299,7 +303,7 @@ Podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s
 
 ### Lekačka
 
-Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga zatím nehybně čeká ve tmě skladu uhlí, v průchodu za jejich zády. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
+Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga zatím nehybně čeká ve tmě skladu uhlí, dva kroky za průchodem. Když se první z nich dotkne zámku, řekne klidným hlasem hned vedle nich: „To je moje.“ Vyjde, až když hráči od bedny ucouvnou.
 
 ### Nápověda
 
