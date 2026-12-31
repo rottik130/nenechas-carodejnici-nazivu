@@ -79,12 +79,12 @@ Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči p�
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a jednoho hráče pošle do komory na chodbě.
+2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě.
 3. Hráč v komoře najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
 4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
 5. Slovo otevře hlavolam v komodě a v něm je prsten.
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
-7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
+7. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
 ### Instrukce pro herce
 
@@ -155,7 +155,7 @@ Skupinu pošlete k herci v přízemí, když hráče nenapadne odsunout postel, 
 Skutečný viník je zábavný, ochotný a trochu trapný. Před hráči vystupuje jako doktor (rozhodnuto). Hráči se mu mají smát, aby je u soudu zamrazilo.
 
 1. Přivítá je, že jdou akorát, a chlubí se, kolik lidí už zachránil.
-2. K „léčivému“ lektvaru mu chybí přísada. Jednoho hráče pošle do skladu k přízraku.
+2. K „léčivému“ lektvaru mu chybí přísada. Do skladu k přízraku pošle hráče, který nemá prsten, tedy jiného než do komory (rozhodnuto).
 3. Druhý hráč zůstane, podle nákresu popisuje lahvičku a přitom pomáhá pitvat kočku.
 4. Běží sypací hodiny. Když čas dojde, dostanou jiný nákres a začínají znovu.
 5. Alchymista odlije trochu krve do lektvaru a ampulku vrátí.
