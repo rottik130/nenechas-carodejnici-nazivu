@@ -224,3 +224,9 @@ Soud má na starosti Michal, jsou tu proto jen body, které už otevřené jsou.
 
 **12.9 Platí výkřiky davu?** Jsou vybrané z pomluv, které už ve hře zazněly, a jejich seznam je ve [scénáři](scenar.md#12-soud-michal-anička-pohunci-lynčující-dav).
 - Rozhodnutí:
+
+**12.10 Platí nové repliky a pokyny u soudu?** Jsou označené [N] v [textu pro soud](Texty/12-soud.md) a ve [verzi soudce pro skupinu žen](Texty/12-soudce-sestry.md).
+- Rozhodnutí:
+
+**12.11 Kdo a kdy zapálí hořící kříž?** Ve scénáři kříž vzplane u odsouzené služky a u spáleného nevinného, ale nikde není, kdo ho zapálí.
+- Rozhodnutí:
