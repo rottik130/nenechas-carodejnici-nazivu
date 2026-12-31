@@ -40,7 +40,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve své místnosti. Co se má z jiné postavy ozvat jinde, jde z reproduktoru. Mezi místnostmi chodí jen průvodci a kněz, který je putovní už v podkladech.
 
-**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce přes Messenger, ne hodiny. Od třetí skupiny musí být navíc předchozí skupina po soudu a artefakty vrácené na místech.
+**Kdy vchází další skupina:** když ji dovezou (rozhodnuto). Od brány dál pokračuje, až když je předchozí skupina u milenky (zastávka 8) za zavřenými dveřmi. Průvodci se domlouvají volně přes Messenger.
 
 - **Vesničan:** druhá skupina projde kolem klece dřív, než první přijde k mučírně. Než průvodce přivede svou skupinu ke kleci, ověří u druhého, že je volná.
 - **Kněz:** nejdřív odbaví první skupinu v mučírně a u lana, pak jde k dceři. Když nestihne dojít, scéna u dcery proběhne bez něj.
