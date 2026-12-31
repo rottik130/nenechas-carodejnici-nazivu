@@ -122,7 +122,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 ### 6. Kuchyně
 
-**Co se tu děje:** Kuchařka s kuchtičkou hledají ztracenou lžičku od služky a jako první se služky zastanou. Pod podlahou něco zaškrábe. Hráči vyberou z deseti vajec to se žlutým bodem a najdou v něm obrázek pro sklep. Kuchařka je pošle pro víno a tajně jim dá byliny.
+**Co se tu děje:** Kuchařka s kuchtičkou hledají ztracenou lžičku od služky a jako první se služky zastanou. Hráči vyberou z deseti vajec to se žlutým bodem a najdou v něm obrázek pro sklep. Kuchařka je pošle pro víno a tajně jim dá byliny.
 
 **Průvodce:** Po dvou špatných vejcích průvodce odvede hráče k nápovědě a potom zpátky.
 
