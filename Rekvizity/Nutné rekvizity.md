@@ -162,12 +162,9 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Zalaminovaný obrázek se skládačkou z kostiček **[S]**
 - [ ] Recept na odvar
 - [ ] Dopis kuchařky o červeném mléku
-- [ ] Bochník chleba k polské replice **[N]**
-- [ ] Prkénko na chleba, jiné než u vajec **[N]**
 - [ ] Barevné body na ostatní vejce, každá barva jiná než žlutá **[N]**
 - [ ] Dlaždice a stará vidlička na spodní polici pracovního stolu, na škrábání **[N]**
-- [ ] Stará kuchařská kniha, ve které je zastrčený recept na odvar **[N]**
-- [ ] Mateřídouška do kapsy kuchařky, aby po ní voněla **[N]**
+- [ ] Stará kuchařská kniha, ve které je zastrčený recept na odvar
 - [ ] Mýdlo a ručník pro hráče, utěrky na rozlitou „krev“
 - [ ] Vytištěný tahák pro kuchařku a kuchtičku, pověsit nad sporák mezi utěrky
 
