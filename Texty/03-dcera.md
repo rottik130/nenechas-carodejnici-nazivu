@@ -28,7 +28,7 @@ Zastávka 3, pokoj naproti vévodovi v patře. Text jde v pořadí, jak scéna b
 
 **4. Tma 1 a 2:** Ela nic neříká. Ela se ani nehne.
 
-*Pod postelí svítí znak, vážka. V pokoji je úplné ticho. Ela rozsvítí a leží stejně jako předtím. Hráči čekají, co přijde.*
+*Na podlaze pod postelí je svíticí znak vážky a hráči znak ve tmě uvidí zářit. V pokoji je úplné ticho. Ela rozsvítí a leží stejně jako předtím. Hráči čekají, co přijde.*
 
 **5. Tma 3 (Ela mizí):** Ela potichu vstane a přejde podél příčky. Ela zůstane stát v průchodu do šatny, zkroucená, a nahlas dýchá.
 
@@ -124,7 +124,7 @@ Hráčům Ela tyhle osoby neprozradí. Hráči si alchymistu mají spojit se zna
 
 | Zhasnutí | Co dělá Ela | Co hráči uvidí po rozsvícení |
 | --- | --- | --- |
-| 1. | Ela se vůbec nehne. | Ela leží stejně. Za tmy pod postelí svítila vážka. |
+| 1. | Ela se vůbec nehne. | Ela leží stejně. Za tmy na podlaze pod postelí zářil svíticí znak vážky. |
 | 2. | Ela se zase nehne. | Ela leží stejně. |
 | 3. | Ela vstane a přejde podél příčky do průchodu do šatny. | Postel je prázdná. Provaz vede za příčku a hráči odtamtud slyší dech. |
 
@@ -134,7 +134,7 @@ Hráčům Ela tyhle osoby neprozradí. Hráči si alchymistu mají spojit se zna
 
 ## 4. Postel a znak
 
-**Co je pod postelí:** na podlaze svítí vážka. Vážka je osobní znak služky a pod postelí má dceru chránit. Ela hráčům neřekne, že vážka patří služce. Hráči vážku znají z kříže u brány a z komody v komoře. Vážka má sedm cípů a hráči ji budou znovu kreslit u soudu, proto Ela počká, až hráči obkreslí všech sedm.
+**Co je pod postelí:** na podlaze je svíticí znak vážky. Znak je vytištěný ze svíticího plastu, vypadá jako namalovaný štětcem a ve tmě září. Vážka je osobní znak služky a pod postelí má dceru chránit. Ela hráčům neřekne, že vážka patří služce. Hráči vážku znají z kříže u brány a z komody v komoře. Vážka má sedm cípů a hráči ji budou znovu kreslit u soudu, proto Ela počká, až hráči obkreslí všech sedm.
 
 **[N1] Proč Ela chce vážku pryč:** vážka chrání dceru, a proto vadí strize, která se v dceři probouzí. Když Ela řekne „Ať už ten znak není pode mnou“, mluví z ní striga. Ela na vážku nikdy nešlápne a ve tmě ji obchází. Ela hráčům neřekne, co vážka znamená ani že dceru chrání.
 
@@ -252,7 +252,7 @@ Ela řekne vždy jen jednu větu a pak chvíli mlčí. Skutečnou nápovědu dá
 
 Ela z pokoje neodchází ani mezi skupinami. V areálu jsou vždy dvě skupiny, takže Ela připraví všechno hned, jak první skupina odejde.
 
-- [ ] Ela dlouze nasvítí vážku, pokud vážka svítí jen po nasvícení. Pod postelí se vážka sama nenabije.
+- [ ] Ela dlouze nasvítí svíticí vážku, dokud je postel odsunutá. Pod postelí se vážka sama nenabije.
 - [ ] Ela s průvodcem vrátí postel nad vážku. Vážka zpod postele není vidět.
 - [ ] Ela zapne suchý zip a položí provaz podél příčky.
 - [ ] Ela dá na stolek seznam přísad, záznam se znakem, novou ampulku s krví, čistý papír a tužku.

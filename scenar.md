@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 11:38
+Stav k 31. 12. 2026, 11:42
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -118,7 +118,7 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 
 1. Dcera leží v posteli, vnímá je a mluví normálně. Za kotník je přivázaná provazem.
 2. Upadne do transu a šeptá. Schváleno: třikrát pomalu přejede nehty po rámu postele.
-3. Světla zhasnou, pod postelí se rozsvítí vážka, ochranný znak (rozhodnuto), a nastane úplné ticho. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
+3. Světla zhasnou a nastane úplné ticho. **Na podlaze pod postelí je svíticí znak vážky (rozhodnuto).** Ve tmě září a vypadá jako namalovaný štětcem. Je to ochranný znak. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
 4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
 5. Hráči odsunou postel a obkreslují vážku z podlahy. Za tmy se dcera blíží, za světla uskočí.
 6. **Schváleno:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
@@ -130,7 +130,7 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 - Ela ovládá světlo sama a u posledního zhasnutí nechá provaz povolit jen jednou, jako závěr scény.
 - Ela se hráčů nedotýká a nestojí mezi nimi a dveřmi.
 
-**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Když je přivázaný k noze postele, potřebuje rezervu na její odsunutí. Fosforeskující znak se sám nenabije, před každou skupinou ho Ela nasvítí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš osm sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
+**Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Když je přivázaný k noze postele, potřebuje rezervu na její odsunutí. Svíticí vážka se pod postelí sama nenabije, před každou skupinou ji Ela nasvítí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš osm sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
 
 ### Repliky
 
