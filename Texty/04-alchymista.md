@@ -6,13 +6,13 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 ## Tahák
 
-Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N10]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
+Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N5]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
 
 **Kam s tahákem:** Tanyny má tahák v kožených deskách s nápisem „Receptura“. Alchymista desky nosí v ruce nebo desky opře o stojánek textem k sobě. Když chce hráč do desek nahlédnout, alchymista desky zaklapne: „Do mých receptur smí nahlížet jen dějiny.“
 
 *Dveře na chodbu jsou otevřené. Alchymista stojí u stolu nad kočkou a píská si ukolébavku. Hráči vejdou a alchymista přestane pískat.*
 
-**1. Příchod:** „Pojďte dál, jdete akorát! [N9] Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.“
+**1. Příchod:** „Pojďte dál, jdete akorát! Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.“
 
 *Hráči se představí. Alchymista hráče neposlouchá a ukazuje hráčům sklenice.*
 
@@ -42,17 +42,17 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 **8. Barva:** [N4] Alchymista zavře zkumavku připraveným víčkem a zatřepe: „Žlutá! Pamatujte si žlutou. Až budete vybírat, vyberte žlutou.“
 
-*[N5] Alchymista odnese podnos s kočkou stranou. Pod podnosem leží deník, dopis katovi a protokol. Alchymista si papírů nevšímá.*
+*Alchymista odnese podnos s kočkou stranou. Pod podnosem leží dopis katovi, protokol a [N5] deník. Alchymista si papírů nevšímá.*
 
-**9. Míchání zády:** [N5] „Dokud se sype písek, nesmím od lektvaru zvednout oči. Na nic nesahejte.“ Alchymista otočí hodiny, otočí se k hráčům zády a píská si.
+**9. Míchání zády:** „Dokud se sype písek, nesmím od lektvaru zvednout oči. Na nic nesahejte.“ Alchymista otočí hodiny, otočí se k hráčům zády a píská si.
 
-*Hráči čtou. Alchymista se neotočí, dokud hráči nedočtou. Když hráči alchymistu obviní: „Kdo čteš a nejsi já, stejně neporozumíš.“ Otázka na vévodkyni: [N7] „Vévodkyně byla uspokojivá.“*
+*Hráči čtou. Alchymista se neotočí, dokud hráči nedočtou. Když hráči alchymistu obviní: „Kdo čteš a nejsi já, stejně neporozumíš.“ Otázka na vévodkyni: „Vévodkyně zemřela na horečku. Tak to stojí v knihách.“*
 
-**10. Kámen:** Alchymista vytáhne z kapsy svíticí kámen: [N6] „Můj první úspěch. Ten kámen vám půjčuji, nedávám. Ukažte kámen soudci, ať soudce ví, s kým má tu čest.“
+**10. Kámen:** Alchymista vytáhne z kapsy svíticí kámen: „Tady máte odměnu za pomoc. Ten kámen je můj první úspěch. Ukažte kámen soudci, ať soudce ví, s kým má tu čest.“
 
 *Alchymista zkontroluje, že hráči mají ampulku, kámen a znají žlutou. Hráči jdou ke dveřím.*
 
-**11. Poslední slova:** [N8] „Až se soudce zeptá, kdo tu dívku každou noc léčí, řekněte, že já. Nikdo jiný!“
+**11. Poslední slova:** „Až se soudce zeptá, kdo tu dívku každou noc léčí, řekněte, že já. Nikdo jiný!“
 
 *Průvodce odvede hráče dolů do kuchyně. Alchymista připraví laboratoř pro další skupinu.*
 
@@ -93,7 +93,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Alchymista si píská ukolébavku při otevřených dveřích, takže hráči melodii slyší už z chodby. Je to stejná ukolébavka, jakou si u brány brouká Adél. Hráči vejdou. Alchymista přestane pískat uprostřed tónu.*
 
-> Pojďte dál, pojďte, jdete akorát! [N9] Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.
+> Pojďte dál, pojďte, jdete akorát! Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.
 
 *Hráči se představí. Alchymista mávne rukou.*
 
@@ -218,7 +218,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Tohle je zlom celé scény. Do téhle chvíle se hráči alchymistovi smáli. Teď hráči dostanou čas zjistit, komu pomáhali.*
 
-*[N5] Alchymista zvedne podnos s kočkou a odnese podnos na polici. Na stole pod podnosem leží deník, dopis katovi a rozpracovaný protokol. Alchymista papíry přehlédne.*
+*Alchymista zvedne podnos s kočkou a odnese podnos na polici. Na stole pod podnosem leží dopis katovi, rozpracovaný protokol a [N5] deník. Alchymista papíry přehlédne.*
 
 > Teď to nejdůležitější. Dokud se sype písek, nesmím od lektvaru zvednout oči. Jediná chyba a všechno je ztracené. Na nic mi tu nesahejte.
 
@@ -250,15 +250,13 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 ## 8. Kámen
 
-*Alchymista sáhne do kapsy a vytáhne svíticí kámen. Alchymista kámen chvíli hřeje v dlaních. Poprvé je alchymista opravdu dojatý, ale jen sám sebou. [N6]*
+*Alchymista sáhne do kapsy a vytáhne svíticí kámen. Alchymista kámen chvíli hřeje v dlaních. Poprvé je alchymista opravdu dojatý, ale jen sám sebou.*
 
-> Můj první úspěch. Nosím ten kámen u sebe od prvního pokusu.
+> Tady máte odměnu za pomoc. Ten kámen je můj první úspěch. Nosím ten kámen u sebe od prvního pokusu.
 
-> Ten kámen vám půjčuji, nedávám. Ukažte kámen soudci, ať soudce ví, s kým má tu čest.
+> Ukažte kámen soudci, ať soudce ví, s kým má tu čest.
 
-*Kámen hráči potřebují u soudu. Alchymista dá hráčům kámen vždycky, i když hráči alchymistu obvinili. Alchymista je příliš pyšný na to, aby kámen nechal doma.*
-
-*Když [N6] nebude platit, alchymista dá hráčům kámen jako odměnu: „Za vaše ruce. Ať tam dole vidíte na cestu.“*
+*Kámen hráči potřebují u soudu. Alchymista dá hráčům kámen vždycky, i když hráči alchymistu obvinili. Hráči alchymistovi s lektvarem pomohli a alchymista se chce před soudcem pochlubit.*
 
 ## 9. Odchod
 
@@ -270,7 +268,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Výborně! Skoro bych vás zaměstnal. Teď běžte dolů do kuchyně. Kuchařka tam vaří. To není věda, ale voní to.
 
-*Hráči dojdou ke dveřím. Alchymista za hráči zavolá [N8]:*
+*Hráči dojdou ke dveřím. Alchymista za hráči zavolá:*
 
 > A bratři! Až se soudce zeptá, kdo tu dívku každou noc léčí, řekněte, že já. Nikdo jiný!
 
@@ -285,10 +283,10 @@ Odpovědi platí, dokud hráči nepřečtou deník. Podle nich se hráči mají 
 | Co je té dívce? | „Té dívce chybí jen správná dávka. A trpělivost. Hlavně ostatním.“ |
 | Pomáhá ten lék? | „Lék působí! Každou noc vidím změnu.“ |
 | Co v tom léku je? | „To by vám trvalo pochopit sedm let. A já mám jen tyhle hodiny.“ |
-| Na co zemřela vévodkyně? | [N7] *Alchymista poprvé přestane žertovat a dívá se skrz hráče.* „Vévodkyně byla uspokojivá.“ *Alchymista zase ožije:* „Kde máte ten nákres?“ |
+| Na co zemřela vévodkyně? | „Vévodkyně zemřela na horečku. Tak to stojí v knihách.“ *Alchymista hned změní téma:* „Kde máte ten nákres?“ |
 | Byl jste tu už dřív? | „Géniové přicházejí, když jsou potřeba. Někdy i dvakrát.“ |
 | Co si myslíte o služce? | „Služka vařila té dívce byliny. Byliny! Já jsem studoval a ta služka trhala trávu.“ |
-| Vy jste alchymista? | [N10] „Já jsem doktor. Alchymisté kámen teprve hledají.“ *Alchymista si poklepe na kapsu.* |
+| Vy jste alchymista? | „Já jsem doktor. Alchymisté kámen teprve hledají.“ *Alchymista si poklepe na kapsu.* |
 | Je služka čarodějnice? | „To posuďte vy. Já vím jen to, že mi služka kazila práci.“ |
 | Čí jsou ty kusy těl? | „Moje. Koupil jsem je.“ |
 | Odkud máte ta těla? | „Od dodavatele. Dodavatel je spolehlivý, ale zboží bývá pomačkané.“ |
@@ -327,7 +325,7 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 
 - [ ] Tanyny podá Elišce ve dveřích skladu použitou lahvičku a Eliška vrátí lahvičku na polici.
 - [ ] Tanyny srovná nákresy podle čísel, nákres číslo jedna leží navrchu.
-- [ ] Tanyny položí na stůl deník, dopis katovi a protokol a přikryje papíry podnosem.
+- [ ] Tanyny položí na stůl dopis katovi, protokol a [N5] deník a přikryje papíry podnosem.
 - [ ] Tanyny naplní kočku novou náplní, položí kočku na podnos a zkontroluje vlasec.
 - [ ] Tanyny kápne do víčka zkumavky žluté barvivo a připraví čistou zkumavku.
 - [ ] Tanyny dá do kapsy nový svíticí kámen. Každá skupina si kámen odnáší.
@@ -342,9 +340,4 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 | [N2] | Kočka při pitvě škubne tlapkou, za kterou alchymista táhne vlascem. | Alchymista lekačku vynechá. |
 | [N3] | Alchymista hlasitě volá číslo nákresu a Eliška podle čísla pozná správnou lahvičku. | Eliška musí správnou lahvičku poznat jinak, třeba z popisu hráče u stolu. |
 | [N4] | Žlutá se objeví zatřepáním zkumavky, barvivo je ukryté ve víčku. | Alchymista slovo „žlutá“ jen řekne. |
-| [N5] | Deník, dopis a protokol leží pod podnosem s kočkou. Alchymista papíry odkryje až nakonec a otočí se zády. | Papíry leží volně v laboratoři a hráči je můžou najít kdykoli. |
-| [N6] | Alchymista nosí kámen od prvního pokusu a z pýchy chce, aby hráči kámen ukázali soudci. Na kameni je alchymistův znak. | Alchymista dá kámen hráčům jako odměnu za pomoc. |
-| [N7] | „Vévodkyně byla uspokojivá.“ | Alchymista řekne: „Vévodkyně zemřela na horečku. Tak to stojí v knihách.“ |
-| [N8] | Alchymista se při odchodu hráčů sám pochlubí, že dívku každou noc léčí jen on. Soudce se na to u soudu ptá. | Alchymista se rozloučí větou o kuchyni. |
-| [N9] | Alchymista se hráčům představí: „Jsem zdejší doktor.“ | Alchymista větu vynechá. Že je doktor, vědí hráči od rodičů a od vévody. |
-| [N10] | Na otázku, jestli je alchymista, odpoví narážkou na kámen, který má v kapse. | Alchymista řekne jen: „Já jsem doktor.“ |
+| [N5] | Deník leží pod podnosem spolu s dopisem a protokolem. Dopis pod podnosem Michal schválil, místo pro deník ještě není rozhodnuté. | Deník leží jinde a pod podnosem zůstane jen dopis a protokol. |

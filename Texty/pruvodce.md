@@ -116,7 +116,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Průvodce před dveřmi zkontroluje, že prsten má hráč z komory, protože alchymista do skladu pošle hráče bez prstenu. Ve dveřích průvodce alchymistovi ještě za zády hráčů ukáže na toho, kdo už byl sám. Tanyny průvodce předem napíše, koho do skladu poslat nesmí, a Elišce, jestli se přízrak hráče smí dotknout. Když hráči začnou pracovat, průvodce pomůže Ele vrátit postel nad vážku, zavře dveře a rozhází zámek. Pak se průvodce vrátí ke dveřím laboratoře. Cesta ze skladu na chodbu zůstává volná. Nakonec se průvodce zeptá Elišky, jestli jí není zima.
 
-> **ODCHOD:** Hráči odpověděli, že správná barva je **žlutá**, a alchymista je poslal do kuchyně. Alchymista za hráči ještě volá: „Až se soudce zeptá, kdo tu dívku každou noc léčí, řekněte, že já.“ **[N]**
+> **ODCHOD:** Hráči odpověděli, že správná barva je **žlutá**, a alchymista je poslal do kuchyně. Alchymista za hráči ještě volá: „Až se soudce zeptá, kdo tu dívku každou noc léčí, řekněte, že já.“
 >
 > Hráči mají **kámen** a zpátky i **ampulku**. Hráč ze skladu je s nimi.
 
