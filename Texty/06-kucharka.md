@@ -6,53 +6,49 @@ Zastávka 6, kuchyně v přízemí. Kuchařku hraje Karol, kuchtičku hraje Ver�
 
 ## Tahák
 
-U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]** a **[N2]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [06-kucharka-tahak.pdf](06-kucharka-tahak.pdf).
+U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo dělá mezi číslovanými body. Verze k tisku na jednu stranu A4: [06-kucharka-tahak.pdf](06-kucharka-tahak.pdf).
 
 **Kam s tahákem:** tahák visí nad sporákem mezi utěrkami. Ke sporáku hráči nesmějí, takže tahák nepřečtou. Kuchařka i kuchtička se na tahák podívají, když jdou zamíchat guláš.
 
-*Kuchařka prohledává zásuvky a kuchtička leze po zemi. Kuchtička má lžičku celou dobu v kapse zástěry [N1]. Hráči vejdou.*
+*Kuchařka prohledává zásuvky a kuchtička leze po zemi. Kde je lžička, ví jen kuchtička. Hráči vejdou.*
 
 **1. Příchod:** Kuchařka: „Pohni se, holka, a koukej tu lžičku najít!“ „Szukam łyżeczki! Gdzie jest moja łyżeczka?“ Kuchtička: „Kuchařka hledá lžičku. Hledá!“ Kuchařka hráčům: „Co tu stojíte? Hledejte taky! Lžička s vážkou!“
 
 *Hráči hledají po kuchyni. Kuchařka u hledání mluví a kuchtička přitakává.*
 
-**2. Drby:** Kuchařka o služce: „Tu lžičku mám od té služky. Ta služka že je čarodějnice? Vždyť to je úplný nesmysl! Tak se ta služka snažila pomoct, a teď ji chcete, chudinku, obvinit!“ Pak kuchařka mluví o komtese a o sklepě. O slečně: „Biedne dziecko. To nie jej wina.“
+**2. Drby:** Kuchařka o služce: „Tu lžičku mám od té služky. Ta služka že je čarodějnice? Vždyť to je úplný nesmysl! Tak se ta služka snažila pomoct, a teď ji chcete, chudinku, obvinit!“ O slečně: „Biedne dziecko. To nie jej wina.“ Pak kuchařka mluví o komtese a nakonec o sklepě. U sklepa kuchařka zmlkne a zašeptá: „Cicho! Ona wszystko słyszy.“ Hned nato kuchařka nadává polsky na hrnce.
 
-*[N2] Kuchtička potají třikrát zaškrábe vidličkou o dlaždici pod pracovním stolem. Kuchařka i kuchtička ztuhnou.*
+*Hráči lžičku nenajdou a kuchařka mávne rukou. Hráči si umyjí ruce.*
 
-**3. Škrábání:** Kuchařka šeptem: „Cicho! Ona wszystko słyszy.“ *Ticho, tři vteřiny.* Kuchařka začne nadávat polsky na hrnce a obě ženy pokračují, jako by se nic nestalo.
-
-*Hráči lžičku nenajdou. Kuchařka mávne rukou. Hráči si umyjí ruce.*
-
-**4. Těsto:** Kuchařka: „Tak mi pojďte alespoň pomoct s těstem. Když už jste tady, tak ať jste k něčemu užiteční.“
+**3. Těsto:** Kuchařka: „Tak mi pojďte alespoň pomoct s těstem. Když už jste tady, tak ať jste k něčemu užiteční.“
 
 *Kuchařka postaví na stůl plato s deseti vejci a prázdnou mísu. Kuchtička odnese těsto stranou.*
 
-**5. Vejce:** Kuchařka: „Musíte vybrat to správné. V poslední době snáší slepice zvláštní vejce.“ Kuchtička: „A rozklepnout do mísy! Do těsta ne!“
+**4. Vejce:** Kuchařka: „Musíte vybrat to správné. V poslední době snáší slepice zvláštní vejce.“ Kuchtička: „A rozklepnout do mísy! Do těsta ne!“
 
 *Hráči vybírají vejce. Kuchtička mezitím „najde“ lžičku.*
 
-**6. Lžička:** Kuchařka ukáže lžičku hráčům: „Vidíte? Tuhle jsem hledala!“
+**5. Lžička:** Kuchařka ukáže lžičku hráčům: „Vidíte? Tuhle jsem hledala!“
 
 *Hráči rozklepnou vejce. Žlutý bod je správně, jakýkoli jiný je špatně.*
 
-**7. Špatné vejce:** Kuchařka: „Matko Boska, znowu krew!“ Kuchtička: „Zase krev.“ Po druhém špatném vejci kuchařka: „Dost! Běžte si pro radu.“ Průvodce odvede hráče k nápovědě.
+**6. Špatné vejce:** Kuchařka: „Matko Boska, znowu krew!“ Kuchtička: „Zase krev.“ Po druhém špatném vejci kuchařka: „Dost! Běžte si pro radu.“ Průvodce odvede hráče k nápovědě.
 
 *Mluví se o doktorovi: kuchařka vybuchne „Ten syrop zabija dzieci!“ Kuchtička zbledne: „Ona to tak nemyslela.“*
 
-**8. Správné vejce:** Kuchařka: „Fuj, to jsou mi věci.“ Kuchtička podá hráčům obrázek: „Ten obrázek si vezměte.“
+**7. Správné vejce:** Kuchařka: „Fuj, to jsou mi věci.“ Kuchtička podá hráčům obrázek: „Ten obrázek si vezměte.“
 
 *Hráči si obrázek utřou a schovají. Kuchařka si přitáhne těsto.*
 
-**9. Víno:** Kuchařka: „No nic, já si to těsto radši udělám sama. Aby to bylo ještě dneska. Vy radši zaneste komtese víno, o které si komtesa řekla. Najdete ho ve sklepě. Ale tam já nechodím, dějí se tam divné věci.“
+**8. Víno:** Kuchařka: „No nic, já si to těsto radši udělám sama. Aby to bylo ještě dneska. Vy radši zaneste komtese víno, o které si komtesa řekla. Najdete ho ve sklepě. Ale tam já nechodím, dějí se tam divné věci.“
 
 *Hráči jdou ke dveřím. Kuchařka hráče zastaví a vytáhne ze zástěry svazek bylin.*
 
-**10. Byliny:** Kuchařka potichu: „Schovejte ty byliny. A kdyby se doktor ptal, ty byliny jsou do polévky.“ „Já jsem ten odvar jen vařila. Ta služka mi řekla, co mám dát do hrnce, a nosila ten odvar slečně. Teď ten odvar nemá kdo nosit.“
+**9. Byliny:** Kuchařka potichu: „Schovejte ty byliny. A kdyby se doktor ptal, ty byliny jsou do polévky.“ „Já jsem ten odvar jen vařila. Ta služka mi řekla, co mám dát do hrnce, a nosila ten odvar slečně. Teď ten odvar nemá kdo nosit.“
 
 *Kuchtička se podívá, jestli mají hráči obrázek i byliny. Hráči otevírají dveře.*
 
-**11. Poslední slova:** Kuchtička: „Kdo jde do sklepa, ten si vždycky zpívá.“ Kuchařka kuchtičku okřikne: „Cicho!“
+**10. Poslední slova:** Kuchtička: „Kdo jde do sklepa, ten si vždycky zpívá.“ Kuchařka kuchtičku okřikne: „Cicho!“
 
 *Průvodce odvede hráče do sklepa. Kuchařka a kuchtička připraví kuchyni pro další skupinu.*
 
@@ -63,7 +59,6 @@ U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo 
 - Odsazený text říká kuchařka nebo kuchtička nahlas, jméno je vždy na začátku. Karol ani Verča nemusí text umět slovo od slova, důležité je pořadí a smysl.
 - *Kurzíva* popisuje, co kdo dělá.
 - **(podklady)** označuje větu z původních podkladů, **(scénář)** repliku navrženou ve scénáři. Ostatní repliky jsou nové.
-- **[N1]** a **[N2]** jsou neschválené návrhy, o ostatních už Michal rozhodl. Seznam návrhů je na konci i s tím, co hrát místo nich.
 - Karol a Verča se v mluvení můžou střídat. Když Karol potřebuje pauzu, řekne kuchtička kteroukoli českou větu kuchařky s dovětkem „říká kuchařka“.
 
 ## Kdo jsou kuchařka a kuchtička
@@ -84,7 +79,7 @@ Kuchařka je Polka. Česky mluví Karol běžně, přízvuk má přirozený a ni
 | --- | --- | --- |
 | Kuchařka hledá lžičku | „Szukam łyżeczki! Gdzie jest moja łyżeczka?“ | Hledám lžičku! Kde je moje lžička? |
 | Praskne vejce plné krve | „Matko Boska, znowu krew!“ | Matko Boží, zase krev! |
-| Pod podlahou to zaškrábe | „Cicho! Ona wszystko słyszy.“ | Ticho! Ona všechno slyší. |
+| Kuchařka mluví o sklepě a dostane strach | „Cicho! Ona wszystko słyszy.“ | Ticho! Ona všechno slyší. |
 | Mluví se o doktorovi | „Ten syrop zabija dzieci!“ | Ten sirup zabíjí děti! |
 | Mluví se o slečně | „Biedne dziecko. To nie jej wina.“ | Ubohé dítě. Není to její vina. |
 
@@ -114,7 +109,9 @@ Kuchařka je Polka. Česky mluví Karol běžně, přízvuk má přirozený a ni
 
 ## 2. Hledání a drby
 
-*Hráči lžičku nenajdou, protože kuchtička má lžičku v kapse zástěry [N1]. Hledání trvá jen dvě až tři minuty. Kuchařka přitom mluví a kuchtička přitakává. Pořadí je volné, věta o služce ale musí zaznít vždy.*
+*Kde lžička je, rozhoduje kuchtička: lžička může být schovaná v kuchyni, nebo ji má kuchtička v kapse zástěry. Po první skupině kuchtička uvidí, co se osvědčilo, a podle toho lžičku připraví pro další skupiny. Když lžičku najdou hráči, kuchařka hráče pochválí a část se lžičkou se zahraje hned.*
+
+*Hledání trvá jen dvě až tři minuty. Kuchařka přitom mluví a kuchtička přitakává. Pořadí je volné, věta o služce ale musí zaznít vždy.*
 
 **O služce**
 
@@ -142,21 +139,13 @@ Kuchařka je Polka. Česky mluví Karol běžně, přízvuk má přirozený a ni
 
 > **Kuchařka:** A ze sklepa táhne. Já ve sklepě nebyla ani nepamatuju a nikdo mě tam nedo…
 
-## 3. Škrábání pod podlahou
-
-*Kuchařka uprostřed slova zmlkne, protože to pod podlahou třikrát pomalu zaškrábe. [N2] Zvuk dělá kuchtička: na spodní polici pracovního stolu má dlaždici a vidličku a k polici se skloní, jako by hledala lžičku.*
-
-*Kuchařka i kuchtička ztuhnou a dívají se na podlahu. Kuchařka zašeptá:*
+*Kuchařka uprostřed slova zmlkne, podívá se na podlahu a zašeptá:*
 
 > **Kuchařka:** Cicho! Ona wszystko słyszy. **(scénář)**
 
-*Tři vteřiny je úplné ticho. Pak kuchařka praští pokličkou o hrnec a začne nahlas nadávat polsky, že se guláš připaluje. Kuchtička hned zase hledá. Obě ženy pokračují, jako by se nic nestalo.*
+*Chvíli je ticho. Pak kuchařka praští pokličkou o hrnec a začne nahlas nadávat polsky, že se guláš připaluje. Kuchtička hned zase hledá. Obě ženy pokračují, jako by se nic nestalo.*
 
-*Když se hráči zeptají, co to bylo:*
-
-> **Kuchtička:** To je dům. Dům si sedá.
-
-## 4. Těsto
+## 3. Těsto
 
 *Kuchařka mávne nad lžičkou rukou:*
 
@@ -166,7 +155,7 @@ Kuchařka je Polka. Česky mluví Karol běžně, přízvuk má přirozený a ni
 
 *Hráči si umyjí ruce. Kuchtička si vezme mísu s těstem a kuchařka jde pro vejce.*
 
-## 5. Deset vajec
+## 4. Deset vajec
 
 *Kuchařka postaví před hráče plato s deseti vejci a vedle plata prázdnou mísu. Mísu s těstem kuchtička drží v náručí daleko od hráčů. Jen jedno vejce má žlutý bod, ostatní vejce mají body jiných barev. Uvnitř toho vejce je obrázek pro skládačku ve sklepě.*
 
@@ -174,7 +163,7 @@ Kuchařka je Polka. Česky mluví Karol běžně, přízvuk má přirozený a ni
 >
 > **Kuchtička:** A vejce rozklepněte do mísy! Do těsta ne! Těsto děláme od rána.
 
-*Hráči se radí. Kuchtička mezitím sáhne do kapsy a vykřikne:*
+*Hráči se radí. Když se lžička ještě nenašla, kuchtička lžičku vytáhne a vykřikne:*
 
 > **Kuchtička:** Mám ji! Lžička byla v mouce!
 
@@ -219,7 +208,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 
 > **Kuchtička:** Ten obrázek si vezměte. V kuchyni takové věci nechceme.
 
-## 6. Když přijde řeč na doktora
+## 5. Když přijde řeč na doktora
 
 *Tahle chvíle nemá pevné místo. Nejpozději po správném vejci se kuchtička zeptá hráčů sama: „A co doktor? Dal vám doktor něco vypít?“*
 
@@ -235,7 +224,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 
 > **Kuchtička:** Kuchařka říkala… že sirup je na děti moc sladký.
 
-## 7. Víno pro komtesu
+## 6. Víno pro komtesu
 
 *Kuchařka si přitáhne mísu s těstem:*
 
@@ -243,7 +232,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 >
 > **Kuchařka:** Vy radši zaneste komtese víno, o které si komtesa řekla. Najdete ho ve sklepě. Ale tam já nechodím, dějí se tam divné věci. Tak tam zajděte místo mě. **(podklady)**
 
-## 8. Svazek bylin
+## 7. Svazek bylin
 
 *Hráči jdou ke dveřím. Kuchařka hráče dožene ještě v kuchyni, ohlédne se a vytáhne ze zástěry svazek sušených bylin. Kuchařka poprvé mluví potichu:*
 
@@ -261,7 +250,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 
 *Recept na odvar a dopis o červeném mléku si hráči můžou v kuchyni najít sami. Recept na odvar je zastrčený v otevřené kuchařské knize na lince, dopis o červeném mléku leží pod platem s vejci. Když hráči papíry nenajdou, kuchtička před odchodem hráčů oba papíry „uklidí“ na stůl před hráče.*
 
-## 9. Odchod
+## 8. Odchod
 
 *Hráči otevírají dveře. Kuchtička to řekne úplně samozřejmě, jako by to na zámku věděl každý:*
 
@@ -281,7 +270,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 | Co dělala služka u slečny? | Kuchařka: „Služka držela slečnu za ruku. Někdo slečnu za ruku držet musí.“ |
 | Co je slečně? | *Kuchařka uhne pohledem.* „Slečna je nemocná. A z doktorových léků se slečně lepší není.“ |
 | Na co jsou ty byliny? | Kuchařka: „Do polévky.“ Kuchtička ve stejnou chvíli: „Pro slečnu.“ *Kuchařka se na kuchtičku podívá.* |
-| Co říkáte na doktora? | *Následuje věta o sirupu z části 6.* |
+| Co říkáte na doktora? | *Následuje věta o sirupu z části 5.* |
 | Co je ve sklepě? | Kuchařka: „Ve sklepě je víno. Víc o sklepě vědět nechci.“ |
 | Kdo je „ona“, co všechno slyší? | Kuchtička: „Komtesa. Komtesa všechno slyší.“ *Kuchtička to řekne moc rychle.* |
 | Na co zemřela vévodkyně? | Kuchařka: „Prý na horečku. Já jsem vévodkyni ten týden vařila vývar a vývar se vracel studený.“ |
@@ -308,7 +297,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 - **Nože** jsou po celou scénu uklizené.
 - **„SVĚTLO“** končí scénu hned, ať to řekne kdokoli.
 
-**Karol a Verča předem vyzkouší:** jestli je škrábání slyšet v celé kuchyni a zní zpod podlahy, a jestli jde vejce rozklepnout tak, aby se obrázek nezasekl uvnitř.
+**Karol a Verča předem vyzkouší:** jestli jde vejce rozklepnout tak, aby se obrázek nezasekl uvnitř.
 
 ## Mezi skupinami
 
@@ -316,17 +305,7 @@ Kuchařka ani kuchtička z kuchyně neodcházejí ani mezi skupinami. V areálu 
 
 - [ ] Verča dá na plato nové vejce se žlutým bodem a doplní ostatní vejce do deseti. Žluté vejce leží pokaždé jinde.
 - [ ] Verča umyje mísu na rozklepnutí a utře stůl i podlahu.
-- [ ] Verča si dá lžičku zpátky do kapsy zástěry.
-- [ ] Verča zkontroluje dlaždici a vidličku na spodní polici.
+- [ ] Verča připraví lžičku podle toho, jak hledání dopadlo u předchozí skupiny.
 - [ ] Karol si dá do zástěry nový svazek bylin. Každá skupina si byliny odnáší.
 - [ ] Karol vrátí recept na odvar do kuchařské knihy a dopis o mléku pod plato s vejci.
 - [ ] Karol zkontroluje guláš.
-
-## Neschválené návrhy
-
-| Značka | Návrh | Když návrh neplatí |
-| --- | --- | --- |
-| [N1] | Kuchtička má lžičku celou dobu v kapse, takže lžičku hráči nemůžou najít dřív. | Lžička je schovaná v mouce a kuchtička ji tam najde. Když lžičku najdou hráči, kuchařka hráče pochválí. |
-| [N2] | Škrábání dělá kuchtička vidličkou o dlaždici, takže se nikdo nemusí domlouvat se sklepem. | Škrábání pustí kuchtička z malého reproduktoru u podlahy. |
-
-Ve scénáři je jako návrh vedené i to, kdy kuchařka přechází do polštiny, a samotné polské věty.
