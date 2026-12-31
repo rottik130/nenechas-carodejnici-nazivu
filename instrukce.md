@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 16:10
+Stav k 31. 12. 2026, 16:22
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -151,7 +151,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
 - [ ] Sada sedmi spalitelných artefaktů pro každou skupinu, provedení je v Nutných rekvizitách. Po soudu je průvodce sebere a vrátí hercům, náhradní kusy má každý herec u sebe (rozhodnuto)
-- [ ] Nahrávky: smích panenky do komory, škrábání, dech, podprahový tón, smích, křik a věta alchymisty k soudu
+- [ ] Nahrávky: smích panenky do komory, dech, podprahový tón, smích, křik a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
 
@@ -163,5 +163,5 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Kdo je v lynčujícím davu u soudu?
 - [ ] Kdo u soudu pustí řev strigy z reproduktoru u domu? Uslyší ho i druhá skupina, která čeká v domě.
 - [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
-- [ ] Kdo bude ve sklepě ovládat zvuk škrábání?
+- [ ] Kdo bude ve sklepě pouštět podprahovou hudbu?
 - [ ] Proč vážka chrání? Rozhodnuto je, že vážka je osobní znak služky a ochranný znak pod postelí dcery, znakem covenu je lunice. Návrh: služka chrání dceru vlastním znakem, a když služka zemře, ochrana padne. Michal to probere s kolegy.

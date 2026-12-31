@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 16:10
+Stav k 31. 12. 2026, 16:22
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -273,7 +273,7 @@ Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vej
 Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijdou pro víno a najdou vévodkyni, která měla být mrtvá.
 
 1. Průvodce rozsvítí schody a hráči sejdou do kotelny. Když poslední stojí dole, průvodce na schodech zhasne.
-2. Bedna s vínem je zamčená a striga není vidět, čeká vedle ve skladu uhlí. Je slyšet jen škrábání drápů.
+2. Bedna s vínem je zamčená a striga není vidět, čeká vedle ve skladu uhlí. Je slyšet jen škrábání, které dělá striga sama naživo (rozhodnuto).
 3. Striga vyjde ze skladu uhlí a dá hádanku. Za správnou odpověď vydá klíč od zámečku s ptáčky.
 4. Během toho hráči skládají obrazec z kuřecích kostiček podle obrázku z vejce. Hotový obrazec strigu zažene a striga se schová zpátky do skladu uhlí. Ke klíči obrazec potřeba není.
 5. Když si odběhnou pro nápovědu, striga jim kostičky rozhází. Tom odpověď neprozradí, jen napoví.
@@ -285,7 +285,7 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 
 **Rozhodnuto:** bedna s vínem stojí v kotelně vedle průchodu do skladu uhlí. **Návrh:** kostičky jsou také v kotelně. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
 
-**Světlo a zvuk:** světlo na schodech ovládá průvodce. Zhasne, až když jsou všichni dole, a rozsvítí, než někdo vstoupí na schody. Kdo bude ovládat zvuk, se teprve rozhodne.
+**Světlo a zvuk:** světlo na schodech ovládá průvodce. Zhasne, až když jsou všichni dole, a rozsvítí, než někdo vstoupí na schody. Škrábe sama striga. Kdo pustí podprahovou hudbu, se teprve rozhodne.
 
 **Návrh, proč striga mluví:** říká jen to, co si pamatuje z doby, kdy byla člověkem. Mluví v útržcích, broukne ukolébavku a uprostřed věty zapomene, kam mířila. Před alchymistou vždy mlčela.
 
@@ -303,7 +303,7 @@ Podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s
 
 ### Lekačka
 
-Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga zatím nehybně čeká ve tmě skladu uhlí, dva kroky za průchodem. Když se první z nich dotkne zámku, řekne klidným hlasem hned vedle nich: „To je moje.“ Vyjde, až když hráči od bedny ucouvnou.
+Hráči jdou za škrábáním až k bedně. Jakmile u ní stojí, striga přestane škrábat a nehybně čeká ve tmě skladu uhlí, dva kroky za průchodem. Když se první z nich dotkne zámku, řekne klidným hlasem hned vedle nich: „To je moje.“ Vyjde, až když hráči od bedny ucouvnou.
 
 ### Nápověda
 
