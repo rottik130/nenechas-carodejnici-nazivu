@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 13:12
+Stav k 31. 12. 2026, 13:27
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -234,7 +234,7 @@ Nápověda je společná se zastávkou 4 a dává ji jen herec v přízemí. Hr�
 Nádech po dvou těžkých scénách. Hráči slyší první obhajobu služky od někoho, komu se dá věřit.
 
 1. Kuchařka peskuje kuchtičku kvůli ztracené lžičce s vážkou a zapojí do hledání i hráče.
-2. Lžička byla dar od služky. Kuchtička ji nakonec přinese sama.
+2. Lžička byla dar od služky. Najdou ji hráči, nebo ji nakonec vytáhne kuchtička, podle situace (rozhodnuto).
 3. Hráči vyberou z deseti vajec to se žlutým bodem a rozklepnou ho do mísy, ne do těsta. Vypadne obrázek pro skládačku ve sklepě.
 4. Špatné vejce je plné krve. Po dvou špatných je průvodce pošle k nápovědě.
 5. Kuchařka je pošle do sklepa pro víno pro komtesu.
@@ -256,7 +256,7 @@ Teplo, vůně guláše, praskání, žluté světlo. Jediná místnost, kde se h
 
 ### Lekačka
 
-Jen malá. Uprostřed hovoru to pod podlahou třikrát zaškrábe, obě ženy ztuhnou a pak pokračují, jako by nic. Nadávky v polštině (z podkladů) fungují jako komická úleva hned potom.
+Jen malá. Když se kuchařka v řeči dostane ke sklepu, sama se zarazí a ztichne. Nadávky v polštině (z podkladů) fungují jako komická úleva hned potom. Škrábání pod podlahou tu nezazní (rozhodnuto).
 
 ### Nápověda
 

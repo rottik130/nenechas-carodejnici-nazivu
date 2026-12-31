@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 11:38
+Stav k 31. 12. 2026, 13:27
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -34,7 +34,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 **Jak dávkovat strach.** Po každé silné lekačce následuje klidnější scéna, jinak si hráči zvyknou. Vrcholy jsou čtyři: dcera, přízrak, sklep a les. Kuchyně a začátek u milenky jsou schválně teplé a vtipné, protože po nich sklep a rituál zapůsobí víc.
 
-**Jeden zvuk pro celý zámek.** Škrábání drápů po kameni zazní poprvé u dcery, kde nehty škrábe o postel ona sama. Pak se ozve pod podlahou kuchyně a naplno ve sklepě. U vévody nezazní, protože pod jeho pokojem je kuchyně. Hráči si spojí, že dcera a stvůra ve sklepě dělají stejný zvuk.
+**Jeden zvuk pro dceru i sklep.** Škrábání drápů po kameni zazní poprvé u dcery, kde nehty škrábe o postel ona sama. Naplno se ozve až ve sklepě. U vévody ani v kuchyni nezazní (rozhodnuto). Hráči si spojí, že dcera a stvůra ve sklepě dělají stejný zvuk.
 
 ## Dvě skupiny v areálu
 
