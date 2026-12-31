@@ -91,5 +91,5 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 ## Jak ho použít
 
 - **Kdy ho najdou:** nejlépe až po namíchání lektvaru, jinak poslední zápis prozradí pointu dřív. Může ležet pod kočkou nebo pod stojanem s lahvičkami, který alchymista zvedne až na konci.
-- **Znak:** na deskách je nahoře volné místo, kam patří alchymistův znak. Je to kámen, odkaz na kámen mudrců (rozhodl Michal), kresba se teprve navrhne. Stejný má být na ampulce a na mašli.
+- **Znak:** na deskách je [alchymistův znak](znak-alchymisty.md), kámen mudrců (schválil Michal).
 - **Tisk:** čtyři strany A5 na nažloutlý papír. V areálu jsou dvě skupiny, takže se hodí i náhradní výtisk.

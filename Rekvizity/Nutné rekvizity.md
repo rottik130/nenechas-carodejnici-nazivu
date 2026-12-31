@@ -20,7 +20,7 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 - [ ] Svíčky na baterky, náhradní baterie
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Vytisknout [znak covenu](znak-covenu.md), lunici: velké díly na dveře a stan, šablonu na kůži. Kam přesně patří, je u zastávek 8, 9, 11 a u kostýmů
-- [ ] Znak alchymisty: kámen, odkaz na kámen mudrců. Kresba se teprve navrhne, do té doby netisknout nic, co ho má nést (deník, protokol, dopis katovi, lékařský záznam)
+- [ ] Vytisknout [znak alchymisty](znak-alchymisty.md), kámen mudrců. V deníku, protokolu a dopisu katovi už je, ty stačí vytisknout. Zvlášť je potřeba na lékařský záznam, svíticí kámen a lahvičku od sirupu
 
 ## Nápovědy v přízemí
 
@@ -90,7 +90,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Tmavý závěs do hloubky šatny dcery, průchod zůstane volný **[N]**
 - [ ] Papír a tužka na obkreslení vážky **[S]**
 - [ ] Seznam přísad, poslední neškrtnutá položka „ampulka s krví“
-- [ ] Lékařský záznam se znakem alchymisty
+- [ ] Lékařský záznam se [znakem alchymisty](znak-alchymisty.md). Soubor k tisku zatím není, znak patří nahoru jako v protokolu
 - [ ] Lékařské harampádí, plastové ampulky s barvenou vodou
 - [ ] Špinavá noční košile
 - [ ] Stolek na seznam, záznam a ampulky
@@ -109,7 +109,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Černá barva kočky a vlasec na škubnutí tlapkou **[N]**
 - [ ] Vytištěný deník alchymisty, jeden výtisk navíc
 - [ ] Vytištěný dopis katovi (04-dopis-katovi.pdf)
-- [ ] Rozpracovaný protokol
+- [ ] Vytištěný rozpracovaný protokol (04-protokol.pdf)
 - [ ] Podnos pod kočku, který nepropouští vlhkost a schová pod sebou deník, dopis i protokol **[N]**
 - [ ] Miska na vnitřnosti z kočky, jednorázové rukavice pro hráče **[S]** a utěrky
 - [ ] Neprůhledný kotlík nebo hrnec na lektvar a míchátko
