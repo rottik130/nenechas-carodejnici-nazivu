@@ -168,7 +168,7 @@ Postup je schválený, jen ampulku si Michal vyrobí po svém. Každý druh se d
 - [ ] Lahev „vína“ s hroznovým džusem **[S]**
 - [ ] Vyvařené a vysušené kuřecí kostičky na skládačku, nebo plastové
 - [ ] Měkké dlouhé drápy pro strigu
-- [ ] Stará vidlička a cihla do skladu uhlí na škrábání **[N]**
+- [ ] Nástroj na škrábání do skladu uhlí, vybrat z toho, co je v kotelně
 - [ ] Světlo na schody do sklepa, které průvodce ovládá shora
 - [ ] Prkno s vyrytým nápisem
 - [ ] Lékařský záznam pacientky
