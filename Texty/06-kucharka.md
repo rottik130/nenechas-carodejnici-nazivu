@@ -6,7 +6,7 @@ Zastávka 6, kuchyně v přízemí. Kuchařku hraje Karol, kuchtičku hraje Ver�
 
 ## Tahák
 
-U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]** až **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [06-kucharka-tahak.pdf](06-kucharka-tahak.pdf).
+U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]** až **[N4]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [06-kucharka-tahak.pdf](06-kucharka-tahak.pdf).
 
 **Kam s tahákem:** tahák visí nad sporákem mezi utěrkami. Ke sporáku hráči nesmějí, takže tahák nepřečtou. Kuchařka i kuchtička se na tahák podívají, když jdou zamíchat guláš.
 
@@ -48,11 +48,11 @@ U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo 
 
 *Hráči jdou ke dveřím. Kuchařka hráče zastaví a vytáhne ze zástěry svazek bylin.*
 
-**10. Byliny:** Kuchařka potichu: „Schovejte ty byliny. A kdyby se doktor ptal, ty byliny jsou do polévky.“ [N5] „Ta služka nosila slečně můj odvar každou noc. Teď ten odvar nemá kdo nosit.“
+**10. Byliny:** Kuchařka potichu: „Schovejte ty byliny. A kdyby se doktor ptal, ty byliny jsou do polévky.“ „Já jsem ten odvar jen vařila. Ta služka mi řekla, co mám dát do hrnce, a nosila ten odvar slečně. Teď ten odvar nemá kdo nosit.“
 
 *Kuchtička se podívá, jestli mají hráči obrázek i byliny. Hráči otevírají dveře.*
 
-**11. Poslední slova:** [N6] Kuchtička: „Včera to dole zpívalo.“ Kuchařka kuchtičku okřikne: „Cicho!“
+**11. Poslední slova:** Kuchtička: „Kdo jde do sklepa, ten si vždycky zpívá.“ Kuchařka kuchtičku okřikne: „Cicho!“
 
 *Průvodce odvede hráče do sklepa. Kuchařka a kuchtička připraví kuchyni pro další skupinu.*
 
@@ -63,14 +63,14 @@ U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo 
 - Odsazený text říká kuchařka nebo kuchtička nahlas, jméno je vždy na začátku. Karol ani Verča nemusí text umět slovo od slova, důležité je pořadí a smysl.
 - *Kurzíva* popisuje, co kdo dělá.
 - **(podklady)** označuje větu z původních podkladů, **(scénář)** repliku navrženou ve scénáři. Ostatní repliky jsou nové.
-- **[N1]** až **[N8]** jsou neschválené návrhy. Seznam návrhů je na konci i s tím, co hrát místo nich.
+- **[N1]** až **[N8]** jsou neschválené návrhy, kromě [N5] a [N6], o kterých už Michal rozhodl. Seznam návrhů je na konci i s tím, co hrát místo nich.
 - Karol a Verča se v mluvení můžou střídat. Když Karol potřebuje pauzu, řekne kuchtička kteroukoli českou větu kuchařky s dovětkem „říká kuchařka“.
 
 ## Kdo jsou kuchařka a kuchtička
 
 **Kuchařka** je milá, hlučná paní, která peskuje každého a brání všechny. Hráči mají mít po laboratoři a skladu poprvé pocit, že je tu někdo vítá.
 
-- **Co kuchařka ví a tají:** slečna, tedy dcera vévody, se mění ve strigu. Kuchařka jí vaří bylinkový odvar, který proměnu zpomaluje. Na odvaru se kuchařka domlouvala se služkou.
+- **Co kuchařka ví a tají:** slečna, tedy dcera vévody, se mění ve strigu. Kuchařka pro slečnu vařila bylinkový odvar, který proměnu zpomaluje. Kuchařka vařila odvar podle instrukcí služky a služka odvar nosila slečně. Od služčina zatčení slečna odvar nedostává.
 - **Čemu kuchařka věří:** služka je nevinná a na zámku se všechno pokazilo, když přijel doktor.
 - **Čím kuchařka voní:** mateřídouškou z odvaru [N8].
 - **Čeho se kuchařka bojí:** sklepa. Kuchařka ví, že je tam něco živého, a nechce o tom mluvit.
@@ -259,9 +259,13 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 
 > **Kuchařka:** Schovejte ty byliny. A kdyby se doktor ptal, ty byliny jsou do polévky. **(scénář)**
 
-*[N5] Kuchařka se odmlčí a pak dodá:*
+*Kuchařka se odmlčí a pak dodá:*
 
-> **Kuchařka:** Ta služka nosila slečně můj odvar každou noc. Teď je ta služka zavřená a ten odvar nemá kdo nosit.
+> **Kuchařka:** Já jsem ten odvar jen vařila. Ta služka mi vždycky řekla, co mám dát do hrnce, a každou noc nosila ten odvar slečně. Teď je ta služka zavřená a ten odvar nemá kdo nosit.
+
+*Věta má hráče trochu znejistit: kuchařka služku brání, a přitom přizná, že vařila, co jí služka řekla. Když se hráči ptají, co v odvaru bylo, kuchařka odpoví:*
+
+> **Kuchařka:** Byliny. Já jsem se té služky neptala, já jsem té služce věřila.
 
 *Kuchtička zkontroluje, že hráči mají obrázek i byliny.*
 
@@ -269,9 +273,9 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 
 ## 9. Odchod
 
-*Hráči otevírají dveře. Kuchtička zapomene, že o tom nemá mluvit [N6]:*
+*Hráči otevírají dveře. Kuchtička to řekne úplně samozřejmě, jako by to na zámku věděl každý:*
 
-> **Kuchtička:** Včera to dole zpívalo. **(scénář)**
+> **Kuchtička:** Kdo jde do sklepa, ten si vždycky zpívá.
 
 *Kuchařka kuchtičku okřikne:*
 
@@ -291,6 +295,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 | Co je ve sklepě? | Kuchařka: „Ve sklepě je víno. Víc o sklepě vědět nechci.“ |
 | Kdo je „ona“, co všechno slyší? | Kuchtička: „Komtesa. Komtesa všechno slyší.“ *Kuchtička to řekne moc rychle.* |
 | Na co zemřela vévodkyně? | Kuchařka: „Prý na horečku. Já jsem vévodkyni ten týden vařila vývar a vývar se vracel studený.“ |
+| Proč si máme ve sklepě zpívat? | Kuchtička: „To já nevím. Do sklepa se bez zpívání nechodí.“ |
 | Kdo je komtesa? | Kuchařka: „Komtesa je návštěva. Návštěva, která neodjíždí.“ |
 | Odkud jste? | Kuchařka: „Z Polska. Tam slepice nosí vejce, a ne tohle.“ |
 | Co se vaří? | Kuchtička: „Guláš. Ale ten je až po soudu.“ |
@@ -336,8 +341,6 @@ Kuchařka ani kuchtička z kuchyně neodcházejí ani mezi skupinami. V areálu 
 | [N2] | Škrábání dělá kuchtička vidličkou o dlaždici, takže se nikdo nemusí domlouvat se sklepem. | Škrábání pustí kuchtička z malého reproduktoru u podlahy. |
 | [N3] | Chleba „czerstwy“, který hráči pochopí jako čerstvý. | Kuchařka chleba nepodává. |
 | [N4] | Kuchařce uklouzne polsky, že sirup zabíjí děti. | Kuchařka jen řekne: „O doktorovi v mé kuchyni nemluvte.“ |
-| [N5] | Odvar vařila kuchařka a slečně ho nosila služka. Od služčina zatčení slečna odvar nedostává. | Kuchařka řekne jen větu o polévce. |
-| [N6] | „Včera to dole zpívalo“ jsou poslední slova, než hráči jdou do sklepa. Vévodkyně si tam brouká ukolébavku. | Kuchařka hráčům jen popřeje: „Nezdržujte se tam.“ |
 | [N7] | Recept na odvar je zastrčený v otevřené kuchařské knize na lince, dopis o mléku leží pod platem s vejci. | Papíry leží volně na lince. |
 | [N8] | Kuchařka má v kapse zástěry mateřídoušku a voní po ní. Kdo si pamatuje, co slečna zašeptala („Voníš jako naše kuchařka“), si obě ženy spojí. | Mateřídouška se vynechá, v textu se nic nemění. |
 
