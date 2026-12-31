@@ -18,14 +18,12 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 - [ ] Svíticí páska na schody a hrany
 - [ ] Lékárnička
 - [ ] Svíčky na baterky, náhradní baterie
-- [ ] Vysílačky nebo telefony pro dva průvodce **[N]**
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Vytisknout [znak covenu](znak-covenu.md), lunici: velké díly na dveře a stan, šablonu na kůži. Kam přesně patří, je u zastávek 8, 9, 11 a u kostýmů
 
 ## Nápovědy v přízemí
 
 - [ ] Stolek a židle pro herce s nápovědami, na levý konec chodby v přízemí
-- [ ] Vysílačka nebo telefon pro herce s nápovědami, kvůli lesu a soudu **[N]**
 - [ ] Trvalé světlo na schody mezi patry
 - [ ] Kartičky s nápovědami ve třech stupních **[N]**
 - [ ] Lucerna, která svítí, když je místo obsazené **[N]**
@@ -215,7 +213,7 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 
 - [ ] Petlice na oko na kůlnu, zevnitř jde dveře vždy otevřít **[N]**
 - [ ] Do kůlny židle, deka, termoska a ohřívací polštářky pro služku **[N]**
-- [ ] Do kůlny teplé světlo na baterie a vysílačka **[N]**
+- [ ] Do kůlny teplé světlo na baterie **[N]**
 - [ ] Měkká podložka před soudce, schovaná pod látkou, a chrániče kolen pro služku **[N]**
 - [ ] Světla podél cesty od kůlny k soudu **[N]**
 - [ ] Hnědý pečicí papír a silný fix na vážku **[S]**

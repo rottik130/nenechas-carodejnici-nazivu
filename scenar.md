@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 30. 12. 2026, 22:45
+Stav k 31. 12. 2026, 10:21
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -475,7 +475,7 @@ Jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem
 
 ### Nápověda
 
-Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá vysílačkou nebo telefonem. První stupeň, **schváleno**: „Co mají seznam a panenky společného?“
+Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá přes Messenger. První stupeň, **schváleno**: „Co mají seznam a panenky společného?“
 
 ## 12. Soud (Michal, Anička, pohunci, lynčující dav)
 
@@ -505,7 +505,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 - Hráči se služkou u kůlny nemluví (rozhodnuto). Když na ni někdo zavolá, neodpoví a pohunci ho pošlou dál: „S obviněnou se nemluví. Soudce čeká.“
 - Hráči jdou z lesa kolem kůlny. Ve škvírách je vidět slabé teplé světlo a služka si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
-- Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a vysílačku a oba pohunci stojí hned přede dveřmi, takže ji pořád slyší.
+- Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a telefon s Messengerem a oba pohunci stojí hned přede dveřmi, takže ji pořád slyší.
 - Uvnitř má židli, deku, teplé oblečení pod kostýmem, termosku a ohřívací polštářky. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
 - Skutečný oheň u soudu hoří daleko od kůlny.
 - Mezi skupinami se Anička vrací do kůlny, až když je zahrada prázdná.

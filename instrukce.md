@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 30. 12. 2026, 22:44
+Stav k 31. 12. 2026, 10:21
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -39,7 +39,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve své místnosti. Co se má z jiné postavy ozvat jinde, jde z reproduktoru. Mezi místnostmi chodí jen průvodci a kněz, který je putovní už v podkladech.
 
-**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce vysílačkou nebo telefonem, ne hodiny.
+**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce přes Messenger, ne hodiny.
 
 - **Vesničan:** druhá skupina projde kolem klece dřív, než první přijde k mučírně. Než průvodce přivede svou skupinu ke kleci, ověří u druhého, že je volná.
 - **Kněz:** nejdřív odbaví první skupinu v mučírně a u lana, pak jde k dceři. Když nestihne dojít, scéna u dcery proběhne bez něj.
@@ -112,7 +112,7 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 | 9. Mučírna | Ptají se pořád jen na služku | „Na koho jste se jí ještě nezeptali?“ (schváleno) |
 | 11. Les, přes průvodce | Nevědí, co se seznamem a panenkami | „Co mají seznam a panenky společného?“ (schváleno) |
 
-Návrh pro les a soud: odtamtud se hráči nevracejí. Průvodce se herce zeptá vysílačkou nebo telefonem a nápovědu jim předá. Než skupina od alchymisty odejde pro nápovědu, alchymista zastaví sypací hodiny.
+Návrh pro les a soud: odtamtud se hráči nevracejí. Průvodce se herce zeptá přes Messenger a nápovědu jim předá. Než skupina od alchymisty odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
 ## Kněz (Paladin): kdy vstupuje do scén
 
