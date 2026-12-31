@@ -155,13 +155,4 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 
 ## Co zbývá rozhodnout
 
-- [ ] Platí zbylé dvě opravy děje z tabulky nahoře (mlčení strigy a znak na kameni)? Dva příjezdy alchymisty, sirup a otázka soudce už jsou schválené.
-- [ ] Je lesní čarodějnice matkou milenky?
-- [ ] Kolik lidí je v jedné skupině a kolik skupin se za večer vystřídá?
-- [ ] Soudí každá skupina zvlášť? Scénář s tím teď počítá, protože skupiny jdou za sebou.
-- [ ] Hraje hasič u soudu pohunka, nebo součást lynčujícího davu?
-- [ ] Kdo je v lynčujícím davu u soudu?
-- [ ] Kdo u soudu pustí řev strigy z reproduktoru u domu? Uslyší ho i druhá skupina, která čeká v domě.
-- [ ] Jaké hádanky dá striga ve sklepě? Nesmí narušovat děj.
-- [ ] Kdo bude ve sklepě pouštět podprahovou hudbu?
-- [ ] Proč vážka chrání? Rozhodnuto je, že vážka je osobní znak služky a ochranný znak pod postelí dcery, znakem covenu je lunice. Návrh: služka chrání dceru vlastním znakem, a když služka zemře, ochrana padne. Michal to probere s kolegy.
+Všechny otevřené otázky a návrhy jsou na jednom místě v souboru [Nejasnosti a návrhy](nejasnosti-a-navrhy.md). Tam se píšou i odpovědi ze schůzek.
