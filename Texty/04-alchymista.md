@@ -24,7 +24,7 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 *Alchymista kápne trochu krve do lektvaru a ampulku hned vrátí hráčům.*
 
-**4. Rozdělení:** „Chybí mi ještě jedna přísada. Přísada je ve skladu a ve skladu je tma.“ Alchymista vybere jednoho hráče do skladu. Druhému hráči alchymista dá nákres: „Vy budete jeho oči. Popisujte tvar.“
+**4. Rozdělení:** „Chybí mi ještě jedna přísada. Přísada je ve skladu a ve skladu je tma.“ Alchymista vybere do skladu hráče, který nemá prsten a na kterého průvodce za zády hráčů neukázal. Druhému hráči alchymista dá nákres: „Vy budete jeho oči. Popisujte tvar.“
 
 *Hráč ve skladu hledá lahvičku po hmatu. Dveře skladu zůstanou pootevřené. Alchymista zavolá [N3] „Nákres číslo jedna!“ a otočí hodiny.*
 
@@ -139,7 +139,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Chybí mi ještě jedna přísada. Ta přísada je ve skladu. Do skladu nechodím, ve skladu je tma a já mám příliš cenné oči.
 
-*Alchymista si hráče prohlédne a na jednoho hráče ukáže. Když se hráč tmy opravdu bojí, alchymista vybere jiného hráče, nebo dá hráči slabou svíticí tyčinku.*
+*Alchymista si hráče prohlédne a ukáže na hráče, který nemá prsten. Hráč s prstenem už byl sám v komoře u vévody, proto do skladu nejde, ani když se sám hlásí. Průvodce stojí ve dveřích a nenápadně ukáže za zády hráčů na toho, kdo už byl sám. Průvodce Tanyny předem napíše, když do skladu nesmí ještě někdo další. Když se hráč tmy opravdu bojí, alchymista vybere jiného hráče, nebo dá hráči slabou svíticí tyčinku.*
 
 > Vy máte chytré prsty. Vy půjdete do skladu a budete hledat po hmatu.
 

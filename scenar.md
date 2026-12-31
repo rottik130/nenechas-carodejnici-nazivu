@@ -79,12 +79,12 @@ Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči p�
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a jednoho hráče pošle do komory na chodbě.
+2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě.
 3. Hráč v komoře najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
 4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
 5. Slovo otevře hlavolam v komodě a v něm je prsten.
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
-7. Vévoda prsten vrátí, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
+7. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
 ### Instrukce pro herce
 
@@ -155,7 +155,7 @@ Skupinu pošlete k herci v přízemí, když hráče nenapadne odsunout postel, 
 Skutečný viník je zábavný, ochotný a trochu trapný. Před hráči vystupuje jako doktor (rozhodnuto). Hráči se mu mají smát, aby je u soudu zamrazilo.
 
 1. Přivítá je, že jdou akorát, a chlubí se, kolik lidí už zachránil.
-2. K „léčivému“ lektvaru mu chybí přísada. Jednoho hráče pošle do skladu k přízraku.
+2. K „léčivému“ lektvaru mu chybí přísada. Do skladu k přízraku pošle hráče, který nemá prsten, tedy jiného než do komory (rozhodnuto).
 3. Druhý hráč zůstane, podle nákresu popisuje lahvičku a přitom pomáhá pitvat kočku.
 4. Běží sypací hodiny. Když čas dojde, dostanou jiný nákres a začínají znovu.
 5. Alchymista odlije trochu krve do lektvaru a ampulku vrátí.
@@ -268,7 +268,7 @@ Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vej
 
 Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijdou pro víno a najdou vévodkyni, která měla být mrtvá.
 
-1. Průvodce rozsvítí schody a hráči sejdou do kotelny. Teprve dole světlo zeslábne.
+1. Průvodce rozsvítí schody a hráči sejdou do kotelny. Když poslední stojí dole, průvodce na schodech zhasne.
 2. Bedna s vínem je zamčená a striga není vidět, čeká vedle ve skladu uhlí. Je slyšet jen škrábání drápů.
 3. Striga vyjde ze skladu uhlí a dá hádanku. Za správnou odpověď vydá klíč od zámečku s ptáčky.
 4. Během toho hráči skládají obrazec z kuřecích kostiček podle obrázku z vejce. Hotový obrazec strigu zažene a striga se schová zpátky do skladu uhlí. Ke klíči obrazec potřeba není.
@@ -281,13 +281,13 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 
 **Návrh:** bedna s vínem i kostičky jsou v kotelně, bedna naproti průchodu do skladu. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
 
-**Světlo a zvuk:** světlo na schodech ovládá průvodce. Kdo bude ovládat zvuk, se teprve rozhodne.
+**Světlo a zvuk:** světlo na schodech ovládá průvodce. Zhasne, až když jsou všichni dole, a rozsvítí, než někdo vstoupí na schody. Kdo bude ovládat zvuk, se teprve rozhodne.
 
 **Návrh, proč striga mluví:** říká jen to, co si pamatuje z doby, kdy byla člověkem. Mluví v útržcích, broukne ukolébavku a uprostřed věty zapomene, kam mířila. Před alchymistou vždy mlčela.
 
 **Hádanky strigy se teprve domyslí.** Podklady jejich znění neobsahují a nesmí narušovat děj.
 
-**Bezpečí:** schody mají světlo, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Pokud je v kotelně skutečný kotel, hráči k němu ani k horkým trubkám nesmějí mít přístup. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
+**Bezpečí:** schody mají při chůzi vždy rozsvíceno, zábradlí a svítící pásku a lekačka přijde až na rovné zemi. Drápy jsou z pěny nebo měkkého plastu. Kostičky vyvařte, vybělte a usušte, nebo použijte plastové. Průvodce zůstává nahoře u otevřených dveří. Pokud je v kotelně skutečný kotel, hráči k němu ani k horkým trubkám nesmějí mít přístup. Striga má pod kostýmem teplé oblečení a mezi skupinami odpočívá dole na židli s dekou a termoskou.
 
 ### Repliky
 

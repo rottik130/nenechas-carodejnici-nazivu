@@ -55,7 +55,7 @@ Samotné větvičky panenky razítkovat nejdou, znak proto patří na papírovou
 3. Hladká podložka s tenkou vrstvou lepidla, vrstva 0,2 mm, plná výplň, bez podpěr. Vzorovaná podložka by dala zrnitý otisk.
 4. Razítko přilepte oboustrannou páskou rubem na rovný špalík. Velké potřebuje desku aspoň 13 × 13 cm.
 
-**Ampulka:** špalík s malým razítkem položte na stůl vzorem nahoru, vzor naneste inkoustem a ampulku po něm jednou pomalu přejeďte. Razítkujte ještě před voskováním, na vosku inkoust nedrží. Inkoust nechte úplně zaschnout, ampulka přijde u soudu do ohně. Na bambusu se vyhněte kolénku.
+**Ampulka:** špalík s malým razítkem položte na stůl vzorem nahoru, vzor naneste inkoustem a ampulku po něm jednou pomalu přejeďte. Inkoust nechte úplně zaschnout, ampulka přijde u soudu do ohně. Vážku otiskněte na stěnu mimo kolénko.
 
 **UV inkoust:** razítkovat s ním jde. Běžné [UV inkousty](https://www.colop.com/us/ultraviolet-ink-804) jsou určené hlavně na papír a podobné savé povrchy, svítí pod lampou kolem 370 nm. Na lakované dno komody by se rozmazal, proto znak otiskněte na papír a papír do komody vlepte. Vyzkoušejte ho s lampou, kterou dostane hráč.
 
