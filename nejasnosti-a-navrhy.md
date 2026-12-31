@@ -216,20 +216,11 @@ Soud má na starosti Michal, jsou tu proto jen body, které už otevřené jsou.
 **12.1 Platí postup upálení?** Služka v plášti s kapucí zmizí za zástěnou. U kůlu stojí figurína ve stejném plášti, do té doby schovaná pod plachtou. Hráč zapálí žlab se dřevem před figurínou a ta sama nehoří. Zapaluje se, až když služka domluvenou větou potvrdí, že je v bezpečí. Živý člověk na hranici nikdy nestojí. Vzdálenosti musí potvrdit hasič. Celý postup je v [návrhu](https://claude.ai/artifact/9sMiqniHRRzZBL25hs7ynS).
 - Rozhodnutí:
 
-**12.2 Hraje hasič pohunka, nebo muže z davu?** Návrh: muže z davu, protože pohunci mají při upálení práci se služkou a s pochodní.
-- Rozhodnutí:
-
-**12.3 Kdo je v lynčujícím davu?**
-- Rozhodnutí:
-
-**12.4 Kdo pustí řev strigy z reproduktoru u domu?** Uslyší ho i druhá skupina, která čeká v domě.
-- Rozhodnutí:
-
-**12.5 Soudí se každá skupina zvlášť?** Scénář s tím teď počítá.
-- Rozhodnutí:
-
 **12.6 Zůstane konec, když hráči nevinného spálí?** Řev strigy, výkřik služky, dav ji upálí a nakonec smích. Teď platí jen „zatím“.
 - Rozhodnutí:
 
-**12.7 Je záměr, že ochranná vážka dokončí rituál čarodějnice?** Hráči kreslí znak, který má chránit. Když pak služku odsoudí, podle scénáře tím rituál dokončí.
+**12.8 Má dav zmlknout, když soudce pokládá svou otázku?** Dav jinak během soudu vykřikuje drby. Návrh: ano, aby otázku všichni slyšeli.
+- Rozhodnutí:
+
+**12.9 Platí výkřiky davu?** Jsou vybrané z pomluv, které už ve hře zazněly, a jejich seznam je ve [scénáři](scenar.md#12-soud-michal-anička-pohunci-lynčující-dav).
 - Rozhodnutí:

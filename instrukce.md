@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 16:22
+Stav k 31. 12. 2026, 16:48
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -81,7 +81,7 @@ Hráči vstoupí shora do vchodu a projdou do předsíně, kde je klec s vesnič
 - **Klec za závěsem:** mezi vchodem a předsíní nejsou dveře. Závěs v průchodu už visí (schváleno) a schová vesničana, dokud hráči mluví s rodiči, jinak by lekačka u klece nefungovala.
 - **Mučírna sousedí s milenkou.** Dokud je skupina u milenky, kat i vězeňkyně jsou potichu.
 - **Vesničan po mučírně:** klec je hned naproti dveřím katovny, takže druhé setkání vyjde samo cestou ven.
-- **V tunelu, v lese a na zahradě je dohromady vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
+- **V tunelu, v lese a na zahradě je dohromady vždy jen jedna skupina.** Les a soud jsou blízko sebe a další hráči by slyšeli rozsudek. Každá skupina má soud zvlášť (rozhodnuto) a druhá skupina čeká s knězem v domě, dokud první u soudu neskončí. Okna do zahrady zůstanou při soudu zavřená.
 - **Chodbička k zahradě:** kněz tu hráče připne k lanu a na dveřích ven je lunice, znak covenu. Lana, karabiny a opasky můžou být v komoře. WC je mimo hru.
 - **Nápověda na konci chodby** neleží nikomu v cestě, společný je jen kousek chodby u schodů. Potkat se tam může jen druhá skupina, která jde z patra pro nápovědu, s první, která odchází od milenky. Průvodce v patře se proto nejdřív ozve a počká, dokud první skupina není v mučírně nebo nezůstává u milenky za zavřenými dveřmi.
 - **Nápověda potichu:** dveře do kuchyně i k milence jsou hned vedle. Herec proto podá kartičku s nápovědou a nahlas mluví co nejméně. Oboje dveře jsou zavřené a milence hraje gramofon.

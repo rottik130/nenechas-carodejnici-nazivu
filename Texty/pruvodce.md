@@ -187,7 +187,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 ### 12. Soud
 
-**Co se tu děje:** Pohunci přivlečou služku před soudce. Hráči nakreslí vážku a na jejích sedm konců položí sedm artefaktů. Potom rozhodnou: služku odsoudí, nebo spálí artefakt toho, koho považují za viníka.
+**Co se tu děje:** Pohunci přivlečou služku před soudce. Hráči nakreslí vážku a na jejích sedm konců položí sedm artefaktů. Potom rozhodnou: služku odsoudí, nebo spálí artefakt toho, koho považují za viníka. Když se neshodnou, platí většina. Dav při tom vykřikuje drby, a když hráči váhají moc dlouho, odsoudí služku za ně.
 
 **Průvodce:** Než hráči předstoupí před soudce, průvodce spočítá všech sedm artefaktů, připomene hráči s prstenem, aby prsten sundal, a zkontroluje papír s vážkou. Během soudu průvodce stojí stranou a mlčí.
 

@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [02-smich-panenky.mp3](02-smich-panenky.mp3) (0:03) | V komoře na chodbě, při každém stisknutí vypínače | Krátký dětský smích |
 | [12-odsouzena-sluzka.mp3](12-odsouzena-sluzka.mp3) (0:12) | U soudu, když hráči odsoudí služku | Ďábelský smích a po něm „Děkuji za pomoc, hlupáci. Teď už nás nic nezastaví.“ |
-| [12-rev-strigy.mp3](12-rev-strigy.mp3) (0:07) | Z reproduktoru u domu, po chvíli ticha, když hráči u soudu spálí artefakt někoho nevinného | Řev strigy, zvíře i žena zároveň, který přejde v úpění. Beze slov. |
+| [12-rev-strigy.mp3](12-rev-strigy.mp3) (0:07) | U soudu, po chvíli ticha, když hráči u soudu spálí artefakt někoho nevinného | Řev strigy, zvíře i žena zároveň, který přejde v úpění. Beze slov. |
 | [12-spaleny-nevinny.mp3](12-spaleny-nevinny.mp3) (0:07) | U soudu ve stejném konci, až po upálení služky | Jen ďábelský smích, stejný jako v předchozí nahrávce |
 | [12-spalena-masle-nebo-panenka.mp3](12-spalena-masle-nebo-panenka.mp3) (0:17) | U soudu, když hráči spálí mašli milenky nebo panenku z lesa | Smích se změní v bolestivý skřek a alchymista řekne: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ |
 

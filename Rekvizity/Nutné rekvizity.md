@@ -236,9 +236,8 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Hořící kříž, hotový z minulé únikovky
 - [ ] Kovový koš nebo ohniště na pálení artefaktů
 - [ ] Hasicí přístroj a kbelík vody, na dosah hasiče, který u soudu hraje
-- [ ] Reproduktor k Michalovu telefonu, na zahradu, tedy na baterii
-- [ ] Druhý, hlasitý reproduktor u domu na řev strigy
-- [ ] Nahrávky ze složky Zvuky stažené v telefonu: odsouzená služka, spálený nevinný a spálená mašle nebo panenka, k tomu řev strigy pro reproduktor u domu (dobrý konec je bez zvuku)
+- [ ] Hlasitý reproduktor na baterii k Michalovu telefonu, jediný u soudu. Stojí u soudce, který sedí mezi hráči a domem
+- [ ] Nahrávky ze složky Zvuky stažené v telefonu: odsouzená služka, spálený nevinný a spálená mašle nebo panenka, k tomu řev strigy (dobrý konec je bez zvuku)
 
 ## Kostýmy
 
@@ -252,6 +251,7 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 - [ ] Dvě šňůrky do 3 mm k přívěskům se zapínáním, které se tahem samo rozepne
 - [ ] Barva na obličej a tělo na znaky na kůži, tenký štětec a odličovač
 - [ ] Dva pohunci: tmavé haleny nebo pláště, kukly nebo kapuce
+- [ ] Tři lidé z lynčujícího davu: prosté venkovské oblečení **[N]**
 - [ ] Manželé: prosté venkovské oblečení, šátek pro Adél
 - [ ] Alchymista: dlouhý plášť nebo zástěra, brýle
 - [ ] Kuchařka a kuchtička: zástěry

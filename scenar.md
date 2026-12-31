@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 16:22
+Stav k 31. 12. 2026, 16:48
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -489,18 +489,19 @@ Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá přes 
 
 ### Co se stane
 
-Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
+Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu. Každá skupina má soud zvlášť (rozhodnuto).
 
 1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soudce sedí za stolem, ideálně na stupínku, aby byl nad hráči (rozhodnuto). Soud začíná.
 2. Hráči musí nakreslit znak zpod postele, tedy ochrannou vážku se sedmi konci, a na každý konec položit jeden ze sedmi artefaktů (rozhodnuto).
 3. **Schváleno, podle situace:** služka odhrne rukáv a hráči uvidí vážku vedle lunice, znaku covenu.
 4. Než se hráči rozhodnou, soudce jim vždy položí svou otázku (schváleno, celé znění je v Replikách). Potom hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
+5. **Když se hráči neshodnou (rozhodnuto):** soudce řekne „Církev mluví jedním hlasem.“ a rozhodne většina. Když váhají moc dlouho, soudce je popožene. Potom převezme iniciativu dav a služku odsoudí na základě drbů, takže nastane konec s odsouzenou služkou.
 
 **Konce**
 
 | Rozhodnutí hráčů | Co se stane |
 | --- | --- |
-| Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. |
+| Odsoudí služku | Vzplane kříž a ozve se ďábelské zachechtání. Hráči právě dokončili rituál čarodějnice z lesa. Je to trest za odsouzení špatného člověka (rozhodnuto). Stejně hra skončí, když služku za váhající hráče odsoudí dav. |
 | Spálí artefakt někoho nevinného | (platí zatím) Chvíli je ticho a pak se od domu ozve řev strigy. Služka vykřikne: „Vy jste to celé pokazili! Teď bude celý kraj navždy prokletý!“ Dav začne řvát, pohunci služku odtáhnou, vzplane kříž a dav ji upálí. Nakonec zazní ďábelský smích. |
 | Spálí mašli nebo panenku | Smích se rychle změní v bolestivý skřek. Pak se ozve hlas alchymisty: „Výborně! Děkuji vám za pomoc. Teď už mě vůbec nic nebrzdí a zásluhy budou jen mé.“ Coven padl, dívka zachráněná není. |
 | Spálí artefakt alchymisty | Služka poklekne a poděkuje za záchranu dcery. „Teď už bude snazší bojovat proti čarodějnicím.“ |
@@ -509,7 +510,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 ### Instrukce pro herce
 
-**Kůlna jako cela, návrh**
+**Kůlna jako cela (schváleno)**
 
 - Hráči se služkou u kůlny nemluví (rozhodnuto). Když na ni někdo zavolá, neodpoví a pohunci ho pošlou dál: „S obviněnou se nemluví. Soudce čeká.“
 - Hráči jdou z lesa kolem kůlny. Uvnitř svítí žárovka na stropě, takže služku zahlédnou za pohunky, a slyší, jak si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
@@ -518,7 +519,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Skutečný oheň u soudu hoří daleko od kůlny.
 - Mezi skupinami se Anička vrací do kůlny, až když je zahrada prázdná.
 
-**Jak služku táhnout, návrh.** Má to vypadat hrubě, ale tempo určuje Anička a jde celou dobu po vlastních.
+**Jak služku táhnout (schváleno).** Má to vypadat hrubě, ale tempo určuje Anička a jde celou dobu po vlastních.
 
 - Každý pohunek ji jednou rukou podepře v podpaží a druhou drží za předloktí. Nikdy netahají za zápěstí, vlasy, krk ani kostým.
 - Hrubost hraje ona: vzpírá se, podlamuje kolena a křičí. Pohunci funí a hubují, ale nezrychlují.
@@ -527,9 +528,9 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Cesta od kůlny k soudu je rovná, bez kamenů a kabelů a osvětlená. Hráči stojí alespoň dva metry stranou.
 - Když Anička dvakrát stiskne pohunkovi ruku, oba hned zastaví. Stop slovo platí i tady. Před hrou to jednou projděte pomalu a za světla.
 
-**Lynčující dav (rozhodnuto):** dav křičí před začátkem soudu a po jeho konci. Během soudu dav mlčí. **Návrh:** na konci dav začne křičet, až dozní nahrávka nebo až služka domluví, aby je nepřekřičel. Když hráči spálí nevinného, dav začne řvát hned po výkřiku služky (platí zatím).
+**Lynčující dav (rozhodnuto):** dav jsou tři zajištění lidé, jeden z nich je hasič, a po přivedení služky se k nim přidají oba pohunci. Dav křičí před začátkem soudu a vykřikuje drby, i když hráči předkládají důkazy nebo váhají. Znovu křičí hned po vynesení rozsudku. Na soudcův pokyn dav ztichne a teprve potom zazní nahrávka nebo promluví služka, aby je nepřekřičel. Když hráči spálí nevinného, dav začne řvát hned po výkřiku služky (platí zatím).
 
-**Zvuky ke koncům.** Soudce pustí nahrávku z telefonu ve chvíli, kdy artefakt spadne do ohně, nebo hned po odsouzení služky. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná. Výjimkou je spálený nevinný: po chvíli ticha zazní nejdřív řev strigy z druhého reproduktoru u domu a smích až po upálení služky.
+**Zvuky ke koncům.** Soudce sedí mezi hráči a domem a všechny nahrávky pouští z telefonu do jediného reproduktoru u soudu (rozhodnuto). Pustí je, jakmile dav po rozsudku na jeho pokyn ztichne. Každý konec se zvukem je jeden soubor a nic se během něj nepřepíná. Výjimkou je spálený nevinný: po chvíli ticha zazní nejdřív řev strigy, který hráči slyší směrem od domu, a smích až po upálení služky.
 
 | Nahrávka | Co zazní | Kdy mluví služka |
 | --- | --- | --- |
@@ -544,15 +545,26 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 - Artefakty se opravdu pálí (rozhodnuto). Hráči hodí do ohně ten, který vybrali. Žádný artefakt proto nesmí být z plastu ani z uzavřeného skla. Jak je vyrobit, je v Nutných rekvizitách.
 - Upálení služky se jen naznačí: zhasne se, ozve se praskání a rozsvítí se oranžové světlo. Anička je v tu chvíli už stranou.
 - Hořící kříž je skutečný, hotový a vyzkoušený z minulé únikovky (rozhodnuto). Artefakty se pálí jen venku, v ohništi nebo kovovém koši, alespoň tři metry od lidí a kostýmů a daleko od stanu.
-- Nic se nepolévá lihem ani benzinem. Na oheň dohlíží profesionální hasič, který u soudu zároveň hraje (rozhodnuto). Bude to pohunek, nebo součást lynčujícího davu, a v obou případech stojí u ohně. Hasicí přístroj a kbelík vody má pořád na dosah, zapaluje se, až když je u ohně, a dokud hoří, neodchází od něj. Když je potřeba zasáhnout, přestane hrát.
+- Nic se nepolévá lihem ani benzinem. Na oheň dohlíží profesionální hasič, který u soudu zároveň hraje (rozhodnuto). Je to jeden ze tří lidí z davu (rozhodnuto) a stojí u ohně. Hasicí přístroj a kbelík vody má pořád na dosah, zapaluje se, až když je u ohně, a dokud hoří, neodchází od něj. Když je potřeba zasáhnout, přestane hrát.
 
 ### Repliky
 
 **Otázka soudce, schváleno. Musí zaznít vždy, dřív než se hráči rozhodnou:** „Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho.“
 
-**Návrh**
+**Schváleno**
 
-- Soudce na každý důkaz: „To mohl napsat kdokoli. I vy.“
+- Soudce, když se hráči neshodnou: „Církev mluví jedním hlasem.“
+- Soudce důkazy hráčů nijak nezpochybňuje (rozhodnuto).
+
+**Dav, výkřiky z pomluv, které už ve hře zazněly (výběr a znění jsou návrh)**
+
+- „Stála u okna, když to dítě přestalo dýchat!“ (od Adél a Tondy)
+- „Křikli na ni a pak už tam seděla jen kočka!“ (od Tondy)
+- „Na trhu nás zdravila! Kdo by to do ní řekl!“ (od Tondy)
+- „Vévoda ji u své dcery přistihl sám!“ (od vévody)
+- „Co to té dívce nosila za odvar?“ (od vévody)
+- „Nosí stejné znamení jako ty čarodějnice!“ (od vězeňkyně)
+- „Vždycky se chová tak mile a vždycky jí to projde!“ (od vězeňkyně)
 
 **Schváleno, zazní podle situace**
 
@@ -561,7 +573,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 ### Atmosféra
 
-**Schváleno:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba. Dav křičí jen před začátkem soudu a po jeho konci, během soudu je ticho a je slyšet každý krok.
+**Schváleno:** zahrada je potmě, svítí jen cesta od kůlny a místo soudu. Nikde nehraje hudba. Dav křičí před začátkem soudu a hned po rozsudku a během soudu vykřikuje drby (rozhodnuto).
 
 ### Lekačka
 
