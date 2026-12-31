@@ -110,7 +110,7 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 
 > Vy máte klidné oči. Vy tam půjdete za mě. U dveří komory je knoflík. Dokud ten knoflík budete držet, lampa vám ukáže, co oko nevidí. Dobře se dívejte.
 
-*Knoflík rozsvítí UV lampu v komoře a zároveň světlo ve vévodově šatně (rozhodnuto). O světle v šatně vévoda hráčům neřekne, hráči si ho mají všimnout sami. Znění věty o knoflíku je návrh.*
+*Knoflík rozsvítí UV lampu v komoře a zároveň světlo ve vévodově šatně (rozhodnuto). Při stisknutí knoflíku se navíc rozesměje panenka, která v komoře sedí (rozhodnuto). O světle v šatně ani o panence vévoda hráčům neřekne. Znění věty o knoflíku je návrh.*
 
 *Vybraný hráč odejde do komory. Vévoda si hned zavolá ostatní hráče k sobě ke stolu. Hráči u stolu stojí čelem k průchodu do šatny a v šatně je zatím tma (rozhodnuto, že hráči musí rozsvícení vidět).*
 
@@ -127,7 +127,7 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 3. Hráči v pokoji složí z velkých písmen ve svitku slovo STRIGA.
 4. Hráč v komoře pustí knoflík, protože na hlavolam potřebuje obě ruce. S hlavolamem si hráč stoupne k pootevřeným dveřím, kam je vidět z chodby. Slovem STRIGA hráč v komoře otevře hlavolam. V hlavolamu je prsten. Stejné slovo pak hráčům otevře i pokoj dcery.
 
-*Šatna a komora mají společnou stěnu. Když na sebe hráči přes stěnu volají, vévoda dělá, že hráče neslyší.*
+*Šatna a komora mají společnou stěnu. Když na sebe hráči přes stěnu volají, vévoda dělá, že hráče neslyší. Stejně tak vévoda dělá, že neslyší smích panenky z komory (návrh).*
 
 ### Když si hráči nevědí rady
 
@@ -255,6 +255,6 @@ Vévoda z komnaty neodchází ani mezi skupinami. V areálu jsou vždy dvě skup
 - [ ] Průvodce vloží do hlavolamu nový prsten. Každá skupina si prsten odnáší, takže každá skupina potřebuje svůj.
 - [ ] Průvodce hlavolam zamkne a uloží do komody.
 - [ ] Průvodce vytáhne zásuvku s vážkou a zkontroluje, že na ni UV lampa míří.
-- [ ] Průvodce zkusí knoflík. Rozsvítí se UV lampa a Milan z pokoje potvrdí, že se rozsvítilo i v šatně.
+- [ ] Průvodce zkusí knoflík. Rozsvítí se UV lampa a Milan z pokoje potvrdí, že se rozsvítilo i v šatně. Panenka se musí zasmát.
 
 **Bezpečnostní slovo:** podle návrhu ve scénáři slovo „SVĚTLO“ okamžitě zastaví hru. V replikách vévody proto toto slovo není a Milan při improvizaci říká raději „svíce“ nebo „lampa“.

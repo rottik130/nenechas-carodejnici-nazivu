@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 16:04
+Stav k 31. 12. 2026, 16:06
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -80,7 +80,7 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
 2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. Ostatní si vévoda zavolá k sobě ke stolu, odkud je vidět do tmavé šatny.
-3. V komoře je zvonkový vypínač. Dokud ho hráč drží, svítí v komoře UV lampa a u vévody v šatně světlo (rozhodnuto). Hráč v komoře uvidí v komodě vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
+3. V komoře je zvonkový vypínač. Dokud ho hráč drží, svítí v komoře UV lampa a u vévody v šatně světlo (rozhodnuto). Při stisknutí se navíc rozesměje panenka, která v komoře sedí (rozhodnuto). Hráč v komoře uvidí v komodě vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
 4. Hráči u vévody stojí tak, aby si všimli, že se v šatně rozsvítilo (rozhodnuto). Jdou tam a hledají bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
 5. Slovo otevře hlavolam v komodě a v něm je prsten. Po puštění vypínače obě světla zhasnou, hráč si proto s hlavolamem stoupne k pootevřeným dveřím do chodby (návrh).
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
@@ -104,7 +104,9 @@ Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
 ### Lekačka
 
-V truhle v šatně je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
+**V komoře (rozhodnuto):** hráč je sám, stiskne vypínač a panenka se rozesměje. Reproduktor je schovaný za ní. **Návrh:** smích je krátký, asi tři vteřiny, a při každém dalším stisknutí se ozve znovu. Kdo se lekne a vypínač pustí, zhasne sobě i ostatním a musí ho stisknout podruhé, i když už ví, co přijde.
+
+**V šatně:** v truhle je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 ### Nápověda
 
