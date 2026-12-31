@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 11:10
+Stav k 31. 12. 2026, 11:12
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -22,6 +22,8 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 **Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
 
 **Vážka je osobní znak služky (rozhodnuto).** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Pod postelí dcery slouží jako ochranný znak (rozhodnuto). **Návrh:** kde je vážka, tam služka pomáhala. Dceru chrání svým vlastním znakem, a když služka zemře, ochrana padne. Hráči to pochopí až u soudu, když vážku uvidí na obviněné.
+
+**Alchymista se vydává za doktora (rozhodnuto).** Všichni, kdo pravdu neznají, mu říkají doktor a on sám slovo „alchymista“ nikdy neřekne. Pravdu zná coven, který ho tak jmenuje v útržku zprávy v lese. Hráči si oba spojí z písemností a podle znaku.
 
 **Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců. Kresba znaku se teprve navrhne.
 
@@ -150,7 +152,7 @@ Skupinu pošlete k herci v přízemí, když hráče nenapadne odsunout postel, 
 
 ### Co se stane
 
-Skutečný viník je zábavný, ochotný a trochu trapný. Hráči se mu mají smát, aby je u soudu zamrazilo.
+Skutečný viník je zábavný, ochotný a trochu trapný. Před hráči vystupuje jako doktor (rozhodnuto). Hráči se mu mají smát, aby je u soudu zamrazilo.
 
 1. Přivítá je, že jdou akorát, a chlubí se, kolik lidí už zachránil.
 2. K „léčivému“ lektvaru mu chybí přísada. Jednoho hráče pošle do skladu k přízraku.
@@ -258,7 +260,7 @@ Jen malá. Uprostřed hovoru to pod podlahou třikrát zaškrábe, obě ženy zt
 
 ### Nápověda
 
-Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vejce (z podkladů). První stupeň, **návrh**: „Jakou barvu vám dal alchymista?“
+Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vejce (z podkladů). První stupeň, **návrh**: „Jakou barvu vám dal doktor?“
 
 ## 7. Šlechtična ve sklepě (maminka Elišky)
 

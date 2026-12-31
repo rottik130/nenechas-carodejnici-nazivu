@@ -6,13 +6,13 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 ## Tahák
 
-Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N8]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
+Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N10]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
 
 **Kam s tahákem:** Tanyny má tahák v kožených deskách s nápisem „Receptura“. Alchymista desky nosí v ruce nebo desky opře o stojánek textem k sobě. Když chce hráč do desek nahlédnout, alchymista desky zaklapne: „Do mých receptur smí nahlížet jen dějiny.“
 
 *Dveře na chodbu jsou otevřené. Alchymista stojí u stolu nad kočkou a píská si ukolébavku. Hráči vejdou a alchymista přestane pískat.*
 
-**1. Příchod:** „Pojďte dál, jdete akorát! Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.“
+**1. Příchod:** „Pojďte dál, jdete akorát! [N9] Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.“
 
 *Hráči se představí. Alchymista hráče neposlouchá a ukazuje hráčům sklenice.*
 
@@ -70,6 +70,7 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 Alchymista je skutečný viník, ale hráči se mu mají smát. Čím je alchymista v laboratoři zábavnější, tím víc hráče u soudu zamrazí.
 
+- **Za koho se alchymista vydává:** za doktora, rozhodl Michal. Na zámku i ve vsi mu všichni říkají „doktor“. Alchymista slovo „alchymista“ před hráči nikdy neřekne.
 - **Co si alchymista myslí o sobě:** alchymista se považuje za génia. Alchymista chce zachraňovat lidi, aby získal slávu a bohatství.
 - **Co si alchymista myslí o lidech:** na lidech alchymistovi nezáleží. Účel u něj světí prostředky. Jména si alchymista neplete, na jména se alchymista vůbec neptá.
 - **Co alchymista ví a tají:** alchymista proměnil vévodkyni ve strigu a teď proměňuje její dceru. Lektvar, se kterým hráči pomáhají, je pro dívku další dávka.
@@ -92,7 +93,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Alchymista si píská ukolébavku při otevřených dveřích, takže hráči melodii slyší už z chodby. Je to stejná ukolébavka, jakou si u brány brouká Adél. Hráči vejdou. Alchymista přestane pískat uprostřed tónu.*
 
-> Pojďte dál, pojďte, jdete akorát! Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.
+> Pojďte dál, pojďte, jdete akorát! [N9] Jsem zdejší doktor. Potřebuji ruce. Hlavy nepotřebuji, hlavu mám vlastní.
 
 *Hráči se představí. Alchymista mávne rukou.*
 
@@ -293,6 +294,7 @@ Odpovědi platí, dokud hráči nepřečtou deník. Podle nich se hráči mají 
 | Na co zemřela vévodkyně? | [N7] *Alchymista poprvé přestane žertovat a dívá se skrz hráče.* „Vévodkyně byla uspokojivá.“ *Alchymista zase ožije:* „Kde máte ten nákres?“ |
 | Byl jste tu už dřív? | „Géniové přicházejí, když jsou potřeba. Někdy i dvakrát.“ |
 | Co si myslíte o služce? | „Služka vařila té dívce byliny. Byliny! Já jsem studoval a ta služka trhala trávu.“ |
+| Vy jste alchymista? | [N10] „Já jsem doktor. Alchymisté kámen teprve hledají.“ *Alchymista si poklepe na kapsu.* |
 | Je služka čarodějnice? | „To posuďte vy. Já vím jen to, že mi služka kazila práci.“ |
 | Čí jsou ty kusy těl? | „Moje. Koupil jsem je.“ |
 | Odkud máte ta těla? | „Od dodavatele. Dodavatel je spolehlivý, ale zboží bývá pomačkané.“ |
@@ -306,6 +308,7 @@ Odpovědi platí, dokud hráči nepřečtou deník. Podle nich se hráči mají 
 ## Co alchymista nesmí prozradit
 
 - Že alchymista proměňuje dívku ve strigu a že alchymista proměnil i vévodkyni. Hráči to mají zjistit až z deníku.
+- Že alchymista není doktor. Slovo „alchymista“ najdou hráči jen v písemnostech.
 - Že vévodkyně žije ve sklepě.
 - Že se ve skladu opravdu někdo skrývá.
 - Kdo proměnu dívky začal. O spolku žen alchymista vůbec nemluví, i kdyby se hráči ptali.
@@ -349,3 +352,5 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 | [N6] | Alchymista nosí kámen od prvního pokusu a z pýchy chce, aby hráči kámen ukázali soudci. Na kameni je alchymistův znak. | Alchymista dá kámen hráčům jako odměnu za pomoc. |
 | [N7] | „Vévodkyně byla uspokojivá.“ | Alchymista řekne: „Vévodkyně zemřela na horečku. Tak to stojí v knihách.“ |
 | [N8] | Alchymista se při odchodu hráčů sám pochlubí, že dívku každou noc léčí jen on. Soudce se na to u soudu ptá. | Alchymista se rozloučí větou o kuchyni. |
+| [N9] | Alchymista se hráčům představí: „Jsem zdejší doktor.“ | Alchymista větu vynechá. Že je doktor, vědí hráči od rodičů a od vévody. |
+| [N10] | Na otázku, jestli je alchymista, odpoví narážkou na kámen, který má v kapse. | Alchymista řekne jen: „Já jsem doktor.“ |

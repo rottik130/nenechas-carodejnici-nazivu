@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 10:21
+Stav k 31. 12. 2026, 11:12
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -24,6 +24,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 **Před hrou se průvodce zeptá** na epilepsii, srdeční potíže, těhotenství, klaustrofobii, astma, strach z pavouků a alergie, hlavně na vejce a bylinky. Komu něco nesedí, ten jde na kritickém místě jinou cestou.
 
+- **Doktor, ne alchymista:** alchymista se vydává za doktora (rozhodnuto). Před hráči mu proto každý herec i průvodce říká „doktor“.
 - **Dotek:** herci se hráčů nedotýkají. Výjimkou je přízrak, jen na rameno nebo předloktí a jen u toho, kdo s tím předem souhlasil.
 - **Tma:** podlaha je v tmavých místnostech prázdná, rohy obalené a schody označené svítící páskou. V každé je herec nebo technik s baterkou v ruce.
 - **Blikání:** světlo zhasíná a rozsvěcí se nejvýš jednou za tři sekundy, nikdy jako stroboskop.
@@ -106,7 +107,7 @@ Nápovědy pro všechny místnosti dává jeden herec na chodbě v přízemí. P
 | 2. Vévoda | Nepomohly ani jeho tři věty | „Co mají společného křídla a svitek?“ |
 | 3. Dcera | Nenapadne je odsunout postel | „Co je pod postelí?“ |
 | 4. a 5. Lahvička | Hodiny doběhly podruhé | „Popisuj tvar, ne barvu. Ve tmě barva není.“ |
-| 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal alchymista?“ |
+| 6. Kuchyně | Dvě špatná vejce (z podkladů) | „Jakou barvu vám dal doktor?“ |
 | 7. Sklep | Neuhodnou hádanku, striga jim mezitím rozhází kostičky (z podkladů) | Doplní se, až bude hádanka |
 | 8. Milenka | Nevědí, co je v hádance | „Co je na obraze i v pokoji?“ |
 | 9. Mučírna | Ptají se pořád jen na služku | „Na koho jste se jí ještě nezeptali?“ (schváleno) |
@@ -121,7 +122,7 @@ Kněz je fanatik, který kazí hráčům práci a věří, že dcera musí zemř
 - **U dcery:** vejde po posledním rozsvícení, postaví se mezi ni a hráče a začne se modlit za její smrt. **Návrh:** „Nelitujte ji. Lítost je její první dráp.“
 - **V mučírně:** skočí vězeňkyni do řeči, když se začne blížit k pravdě. Z podkladů: „Ne každá pravda musí být odhalena.“
 - **Po mučírně:** vyšle hráče do lesa a přiváže je k lanu. **Návrh:** „Kdo je čistý, vrátí se. Kdo se nevrátí, nebyl.“
-- **O alchymistovi:** nadává, že kazí Boží práci. Má pravdu, ale hráči mu ji nebudou chtít věřit.
+- **O alchymistovi:** říká mu doktor a nadává, že kazí Boží práci. Má pravdu, ale hráči mu ji nebudou chtít věřit.
 
 **Návrh:** kněz zároveň hlídá bezpečí. Zná stop slovo, má u sebe baterku a může scénu kdykoli ukončit v roli: „Dost! Odejděte!“
 
