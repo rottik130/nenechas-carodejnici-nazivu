@@ -163,7 +163,6 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Recept na odvar
 - [ ] Dopis kuchařky o červeném mléku
 - [ ] Barevné body na ostatní vejce, každá barva jiná než žlutá **[N]**
-- [ ] Dlaždice a stará vidlička na spodní polici pracovního stolu, na škrábání **[N]**
 - [ ] Stará kuchařská kniha, ve které je zastrčený recept na odvar
 - [ ] Mýdlo a ručník pro hráče, utěrky na rozlitou „krev“
 - [ ] Vytištěný tahák pro kuchařku a kuchtičku, pověsit nad sporák mezi utěrky
