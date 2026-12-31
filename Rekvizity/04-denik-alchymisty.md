@@ -75,7 +75,7 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 
 **Podle podkladů, slova jsou nová:** noci 1, 6 a 20 u subjektu A, noci 4 a 12 u subjektu B.
 
-**Schváleno Michalem:** alchymista přijel na zámek dvakrát (Noc 1 u subjektu B, „znovu“).
+**Schváleno Michalem:** alchymista přijel na zámek dvakrát (Noc 1 u subjektu B, „znovu“) a pitvaná kočka patřila služce (konec noci 17).
 
 **Stojí na návrzích ze scénáře, které zatím nejsou schválené:**
 
@@ -84,7 +84,6 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 | Kámen má alchymista od prvního pokusu | Noc 13 | Škrtnout poslední dvě věty. |
 | Striga mlčí jen před alchymistou | přípisek u noci 21 | Škrtnout přípisek. |
 | Dítě zabil sirup | noci 14 a 17 | Škrtnout noc 14 a v noci 17 větu „Viní ji i z toho dítěte.“ |
-| Pitvaná kočka patřila služce | konec noci 17 | Škrtnout poslední větu. |
 
 **Úplně nové:** lék na smrt jako alchymistův cíl a poslední zápis. Ten dělá z hráčů nevědomé pomocníky a z „ještě tři noci“ důvod spěchat.
 

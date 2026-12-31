@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 13:35
+Stav k 31. 12. 2026, 15:59
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -45,7 +45,7 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 - Tonda větu o sirupu řekne jakoby nic a hned pokračuje prosbou.
 - Na melodii ukolébavky se musí domluvit Adél, alchymista a striga ve sklepě.
 
-**Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Drží ji západka, kterou Jarda zevnitř kdykoli otevře, ale která se nepovolí, když se na mříž vrhne. Uvnitř má podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
+**Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Zavírání mříže je vyřešené (rozhodnuto). Jarda ji musí zevnitř kdykoli sám otevřít. Uvnitř má podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
 
 ### Repliky
 
@@ -79,10 +79,10 @@ Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči p�
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě.
-3. Hráč v komoře najde v komodě pod UV světlem vážku se čtyřmi čísly v křídlech.
-4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Velká písmena v textu dají slovo STRIGA.
-5. Slovo otevře hlavolam v komodě a v něm je prsten.
+2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. V komoře je zvonkový vypínač a jen dokud ho tam hráč drží, svítí se u vévody v šatně (rozhodnuto).
+3. Hráč v komoře jednou rukou drží vypínač, druhou svítí UV lampou do otevřené komody. Najde vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
+4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
+5. Slovo otevře hlavolam v komodě a v něm je prsten. Na hlavolam jsou potřeba obě ruce, světlo v šatně už ale nikdo nepotřebuje.
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
@@ -92,7 +92,7 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 - Vévoda mluví pomalu a zdvořile. Truhlu v šatně celou dobu sleduje od stolu.
 - Skutečnou nápovědu nedává, hráče jen postrčí větou z textu.
 
-**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého.
+**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého. Světlo v šatně může kdykoli zhasnout, proto je cesta od průchodu k truhle a k bedně volná a harampádí stojí jen u stěn.
 
 ### Repliky
 
@@ -104,7 +104,7 @@ Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
 ### Lekačka
 
-V truhle v komůrce je něco nechutného (z podkladů). Podle plánku to nejspíš je jeho šatna. Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Navrhuju mokrý sliz s vlasy z paruky, na který se musí sáhnout. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
+V truhle v šatně je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 ### Nápověda
 
@@ -156,7 +156,7 @@ Skutečný viník je zábavný, ochotný a trochu trapný. Před hráči vystupu
 
 1. Přivítá je, že jdou akorát, a chlubí se, kolik lidí už zachránil.
 2. K „léčivému“ lektvaru mu chybí přísada. Do skladu k přízraku pošle hráče, který nemá prsten, tedy jiného než do komory (rozhodnuto).
-3. Druhý hráč zůstane, podle nákresu popisuje lahvičku a přitom pomáhá pitvat kočku.
+3. Alchymista řekne hráči, který nákres platí (rozhodnuto). Hráči u alchymisty podle nákresu popisují potřebnou lahvičku a jeden z nich přitom pomáhá pitvat kočku.
 4. Běží sypací hodiny. Když čas dojde, dostanou jiný nákres a začínají znovu.
 5. Alchymista odlije trochu krve do lektvaru a ampulku vrátí.
 6. Hráči dostanou svítící kámen jako odměnu za pomoc (rozhodnuto) a název barvy, žlutou. Při předání alchymista řekne, ať kámen ukážou soudci. Barvu budou potřebovat v kuchyni.
@@ -166,9 +166,9 @@ Skutečný viník je zábavný, ochotný a trochu trapný. Před hráči vystupu
 
 - Tanyny se řídí svým textem a tahákem.
 
-**Návrh:** pitvaná kočka je černá a patřila služce. Kdo si vzpomene na chlupy z první scény, pochopí, že se nikdo v kočku neproměnil.
+**Schváleno:** pitvaná kočka je černá a patřila služce. Kdo si vzpomene na chlupy z první scény, pochopí, že se nikdo v kočku neproměnil.
 
-**Bezpečí:** místo fenolftaleinu použijte vývar z červeného zelí, který se s jedlou sodou nebo octem také přebarví a není škodlivý. Kočka je plyšová s náplní z vařených špaget a skalpel je z plastu. Nic v laboratoři se nepije.
+**Bezpečí:** místo fenolftaleinu použijte vývar z červeného zelí, který se s jedlou sodou nebo octem také přebarví a není škodlivý. Kočka je plyšová s náplní z vařených špaget a skalpel je z plastu. Změnu barvy na žlutou připraví kolega chemik (rozhodnuto), nic z toho nesmí být žíravé ani jedovaté. Nic v laboratoři se nepije.
 
 ### Repliky
 
@@ -180,7 +180,7 @@ Barevně podsvícené nádoby, bublání akvarijního motorku a veselé pískán
 
 ### Lekačka
 
-Kočka pod skalpelem škubne tlapkou, táhne se za ni vlascem. Přijde to ve chvíli, kdy se hráč konečně přestane ošklíbat.
+Kočka pod skalpelem škubne tlapkou, táhne se za ni vlascem (schváleno). Přijde to ve chvíli, kdy se hráč konečně přestane ošklíbat.
 
 ### Nápověda
 
@@ -194,18 +194,18 @@ Než skupina odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
 Hráč je tu sám, v úplné tmě, a zjistí to až po chvíli. Scéna stojí na tichu, ne na křiku.
 
-1. Hráč po hmatu hledá lahvičku podle popisu kolegy vedle.
+1. Hráč ve tmě po hmatu hledá lahvičku podle popisu kolegů u alchymisty (rozhodnuto). Lahvičky jdou rozeznat hmatem, třeba hranatá, kulatá s dlouhým hrdlem a omotaná provázkem (schváleno).
 2. Nejdřív se neděje nic. Pak někdo dýchá.
 3. Přízrak něco shodí, zašeptá, případně se letmo dotkne ramene.
-4. Když hráč najde správnou lahvičku, přízrak zařve a hráč uteče zpátky k alchymistovi. Přízrak zůstává ve skladu.
+4. Eliška popis slyší přes dveře také. Počká, až hráč vezme správnou lahvičku do ruky (schváleno). Potom přízrak zařve a hráč uteče zpátky k alchymistovi. Přízrak zůstává ve skladu.
 
 ### Instrukce pro herce
 
 - Přízrak jen straší. Hráči nenapovídá, kde lahvička je, a na otázky neodpovídá.
 
-**Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, dostane slabou svítící tyčinku a hra pokračuje.
+**Bezpečí:** minimum nábytku a plastové lahve (z podkladů). Police jsou přišroubované. Eliška má v dlani baterku a stojí tak, aby hráči nikdy nezavřela cestu ke dveřím. Kdo se tmy bojí, do skladu nejde a alchymista pošle jiného hráče.
 
-**Zima a tma, návrh:** Eliška je ve skladu celou hru, proto má pod kostýmem teplé vrstvy, teplé boty, ohřívací polštářky, termosku a místo k sezení s podložkou a dekou. Mezi skupinami se jí průvodce zeptá, jestli jí není zima. Do skladu nepatří plynové topení ani oheň, protože se tam nedá větrat. Bez okna je po zhasnutí tma úplná, proto dveře do laboratoře zůstávají jen přivřené, na jejich vnitřní hraně je svíticí páska a Eliška má u sebe i náhradní baterku.
+**Zima a tma:** Eliška je ve skladu celou hru. Teplé oblečení, ohřívací polštářky, termosku a místo k sezení si zajistí sama (rozhodnuto). Mezi skupinami se jí průvodce zeptá, jestli jí není zima. Do skladu nepatří plynové topení ani oheň, protože se tam nedá větrat. Dveře do laboratoře zůstávají jen přivřené a špatně těsní, takže je ve tmě vidět i bez svíticí pásky (rozhodnuto). Eliška má USB baterku a průběžně ji dobíjí (rozhodnuto).
 
 ### Repliky
 
@@ -360,7 +360,7 @@ Výslech obrátí hru: teď se ptají hráči a za jejich otázky někdo trpí. 
 3. Vězeňkyně se „prořekne“ a obviní služku. Obě nosí lunici, znak covenu.
 4. **Návrh:** když se hráči zeptají na muže z laboratoře nebo na dívku, změní tón a řekne pravdu. Odměna je tedy za dobrou otázku, ne za další bolest.
 5. K nalezení je účet za tři těla, záznam výslechu a výpověď vězeňkyně.
-6. **Návrh:** kůstku dá hráčům kat jako „pozornost podniku“. Je na ní cedulka s číslem dodávky z účtu. V podkladech kůstka je, ale chybí, jak se k ní dostanou.
+6. **Návrh:** kůstku dá hráčům kat jako „pozornost podniku“. Je to kuřecí stehenní kost (rozhodnuto) a je na ní cedulka s číslem dodávky z účtu. V podkladech kůstka je, ale chybí, jak se k ní dostanou.
 
 ### Instrukce pro herce
 
@@ -453,7 +453,7 @@ Vrchol strachu a zároveň místo, kde do sebe důkazy zapadnou. Hráči jsou ve
 | Sibyla | pavouk | neznámá členka | „mrtvé“ |
 | ~~Johana~~ | vážka | služka | „Odešla. Nejsem jedna z vás.“ |
 
-Pověste k nim ještě tři až čtyři falešné panenky se symboly, které v seznamu nejsou.
+Schváleno: pověste k nim ještě tři až čtyři falešné panenky se symboly, které v seznamu nejsou.
 
 ### Instrukce pro herce
 
@@ -487,7 +487,7 @@ Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá přes 
 
 Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet pomalu a potichu.
 
-1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soud začíná.
+1. Před kůlnou stojí dva pohunci. Vytáhnou služku ven, dotáhnou ji před soud a naoko ji „hodí“ před soudce. Potom pohunci soudci představí hráče jako církevní vyšetřovatele. Soudce sedí za stolem, ideálně na stupínku, aby byl nad hráči (rozhodnuto). Soud začíná.
 2. Hráči musí nakreslit znak zpod postele, tedy ochrannou vážku se sedmi konci, a na každý konec položit jeden ze sedmi artefaktů (rozhodnuto).
 3. **Schváleno, podle situace:** služka odhrne rukáv a hráči uvidí vážku vedle lunice, znaku covenu.
 4. Než se hráči rozhodnou, soudce jim vždy položí svou otázku (schváleno, celé znění je v Replikách). Potom hráči rozhodnou, zda služku odsoudí. Pokud ne, musí spálit artefakt viníka.
@@ -508,9 +508,9 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 **Kůlna jako cela, návrh**
 
 - Hráči se služkou u kůlny nemluví (rozhodnuto). Když na ni někdo zavolá, neodpoví a pohunci ho pošlou dál: „S obviněnou se nemluví. Soudce čeká.“
-- Hráči jdou z lesa kolem kůlny. Ve škvírách je vidět slabé teplé světlo a služka si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
-- Dveře drží zvenku jen petlice na oko. Anička je zevnitř kdykoli otevře sama, u sebe má baterku a telefon s Messengerem a oba pohunci stojí hned přede dveřmi, takže ji pořád slyší.
-- Uvnitř má židli, deku, teplé oblečení pod kostýmem, termosku a ohřívací polštářky. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
+- Hráči jdou z lesa kolem kůlny. Uvnitř svítí žárovka na stropě, takže služku zahlédnou za pohunky, a slyší, jak si brouká ukolébavku, kterou znají z celé hry. Poprvé je napadne, že u dcery nesedávala jako vrah.
+- Kůlna nemá dveře. Služce v odchodu brání oba pohunci, kteří stojí přímo ve vchodu (rozhodnuto). Anička má u sebe baterku a telefon s Messengerem a pohunci ji pořád slyší.
+- Uvnitř má přímotop a deku, ostatní si zařídí sama (rozhodnuto). Přímotop je na venkovní prodlužovačce a stojí stabilně, dál od deky, kostýmu a slámy. Žádná kamínka ani otevřený oheň. Ostré nářadí a chemie jdou před hrou pryč.
 - Skutečný oheň u soudu hoří daleko od kůlny.
 - Mezi skupinami se Anička vrací do kůlny, až když je zahrada prázdná.
 
@@ -537,7 +537,7 @@ Tady už se nikdo neleká. Napětí drží rozhodnutí, a proto má soud běžet
 
 **Bezpečí u ohně**
 
-- Artefakty se opravdu pálí (rozhodnuto). Hráči hodí do ohně ten, který vybrali. Žádný artefakt proto nesmí být z plastu ani z uzavřeného skla. Návrh provedení je v Nutných rekvizitách.
+- Artefakty se opravdu pálí (rozhodnuto). Hráči hodí do ohně ten, který vybrali. Žádný artefakt proto nesmí být z plastu ani z uzavřeného skla. Jak je vyrobit, je v Nutných rekvizitách.
 - Upálení služky se jen naznačí: zhasne se, ozve se praskání a rozsvítí se oranžové světlo. Anička je v tu chvíli už stranou.
 - Hořící kříž je skutečný, hotový a vyzkoušený z minulé únikovky (rozhodnuto). Artefakty se pálí jen venku, v ohništi nebo kovovém koši, alespoň tři metry od lidí a kostýmů a daleko od stanu.
 - Nic se nepolévá lihem ani benzinem. Na oheň dohlíží profesionální hasič, který u soudu zároveň hraje (rozhodnuto). Bude to pohunek, nebo součást lynčujícího davu, a v obou případech stojí u ohně. Hasicí přístroj a kbelík vody má pořád na dosah, zapaluje se, až když je u ohně, a dokud hoří, neodchází od něj. Když je potřeba zasáhnout, přestane hrát.

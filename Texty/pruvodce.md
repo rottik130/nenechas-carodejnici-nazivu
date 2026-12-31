@@ -92,9 +92,9 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 ### 2. Vévoda Perington a komora
 
-**Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory a pod UV lampou najde vážku s čísly. Ostatní podle čísel najdou v šatně svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat.
+**Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory. Dokud tam drží vypínač, svítí se u vévody v šatně. Pod UV lampou najde vážku s čísly. Ostatní podle čísel najdou v šatně svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat.
 
-**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho.
+**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho. Když hráč neví, že má vypínač držet, průvodce mu to ode dveří řekne. Vypínač smí hráč pustit, až když mají ostatní svitek u stolu.
 
 > **ODCHOD:** Vévoda vrátil prsten hráči z komory a u dveří řekl: **„Ta dívka je pořád moje dcera.“**
 >
@@ -104,7 +104,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Dívka leží přivázaná za kotník, upadá do transu a světlo zhasíná. Ve tmě pod postelí svítí znak vážky. Hráči postel odsunou a vážku obkreslí, dívka se jim ve tmě přibližuje. Nakonec provaz praskne, ale dívka jen řekne „Pomozte mi“ a zhroutí se. Hráči si vezmou ampulku s její krví.
 
-**Průvodce:** Zámek otvírají hráči. Dokud jsou hráči uvnitř, průvodce připraví komoru: vrátí UV lampu, zamkne hlavolam a vloží do něj prsten z rezervy, kterou má u sebe. Pak se průvodce postaví mezi dveře a schody, aby nikdo vyděšený neběžel dolů.
+**Průvodce:** Zámek otvírají hráči. Dokud jsou hráči uvnitř, průvodce připraví komoru: vytáhne zásuvku s vážkou, položí UV lampu na komodu, zamkne hlavolam a vloží do něj prsten z rezervy, kterou má u sebe. Pak se průvodce postaví mezi dveře a schody, aby nikdo vyděšený neběžel dolů.
 
 > **ODCHOD:** Dívka se zhroutila a řekla: **„Nedávejte všechnu moji krev tomu, kdo ji chce.“** Dívka zavřela oči.
 >
@@ -173,7 +173,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Průvodce ověří, že je zahrada volná, a určí, kdo půjde kolem tunelu a kdo poleze poslední.
 
-> **ODCHOD:** **Kněz odhrnul závěs a připnul všechny hráče k lanu** a průvodce ví, že **je zahrada volná**. Chybí-li jedno z toho, hráči čekají u vesničana nebo s knězem v chodbičce.
+> **ODCHOD:** **Kněz připnul všechny hráče k lanu** a průvodce ví, že **je zahrada volná**. Chybí-li jedno z toho, hráči čekají u vesničana nebo s knězem v chodbičce.
 
 ### 11. Tunel a temný les
 
@@ -203,7 +203,7 @@ V areálu jsou dvě skupiny. **První skupina** je ta vpředu, **druhá skupina*
 | --- | --- |
 | **Předsíň s klecí** | Druhá skupina projde kolem klece jen tehdy, když je první skupina u milenky za zavřenými dveřmi. První skupina od milenky odejde, až když je druhá skupina nahoře. Když druhá skupina ještě nepřijela, první nečeká. |
 | **Schody a patro** | V patře je jen jedna skupina a na schodech také. |
-| **Chodba v přízemí s nápovědou** | Průvodce z patra se nejdřív ozve. Průvodce sejde, až když je první skupina v mučírně nebo u milenky za zavřenými dveřmi. Rozsvícená lucerna u nápovědy znamená obsazeno. |
+| **Chodba v přízemí s nápovědou** | Průvodce z patra se nejdřív ozve. Průvodce sejde, až když je první skupina v mučírně nebo u milenky za zavřenými dveřmi. Kdy smí hráči pro nápovědu, řídí průvodci (rozhodnuto), žádná značka tam není. |
 | **Tunel, les, zahrada, soud** | Je tu jen jedna skupina. Druhá skupina čeká v domě, dokud soud neskončí a zahrada není prázdná. |
 
 **Kde se dá čekat:** skupina čeká vždy v místnosti s hercem, který scénu prodlouží. Na chodbě ani na schodech skupina nečeká. Výjimkou je chodbička k zahradě, kde na hráče dohlíží kněz.
@@ -244,7 +244,7 @@ Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvo
 
 **Dotek:** průvodce napíše Elišce „dotek ano“ jen tehdy, když s dotekem souhlasili všichni hráči, kteří můžou do skladu jít. Jinak platí „bez doteku“.
 
-**Když do skladu nechce nikdo:** hráč dostane slabou svíticí tyčinku, nebo jdou dva hráči spolu.
+**Když do skladu nechce nikdo:** jdou dva hráči spolu.
 
 **U tunelu** průvodce určí ještě dvě věci:
 
@@ -314,11 +314,11 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 **Pořadí roznášení, návrh:** les, mučírna, milenka, patro, kuchyně. Druhá skupina je v tu dobu nejspíš v kuchyni nebo ve sklepě, takže přední část domu i patro jsou prázdné. Kuchyně přijde na řadu, až když hráči sejdou do sklepa.
 
-**Kolik kusů:** artefakty se vyrobí s velkou rezervou (rozhodnuto), proto se na žádný nemusí čekat. **Návrh:** každý herec má rezervu svého artefaktu u sebe v místnosti. Průvodce má u sebe několik prstenů, protože v komoře žádný herec není. Zbytek rezervy je v krabici v komoře v přízemí.
+**Kolik kusů:** artefakty se vyrobí s velkou rezervou (rozhodnuto), proto se na žádný nemusí čekat. Na skupinu je jeden kus od každého druhu a náhradní kusy má každý herec u sebe (rozhodnuto). **Návrh:** prsteny má u sebe průvodce, protože v komoře žádný herec není.
 
 **Spolu s artefakty průvodce posbírá:** lana, karabiny a opasky (zpátky do komory v přízemí), obrázek z vejce (Verče) a papír s vážkou.
 
-**Po poslední skupině** průvodci společně spočítají všechny artefakty, uloží je do krabice a zapíšou, co je potřeba vyrobit znovu.
+**Po poslední skupině** průvodci společně spočítají všechny artefakty, uloží je a zapíšou, co je potřeba vyrobit znovu.
 
 ## Když se něco pokazí
 
@@ -333,7 +333,7 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 ## Návrhy, které čekají na schválení
 
-**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně. Hráči před vstupem potvrdí, že nemají zdravotní problémy, a případná omezení se posílají přes Messenger. Artefakty se vyrobí s velkou rezervou. Hasič zajišťuje jen bezpečí osob a nic neřídí. Po soudu hráči odcházejí na parkoviště k odvozu.
+**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně. Hráči před vstupem potvrdí, že nemají zdravotní problémy, a případná omezení se posílají přes Messenger. Artefakty se vyrobí s velkou rezervou a náhradní kusy má každý herec u sebe. Kdy smí hráči pro nápovědu, řídí průvodci. Světlo ve vévodově šatně drží rozsvícené hráč v komoře. Hasič zajišťuje jen bezpečí osob a nic neřídí. Po soudu hráči odcházejí na parkoviště k odvozu.
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
