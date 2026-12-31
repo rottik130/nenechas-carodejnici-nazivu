@@ -11,6 +11,7 @@
 - [Alchymistův dopis katovi](Rekvizity/04-dopis-katovi.md): krátká rekvizita pro zastávku 4, [verze k tisku](Rekvizity/04-dopis-katovi.pdf)
 - [Znak alchymisty](Rekvizity/znak-alchymisty.md): kámen mudrců, soubory k tisku a na malé rekvizity
 - [Znak covenu](Rekvizity/znak-covenu.md): lunice, soubory k tisku na dveře, stan a kůži
+- [Znak vážky](Rekvizity/znak-vazky.md): svíticí vážka pod postel a razítka na rekvizity
 - [Text pro manžele](Texty/01-manzele.md): repliky a pokyny pro zastávku 1, [tahák k tisku](Texty/01-manzele-tahak.pdf)
 - [Text pro vévodu](Texty/02-vevoda.md): repliky a pokyny pro zastávku 2 od příchodu po odchod hráčů
 - [Text pro dceru](Texty/03-dcera.md): repliky a pokyny pro zastávku 3, [tahák k tisku](Texty/03-dcera-tahak.pdf)

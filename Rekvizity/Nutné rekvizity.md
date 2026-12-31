@@ -25,7 +25,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 **Návrh provedení [N].** Všechno je ze dřeva, papíru, slaného těsta, bavlny nebo bylin. Nepatří sem plast, uzavřené sklo, drátky, tavné lepidlo, lak ani barvy ve spreji. Od každého druhu předem spalte jeden kus venku u hasiče.
 
 - [ ] Prsten vévodkyně **[S]**: dřevěný kroužek obarvený čajem nebo mořidlem na vodní bázi, vypálený ornament a místo drahokamu vyřezaný výstupek obarvený potravinářskou barvou **[N]**
-- [ ] Ampulka s krví a s malou vážkou, bez znaku alchymisty **[S]**: bambusová nebo dřevěná trubička s korkem, uvnitř vytřená včelím voskem, znak vypálený do dřeva. Krev je voda se škrobem a potravinářskou barvou, stačí na pár kapek pro alchymistu. Před vhozením do ohně se vytáhne korek, jinak by v ní pára mohla zvednout tlak. Těsnost předem vyzkoušejte **[N]**
+- [ ] Ampulka s krví a s malou vážkou, bez znaku alchymisty **[S]**: bambusová nebo dřevěná trubička s korkem, uvnitř vytřená včelím voskem, znak otištěný razítkem 16 mm ([návod](znak-vazky.md#razítka)). Krev je voda se škrobem a potravinářskou barvou, stačí na pár kapek pro alchymistu. Před vhozením do ohně se vytáhne korek, jinak by v ní pára mohla zvednout tlak. Těsnost předem vyzkoušejte **[N]**
 - [ ] Svíticí kámen **[S]**, se znakem alchymisty **[N]**: kus měkkého dřeva obroušený do tvaru oblázku, natřený škrobovým lepidlem s fotoluminiscenčním práškem (hlinitan strontnatý). Prášek sám nehoří, dřevo pod ním ano. Při míchání noste respirátor, kámen nesmí zmoknout a před každou skupinou se nasvítí lampou **[N]**
 - [ ] Svazek sušených bylin **[S]**: jen kuchyňské byliny svázané bavlněnou nití, nic jedovatého **[N]**
 - [ ] Mašle se zaschlou krví, bez znaku **[S]**: čistá bavlna nebo len, ne saténová stuha z polyesteru, krev z potravinářské barvy. Vzplane rychle **[N]**
@@ -49,6 +49,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Vytisknout [znak covenu](znak-covenu.md), lunici: velké díly na dveře a stan, šablonu na kůži. Kam přesně patří, je u zastávek 8, 9, 11 a u kostýmů
 - [ ] Vytisknout [znak alchymisty](znak-alchymisty.md), kámen mudrců. V deníku, protokolu a dopisu katovi už je, ty stačí vytisknout. Zvlášť je potřeba na lékařský záznam, svíticí kámen a lahvičku od sirupu
+- [ ] Tři [razítka s vážkou](znak-vazky.md#razítka) z TPU (16, 40 a 120 mm), prostřední ve dvou kusech, k nim rovné špalíky, oboustranná páska, pigmentový inkoust na dřevo, inkoust na kov, barva na kůži a neviditelný UV inkoust
 
 ## Nápovědy v přízemí
 
@@ -62,7 +63,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Panenka v dečce jako mrtvé dítě
 - [ ] Kresba služky s nápisem „Viděli jsme ji u okna, když dítě přestalo dýchat“
 - [ ] Černé kočičí chlupy (umělá kožešina)
-- [ ] Několik křížů, jeden s vážkou
+- [ ] Několik křížů, jeden s vážkou (razítko 40 mm)
 - [ ] Na ostatní kříže jiné obrázky bez křídel, třeba ryba, had a klas
 - [ ] Háčky nebo hřebíky na zeď ve vchodu na pověšení křížů
 - [ ] Tmavý závěs do průchodu mezi vchodem a předsíní, aby klec nebyla vidět předem **[N]**
@@ -82,7 +83,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Komoda do komory na chodbě v 1. patře
 - [ ] Zarážka do dveří komory, aby zůstaly pootevřené **[N]**
 - [ ] UV lampička
-- [ ] Vážka nakreslená UV fixem v komodě, v křídlech čtyři čísla
+- [ ] Vážka v komodě, UV inkoustem na papíře (razítko 120 mm), v křídlech čtyři čísla UV fixem
 - [ ] Bedna se svitkem do vévodovy šatny, na svitku stejná čtyři čísla a velká písmena STRIGA
 - [ ] Další svitky s jinými čísly, aby bylo z čeho vybírat **[N]**
 - [ ] Da Vinciho hlavolam s heslem STRIGA, uvnitř prsten
@@ -97,7 +98,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 
 - [ ] Zámek na dveře s heslem STRIGA (šest písmen, před koupí ověřit, že na něm slovo jde nastavit)
 - [ ] Postel s filcem pod nohama
-- [ ] Svíticí znak vážky na podlahu pod postel, ochranný znak se sedmi konci. Vytiskne se ze svíticího PETG a má vypadat jako namalovaný štětcem. Stejnou vážku hráči kreslí u soudu. Tvar se teprve navrhuje, zatím netisknout
+- [ ] Svíticí znak vážky na podlahu pod postel, ochranný znak se sedmi konci. Vytiskne se ze svíticího PETG a má vypadat jako namalovaný štětcem. Stejnou vážku hráči kreslí u soudu. Model a návod: [znak vážky](znak-vazky.md)
 - [ ] Žárovka nebo zásuvka na dálkové ovládání
 - [ ] Malý ovladač k žárovce, který se Ele vejde do dlaně
 - [ ] Provaz na kotník se suchým zipem, dlouhý od postele do šatny
@@ -144,7 +145,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 
 ## 6. Kuchyně
 
-- [ ] Lžička s vážkou
+- [ ] Lžička s vážkou (razítko 16 mm)
 - [ ] Plato na 10 vajec, mísa na rozklepnutí, mísa s těstem
 - [ ] Vyfouklé vejce se žlutým bodem, uvnitř obrázek pro kostičky **[S]**
 - [ ] Vyfouklá vejce s falešnou krví, devět na skupinu **[S]**
