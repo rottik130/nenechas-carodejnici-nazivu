@@ -89,7 +89,7 @@ Postup je schválený, jen ampulku si Michal vyrobí po svém. Každý druh se d
 - [ ] Komoda do komory na chodbě v 1. patře
 - [ ] Normální dětská panenka do komory, přivázaná k židli
 - [ ] Židle a provaz na přivázání panenky
-- [ ] Malý reproduktor schovaný za panenkou, při každém stisknutí vypínače přehraje smích. Například zvukový modul, který spustí stejný vypínač
+- [ ] Malý reproduktor schovaný za panenkou, při každém stisknutí vypínače přehraje smích ([02-smich-panenky.mp3](../Zvuky/02-smich-panenky.mp3)). Například zvukový modul, který spustí stejný vypínač
 - [ ] UV lampa do komory, připevněná nad zásuvkou s vážkou, zapojená na stejný vypínač jako světlo v šatně
 - [ ] Vážka v komodě, UV inkoustem na papíře (razítko 120 mm), v křídlech čtyři čísla UV fixem
 - [ ] Bedna se svitkem do vévodovy šatny, na svitku stejná čtyři čísla a velká písmena STRIGA
