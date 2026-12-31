@@ -159,7 +159,7 @@ Skutečný viník je zábavný, ochotný a trochu trapný. Před hráči vystupu
 3. Druhý hráč zůstane, podle nákresu popisuje lahvičku a přitom pomáhá pitvat kočku.
 4. Běží sypací hodiny. Když čas dojde, dostanou jiný nákres a začínají znovu.
 5. Alchymista odlije trochu krve do lektvaru a ampulku vrátí.
-6. Hráči dostanou svítící kámen jako odměnu za pomoc (rozhodnuto) a název barvy, žlutou. Při předání alchymista řekne, ať kámen ukážou soudci. Budou ji potřebovat v kuchyni.
+6. Hráči dostanou svítící kámen jako odměnu za pomoc (rozhodnuto) a název barvy, žlutou. Při předání alchymista řekne, ať kámen ukážou soudci. Barvu budou potřebovat v kuchyni.
 7. K nalezení je experimentální deník, dopis katovi a rozpracovaný protokol.
 
 ### Instrukce pro herce
