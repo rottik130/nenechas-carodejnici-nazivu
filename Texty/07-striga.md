@@ -4,7 +4,7 @@ Zastávka 7, sklep pod kuchyní. Strigu, tedy vévodkyni, hraje maminka Elišky,
 
 **Pozor, text prozrazuje děj.**
 
-Sklep má dvě místnosti, kotelnu a sklad uhlí. Hráči jsou v kotelně, kde stojí bedna s vínem, a striga se schovává ve skladu uhlí. Bedna stojí naproti průchodu do skladu uhlí. Umístění bedny je návrh ze scénáře, Michal ho ještě neschválil.
+Sklep má dvě místnosti, kotelnu a sklad uhlí. Hráči jsou v kotelně, kde stojí bedna s vínem, a striga se schovává ve skladu uhlí. Bedna stojí hned vedle průchodu do skladu uhlí (rozhodl Michal 31. 12. 2026).
 
 **Hádanka zatím chybí.** Na jejím místě je všude napsáno **[HÁDANKA SE DOPLNÍ]**.
 
@@ -20,11 +20,11 @@ U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi čí
 
 **1. Číhá:** Striga mlčí a ve skladu uhlí pomalu škrábe drápy po podlaze [N1].
 
-*Hráči najdou bednu s vínem. Striga přestane škrábat a potichu se postaví do průchodu ze skladu uhlí. První hráč se dotkne zámečku.*
+*Hráči najdou bednu s vínem. Striga přestane škrábat a zůstane stát ve tmě skladu uhlí, dva kroky za průchodem. První hráč se dotkne zámečku.*
 
-**2. Lekačka:** Striga klidným hlasem za zády hráčů: „To je moje.“
+**2. Lekačka:** Striga klidným hlasem ze tmy hned vedle hráčů: „To je moje.“
 
-*Hráči se otočí. Striga pomalu vyjde ze skladu uhlí a škrábe drápy po podlaze.*
+*Hráči od bedny ucouvnou. Teprve potom striga pomalu vyjde ze skladu uhlí a škrábe drápy po podlaze.*
 
 **3. Vítá:** „Konečně nové masíčko. No pojďte k mamince.“
 
@@ -85,15 +85,15 @@ Striga je vévodkyně, o které vévoda všem řekl, že zemřela. Hráči se ma
 
 ## 2. Lekačka
 
-*Hráči hledají víno a najdou bednu, která je zamčená zámečkem s ptáčky. Jakmile hráči stojí u bedny, striga přestane škrábat a potichu se postaví do průchodu ze skladu uhlí. První hráč se dotkne zámečku a striga promluví za zády hráčů. Striga nekřičí, mluví úplně klidně:*
+*Hráči hledají víno a najdou bednu, která je zamčená zámečkem s ptáčky. Bedna stojí hned vedle průchodu do skladu uhlí, takže hráči jdou za škrábáním a dojdou až k bedně. Jakmile hráči stojí u bedny, striga přestane škrábat a zůstane stát ve tmě skladu uhlí, dva kroky za průchodem. První hráč se dotkne zámečku a striga promluví ze tmy hned vedle hráčů. Striga nekřičí, mluví úplně klidně:*
 
 > To je moje. **(scénář)**
 
-*Hráči se otočí. Striga dvě vteřiny jen stojí v průchodu. Pak striga pomalu vyjde do kotelny a přejede drápy po podlaze:*
+*Hráči se lekají hlasu, ne pohybu. Striga dvě vteřiny počká ve tmě, až hráči od bedny ucouvnou. Pak striga pomalu vyjde průchodem do kotelny a přejede drápy po podlaze:*
 
 > Konečně nové masíčko. No pojďte k mamince. **(podklady)**
 
-*Když se žádný hráč zámečku nedotkne, striga řekne „To je moje“ ve chvíli, kdy první hráč stojí u bedny. Když hráči zamíří rovnou do skladu uhlí, striga řekne „To je moje“ hned a vyjde do průchodu dřív, než hráči dojdou k průchodu.*
+*Když se žádný hráč zámečku nedotkne, striga řekne „To je moje“ ve chvíli, kdy první hráč stojí u bedny. Když hráči zamíří rovnou do skladu uhlí, striga řekne „To je moje“ hned, ještě než hráči k průchodu dojdou.*
 
 ## 3. Hádanka
 
@@ -194,6 +194,7 @@ Všechny odpovědi v tabulce jsou nové **[N5]**.
 - **Kostičky** jsou vyvařené, vybělené a usušené, nebo plastové. Striga kostičky rozhází po zemi stranou od cesty ke schodům a nikdy kostičky nehází po hráčích.
 - **Teplo:** herečka má pod kostýmem teplé oblečení a mezi skupinami odpočívá ve skladu uhlí na židli s dekou a termoskou.
 - **Sklad uhlí** je vyklizený a zametený, aby herečka neklopýtla a nedýchala uhelný prach. Podlaha v průchodu do kotelny je volná.
+- **Bedna vedle průchodu:** hráči stojí strize blízko, proto striga z průchodu nikdy nevyskočí ani nesáhne. Za hráči je volná rovná podlaha, aby hráči měli kam ucouvnout. Bedna nezasahuje do průchodu ani do cesty ke schodům.
 - **Kotel** a horké trubky v kotelně jsou zakryté nebo studené a kostičky se skládají stranou od kotle.
 - **Pozor na stop slovo:** v lékařském záznamu z podkladů je „zvýšená citlivost na **světlo**“. Hráč, který záznam přečte nahlas, by omylem zastavil hru. Než se záznam vytiskne, je potřeba to slovo nahradit, třeba „zvýšená citlivost na jas“. Do té doby platí každé „světlo“ jako stop slovo.
 
@@ -213,11 +214,11 @@ Striga ze sklepa neodchází ani mezi skupinami. V areálu jsou vždy dvě skupi
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Striga škrábe naživo ze skladu uhlí, takže není potřeba reproduktor na škrábání. | Škrábání se ozývá z reproduktoru u bedny, jak je to teď ve scénáři, a striga ve skladu uhlí mlčí. Kdo zvuk pouští, se teprve rozhodne. |
+| [N1] | Striga škrábe naživo ze skladu uhlí, takže není potřeba reproduktor na škrábání. | Škrábání se ozývá z reproduktoru u bedny a striga ve skladu uhlí mlčí. Kdo zvuk pouští, se teprve rozhodne. |
 | [N5] | Odpovědi v tabulce otázek. | Striga na všechno odpoví „Tik ťak, tik ťak“ nebo si brouká. |
 | [N6] | Když je obrazec hotový dřív než hádanka, striga hádanku zopakuje ze skladu uhlí a po správné odpovědi vysune klíč z průchodu. | Striga se po dokončení obrazce jen stáhne do průchodu a do skladu uhlí se schová, až vydá klíč. |
 
-**Rozhodnuto Michalem 30. 12. 2026:** světlo na schodech ovládá průvodce, striga se schovává ve skladu uhlí a po dokončení obrazce se tam vrací, klíč striga vydá jen za hádanku a na přehlédnuté stopy striga neupozorňuje.
+**Rozhodnuto Michalem 30. a 31. 12. 2026:** světlo na schodech ovládá průvodce, bedna s vínem stojí v kotelně vedle průchodu do skladu uhlí, striga se schovává ve skladu uhlí a po dokončení obrazce se tam vrací, klíč striga vydá jen za hádanku a na přehlédnuté stopy striga neupozorňuje.
 
 Neschválené jsou i věty označené **(scénář)**, ve scénáři jsou vedené jako návrh. Tři z nich jsou tu upravené, aby bylo jasné, o kom striga mluví:
 
