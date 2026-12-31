@@ -46,7 +46,7 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 | 11. Les | čarodějnice dokončila vystoupení | panenku, obsah krabičky |
 | 12. Soud | soudce soud ukončil | |
 
-**Po soudu:** hasič dá svolení, průvodce posbírá artefakty, spočítá je, doplní spálený kus ze zásoby a každý artefakt vrátí na jeho místo.
+**Po soudu:** průvodce posbírá artefakty, spočítá je, odvede hráče na parkoviště k odvozu, doplní spálený kus ze zásoby a každý artefakt vrátí na jeho místo.
 
 **Kdykoli kdokoli řekne „SVĚTLO“:** průvodce přijde do místnosti, rozsvítí, zeptá se, co se děje, a hra pokračuje, až když s tím hráč souhlasí.
 
@@ -191,7 +191,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Průvodce:** Než hráči předstoupí před soudce, průvodce spočítá všech sedm artefaktů, připomene hráči s prstenem, aby prsten sundal, a zkontroluje papír s vážkou. Během soudu průvodce stojí stranou a mlčí.
 
-> **ODCHOD:** **Konec dozněl a soudce soud ukončil.** Dokud soudce mluví, průvodce nezasahuje. Potom následuje sběr artefaktů.
+> **ODCHOD:** **Konec dozněl a soudce soud ukončil.** Dokud soudce mluví, průvodce nezasahuje. Potom průvodce sebere artefakty a hráči odcházejí **na parkoviště, kde čeká odvoz**.
 
 ## Kdo kam chodí
 
@@ -303,9 +303,9 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 **Hned po soudu:**
 
-1. Průvodce počká, až to hasič u ohně dovolí [N8]. Do ohně ani do koše průvodce nikdy nesahá.
+1. Průvodce začne sbírat, jakmile soudce soud ukončí. Do ohně ani do koše průvodce nikdy nesahá. Hasič sběr neřídí, zajišťuje jen bezpečí Aničky a ostatních osob (rozhodnuto).
 2. Průvodce posbírá artefakty z vážky a od hráčů a spočítá je. **Po spálení jich má být šest. Když hráči odsoudili služku a nic nespálili, má jich být sedm.**
-3. Průvodce se s hráči rozloučí a odvede je mimo zahradu. Teprve potom průvodce napíše, že je zahrada volná.
+3. Průvodce odvede hráče **na parkoviště, kde čeká odvoz** (rozhodnuto). Hráči nejdou přes dům, protože v něm může hrát další skupina. Teprve potom průvodce napíše, že je zahrada volná.
 4. Průvodce prohlédne, jestli není něco mokré, zlomené nebo ohořelé. Spálený nebo poškozený kus nahradí ze zásoby.
 5. Průvodce artefakty roznese. Do místnosti vejde jen tehdy, když v ní nejsou hráči, a na schody se nejdřív zeptá druhého průvodce.
 6. Průvodce napíše, že jsou artefakty zpátky.
@@ -333,12 +333,12 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 ## Návrhy, které čekají na schválení
 
-**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně.
+**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Průvodce je organizátor bez role. Skupiny vcházejí, když je dovezou. Tempo si průvodce a herec ukazují gesty, na kterých se domluví sami. V Messengeru se píše volně. Hasič zajišťuje jen bezpečí osob a nic neřídí. Po soudu hráči odcházejí na parkoviště k odvozu.
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
 | [N6] | Kdo do skladu nesmí a jak to průvodce hercům napíše. | Průvodce to hercům řekne jinak, zdravotní omezení ale platí vždy. |
 | [N7] | Minuty a způsoby zrychlení a zpomalení po místnostech. | Doplní se po první zkoušce. |
-| [N8] | Artefakty se sbírají po svolení hasiče, obíhají dvě sady a náhradní kusy. | Každá skupina má vlastní novou sadu. Svolení hasiče platí i tak. |
+| [N8] | V oběhu jsou dvě sady artefaktů a náhradní kusy. | Každá skupina má vlastní novou sadu. |
 
-**Co ještě není rozhodnuté:** kdo jsou oba průvodci, kolik skupin se za večer vystřídá, jak velké jsou a kam hráči odejdou po soudu, aby nešli přes dům, kde ještě hraje další skupina.
+**Co ještě není rozhodnuté:** kdo jsou oba průvodci, kolik skupin se za večer vystřídá a jak velké jsou.
