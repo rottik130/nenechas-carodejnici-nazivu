@@ -22,6 +22,8 @@
 - [Instrukce pro průvodce](Texty/pruvodce.md): souhrn děje a moment odchodu u každé zastávky, pohyb skupin, tempo hry a vracení artefaktů, [tahák k tisku](Texty/pruvodce-tahak.pdf)
 - [Zvací dopis](zvaci-dopis.pdf): pozvánka pro hráče k tisku nebo rozeslání, posílejte jim soubor, ne odkaz sem
 - [Text pro strigu](Texty/07-striga.md): repliky a pokyny pro zastávku 7, hádanka se teprve doplní, [tahák k tisku](Texty/07-striga-tahak.pdf)
+- [Text pro soud](Texty/12-soud.md): soudce, služka, pohunci a dav pro zastávku 12, k tisku [soudce](Texty/12-soudce-bratri.pdf), [služka](Texty/12-sluzka-tahak.pdf), [pohunci](Texty/12-pohunci-tahak.pdf) a [dav](Texty/12-dav-tahak.pdf)
+- [Soudce, verze pro skupinu žen](Texty/12-soudce-sestry.md): celý text soudce, [k tisku](Texty/12-soudce-sestry.pdf), a [vložka v romštině](Texty/12-soudce-vlozka-romstina.pdf)
 - [Zvuky](Zvuky/README.md): nahrávky ke hře, kdy je pustit, autoři a licence
 - [Nutné rekvizity](Rekvizity/Nutn%C3%A9%20rekvizity.md): co sehnat, vyrobit a vytisknout, po místnostech
 
