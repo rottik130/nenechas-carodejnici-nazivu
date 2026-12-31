@@ -6,7 +6,7 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 ## Tahák
 
-Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N1]** až **[N5]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
+Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. Značka **[N5]** ukazuje, co Michal ještě nerozhodl: kde leží deník. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
 
 **Kam s tahákem:** Tanyny má tahák v kožených deskách s nápisem „Receptura“. Alchymista desky nosí v ruce nebo desky opře o stojánek textem k sobě. Když chce hráč do desek nahlédnout, alchymista desky zaklapne: „Do mých receptur smí nahlížet jen dějiny.“
 
@@ -24,23 +24,23 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 *Alchymista kápne trochu krve do lektvaru a ampulku hned vrátí hráčům.*
 
-**4. Rozdělení:** „Chybí mi ještě jedna přísada. Přísada je ve skladu a ve skladu je tma.“ Alchymista vybere do skladu hráče, který nemá prsten a na kterého průvodce za zády hráčů neukázal. Druhému hráči alchymista dá nákres: „Vy budete jeho oči. Popisujte tvar.“
+**4. Rozdělení:** „Chybí mi ještě jedna přísada. Přísada je ve skladu a ve skladu je tma.“ Alchymista vybere do skladu hráče, který nemá prsten a na kterého průvodce za zády hráčů neukázal. Hráči u stolu alchymista ukáže nákresy: „Vy budete jeho oči. Potřebuji lahvičku z nákresu číslo jedna. Popisujte tvar.“
 
-*Hráč ve skladu hledá lahvičku po hmatu. Dveře skladu zůstanou pootevřené. Alchymista zavolá [N3] „Nákres číslo jedna!“ a otočí hodiny.*
+*Hráč u stolu popisuje lahvičku podle nákresu a hráč ve skladu ji podle popisu hledá po hmatu. Dveře skladu zůstanou pootevřené. Alchymista otočí hodiny.*
 
-**5. Pitva:** Alchymista dá hráči u stolu plastový skalpel: „Řežte a mluvte. Génius zvládne obojí.“ [N1] „Ta kočka patřila té služce.“
+**5. Pitva:** Alchymista dá hráči u stolu plastový skalpel: „Řežte a mluvte. Génius zvládne obojí.“ „Ta kočka patřila té služce.“
 
-*Hráč u stolu popisuje nákres a přitom pitvá. Až se hráč u stolu přestane ošklíbat, [N2] alchymista zatáhne za vlasec a kočka škubne tlapkou. „To nic. To jsou jen nervy. Její, nebo vaše?“*
+*Hráč u stolu popisuje nákres a přitom pitvá. Až se hráč u stolu přestane ošklíbat, alchymista zatáhne za vlasec a kočka škubne tlapkou. „To nic. To jsou jen nervy. Její, nebo vaše?“*
 
-**6. Písek dojde:** „Konec! Ta přísada právě vyprchala.“ Alchymista dá hráči u stolu další nákres a zavolá [N3] „Nákres číslo dvě!“ Po druhém doběhnutí alchymista položí hodiny a pošle hráče dolů do přízemí pro nápovědu.
+**6. Písek dojde:** „Konec! Ta přísada právě vyprchala.“ Alchymista řekne hráči u stolu: „Teď nákres číslo dvě!“ a otočí hodiny. Po druhém doběhnutí alchymista položí hodiny a pošle hráče dolů do přízemí pro nápovědu.
 
 *Hráč ve skladu najde správnou lahvičku, přízrak zařve a hráč vyběhne do laboratoře. Alchymista nechá cestu volnou a klidně míchá.*
 
 **7. Návrat ze skladu:** „Neběhejte mi po laboratoři. Máte tu lahvičku?“ O křiku: „Ve skladu nikdo není. Dřív tam bydlela komorná. Teď už tam nebydlí.“
 
-*Alchymista nalije přísadu do lektvaru a zbytek do zkumavky.*
+*Alchymista nalije většinu přísady do lektvaru a zbytek přísady si nechá na zkoušku.*
 
-**8. Barva:** [N4] Alchymista zavře zkumavku připraveným víčkem a zatřepe: „Žlutá! Pamatujte si žlutou. Až budete vybírat, vyberte žlutou.“
+**8. Barva:** Alchymista před hráči změní barvu zbytku přísady na žlutou, způsob určí kolega chemik: „Žlutá! Pamatujte si žlutou. Až budete vybírat, vyberte žlutou.“
 
 *Alchymista odnese podnos s kočkou stranou. Pod podnosem leží dopis katovi, protokol a [N5] deník. Alchymista si papírů nevšímá.*
 
@@ -139,19 +139,19 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Chybí mi ještě jedna přísada. Ta přísada je ve skladu. Do skladu nechodím, ve skladu je tma a já mám příliš cenné oči.
 
-*Alchymista si hráče prohlédne a ukáže na hráče, který nemá prsten. Hráč s prstenem už byl sám v komoře u vévody, proto do skladu nejde, ani když se sám hlásí. Průvodce stojí ve dveřích a nenápadně ukáže za zády hráčů na toho, kdo už byl sám. Průvodce Tanyny předem napíše, když do skladu nesmí ještě někdo další. Když se hráč tmy opravdu bojí, alchymista vybere jiného hráče, nebo dá hráči slabou svíticí tyčinku.*
+*Alchymista si hráče prohlédne a ukáže na hráče, který nemá prsten. Hráč s prstenem už byl sám v komoře u vévody, proto do skladu nejde, ani když se sám hlásí. Průvodce stojí ve dveřích a nenápadně ukáže za zády hráčů na toho, kdo už byl sám. Průvodce Tanyny předem napíše, když do skladu nesmí ještě někdo další. Když se hráč tmy opravdu bojí, do skladu nejde a alchymista vybere jiného hráče.*
 
 > Vy máte chytré prsty. Vy půjdete do skladu a budete hledat po hmatu.
 
-*Alchymista vybere hráče u stolu a dá mu nákres číslo jedna.*
+*Na stole leží očíslované nákresy lahviček. Alchymista vybere hráče u stolu a řekne tomuto hráči, který nákres platí.*
 
-> A vy budete jeho oči. Tohle je lahvička, kterou potřebuji. Nákres z laboratoře neodchází, takže musíte mluvit. Popisujte tvar. Barvu si nechte, ve tmě žádná barva není.
+> A vy budete jeho oči. Potřebuji lahvičku z nákresu číslo jedna. Nákres z laboratoře neodchází, takže musíte mluvit. Popisujte tvar. Barvu si nechte, ve tmě žádná barva není.
 
-*Hráč ve skladu vejde do skladu. Alchymista dveře přivře, ale nikdy dveře nezavře. [N3] Alchymista zavolá tak hlasitě, aby to slyšela i Eliška ve skladu:*
+*Hráč ve skladu vejde do skladu. Alchymista dveře přivře, ale nikdy dveře nezavře. Hráč u stolu začne nahlas popisovat.*
 
-> Nákres číslo jedna! Písek běží!
+> Písek běží!
 
-*Alchymista otočí sypací hodiny. Eliška podle čísla ví, která lahvička je správná a kdy má přízrak zařvat.*
+*Alchymista otočí sypací hodiny. Hráč ve skladu hledá lahvičku podle popisu od hráče u stolu. Eliška popis slyší přes pootevřené dveře taky, takže od alchymisty žádný signál nepotřebuje. Přízrak zařve, až hráč ve skladu vezme správnou lahvičku do ruky. Lahvičky se od sebe dají poznat hmatem, třeba hranatá, kulatá s dlouhým hrdlem a omotaná provázkem.*
 
 ## 4. Pitva a písek
 
@@ -161,13 +161,13 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Hledám, kde v těle sídlí život. Zatím vím, kde v těle nesídlí. Tady, tady a tady.
 
-*Alchymista mimochodem dodá [N1]:*
+*Alchymista mimochodem dodá:*
 
 > Ta kočka patřila té služce. Chodila za služkou na každý krok. Teď ta kočka chodí za mnou. Tedy, nechodí.
 
 *Ostatní hráči nestojí jen tak. Alchymista dá jednomu hráči do ruky misku: „Držte misku. Co vypadne, je důležité.“ Dalšího hráče postaví alchymista k hodinám: „Vy budete čas.“*
 
-*Hráč u stolu se nejdřív ošklíbá. Až se hráč u stolu začne soustředit na popis, [N2] alchymista zatáhne za vlasec a kočka škubne tlapkou. Alchymista ani nezvedne oči:*
+*Hráč u stolu se nejdřív ošklíbá. Až se hráč u stolu začne soustředit na popis, alchymista zatáhne za vlasec a kočka škubne tlapkou. Alchymista ani nezvedne oči:*
 
 > To nic. To jsou jen nervy. Její, nebo vaše?
 
@@ -181,14 +181,14 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 | Hráči na sebe neslyší | „Hlasitěji! Ve skladu je špatná akustika.“ |
 | Hráč u stolu chce ukázat nákres hráči ve skladu | Alchymista položí na nákres ruku: „Nákres z laboratoře neodchází.“ |
 | Hráč u stolu nechce pitvat | „Dobrá, já budu řezat a vy mluvte. O slávu se ale nedělím.“ |
-| Písek dojde poprvé | „Konec! Ta přísada právě vyprchala. Vezmeme jinou.“ Alchymista dá hráči u stolu druhý nákres, zavolá [N3] „Nákres číslo dvě!“ a otočí hodiny. |
+| Písek dojde poprvé | „Konec! Ta přísada právě vyprchala. Vezmeme jinou.“ Alchymista řekne hráči u stolu: „Teď popisujte nákres číslo dvě!“ a otočí hodiny. |
 | Písek dojde podruhé | Alchymista položí hodiny naležato, aby se písek zastavil, a zavolá hráče ze skladu. Pak alchymista pošle hráče pro nápovědu, viz níže. |
 
 *Hráče, kterým došel písek podruhé, odvede průvodce dolů:*
 
 > Věda si žádá přestávku. Dole v přízemí je někdo, kdo radí těm, kdo zabloudili. Čas zatím zastavím. Ano, já umím i to.
 
-*Až se hráči vrátí, alchymista dá hráči u stolu třetí nákres a zavolá „Nákres číslo tři!“ Tentokrát alchymista hodiny otočí znovu vždy, když se písek blíží ke konci, aby se hráči nezasekli.*
+*Až se hráči vrátí, alchymista řekne hráči u stolu: „Popisujte nákres číslo tři!“ Tentokrát alchymista hodiny otočí znovu vždy, když se písek blíží ke konci, aby se hráči nezasekli.*
 
 ## 5. Návrat ze skladu
 
@@ -200,11 +200,11 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Ve skladu nikdo není. Dřív v tom pokoji bydlela komorná. Teď už tam ta komorná nebydlí.
 
-*Alchymista vezme lahvičku, většinu přísady nalije do lektvaru a zbytek přísady nalije do zkumavky.*
+*Alchymista vezme lahvičku, většinu přísady nalije do lektvaru a zbytek přísady si nechá na zkoušku.*
 
 ## 6. Žlutá
 
-*[N4] Alchymista zavře zkumavku připraveným víčkem, ve kterém je kapka žlutého potravinářského barviva. Alchymista zkumavku ukáže hráčům, tekutina je čirá. Pak alchymista zkumavkou zatřepe a tekutina zežloutne.*
+*Alchymista ukáže hráčům zbytek přísady a před očima hráčů změní barvu tekutiny. Výsledek je vždy žlutý. Jak přesně se barva změní, určí kolega chemik. Potom se sem doplní postup a příprava.*
 
 > A teď se dívejte, takhle vypadá génius při práci. Kdyby ta tekutina zčernala, měli bychom všichni běžet. Ale ona je… žlutá! Žlutá je čistá. Žlutá je správná.
 
@@ -212,7 +212,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Žlutou budou hráči potřebovat v kuchyni. Alchymista neřekne, k čemu žlutá je. Když se hráči ptají, alchymista řekne: „Ve vědě se vybírá pořád.“*
 
-*Když [N4] nebude platit, alchymista zatřepe čímkoli po ruce a slovo „žlutá“ jen řekne.*
+*Kdyby se pokus nepovedl, alchymista slovo „žlutá“ prostě řekne. Hráči žlutou potřebují vědět vždycky.*
 
 ## 7. Hráči najdou deník
 
@@ -317,17 +317,17 @@ Odpovědi platí, dokud hráči nepřečtou deník. Podle nich se hráči mají 
 - **Baterku** má Tanyny u stolu.
 - **„SVĚTLO“** končí scénu hned, i když slovo řekne hráč ve skladu. Tanyny proto celou dobu poslouchá, co se ve skladu děje.
 
-**Tanyny s Eliškou předem vyzkouší:** jestli hráč ve skladu přes pootevřené dveře slyší hráče u stolu, jestli Eliška slyší číslo nákresu a jestli do skladu nejde moc záře z laboratoře.
+**Tanyny s Eliškou předem vyzkouší:** jestli hráč ve skladu přes pootevřené dveře slyší hráče u stolu, jestli Eliška popis slyší taky, jestli se lahvičky dají rozeznat hmatem a jestli do skladu nejde moc záře z laboratoře.
 
 ## Mezi skupinami
 
 Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dvě skupiny, takže Tanyny připraví všechno hned, jak první skupina odejde.
 
 - [ ] Tanyny podá Elišce ve dveřích skladu použitou lahvičku a Eliška vrátí lahvičku na polici.
-- [ ] Tanyny srovná nákresy podle čísel, nákres číslo jedna leží navrchu.
+- [ ] Tanyny srovná nákresy na stole podle čísel.
 - [ ] Tanyny položí na stůl dopis katovi, protokol a [N5] deník a přikryje papíry podnosem.
 - [ ] Tanyny naplní kočku novou náplní, položí kočku na podnos a zkontroluje vlasec.
-- [ ] Tanyny kápne do víčka zkumavky žluté barvivo a připraví čistou zkumavku.
+- [ ] Tanyny připraví pokus se žlutou podle pokynů kolegy chemika.
 - [ ] Tanyny dá do kapsy nový svíticí kámen. Každá skupina si kámen odnáší.
 - [ ] Tanyny utře podlahu a postaví sypací hodiny.
 - [ ] Tanyny otevře dveře na chodbu. Pískat začne alchymista, až když jsou hráči u dcery.
@@ -336,8 +336,4 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N1] | Pitvaná kočka je černá a patřila služce. Hráči si můžou vzpomenout na chlupy od rodičů. | Alchymista větu o služčině kočce vynechá a kočka má jakoukoli barvu. V deníku se škrtne konec noci 17. |
-| [N2] | Kočka při pitvě škubne tlapkou, za kterou alchymista táhne vlascem. | Alchymista lekačku vynechá. |
-| [N3] | Alchymista hlasitě volá číslo nákresu a Eliška podle čísla pozná správnou lahvičku. | Eliška musí správnou lahvičku poznat jinak, třeba z popisu hráče u stolu. |
-| [N4] | Žlutá se objeví zatřepáním zkumavky, barvivo je ukryté ve víčku. | Alchymista slovo „žlutá“ jen řekne. |
 | [N5] | Deník leží pod podnosem spolu s dopisem a protokolem. Dopis pod podnosem Michal schválil, místo pro deník ještě není rozhodnuté. | Deník leží jinde a pod podnosem zůstane jen dopis a protokol. |
