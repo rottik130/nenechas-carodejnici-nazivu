@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 11:06
+Stav k 31. 12. 2026, 11:10
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -22,6 +22,8 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 **Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
 
 **Vážka je osobní znak služky (rozhodnuto).** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Pod postelí dcery slouží jako ochranný znak (rozhodnuto). **Návrh:** kde je vážka, tam služka pomáhala. Dceru chrání svým vlastním znakem, a když služka zemře, ochrana padne. Hráči to pochopí až u soudu, když vážku uvidí na obviněné.
+
+**Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců. Kresba znaku se teprve navrhne.
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 
@@ -312,7 +314,7 @@ Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zá
 3. Milenka stále ukazuje na obraz vévody. Truhla na obraze vypadá stejně jako ta v místnosti a uvnitř je termokamera.
 4. Na obraze termokamera ukáže nápis: „Podle (lunice) poznáš čarodějnici.“ Místo slova v závorce je nakreslená lunice, znak covenu. Milenka má lunici na sobě.
 5. Když se zeptají „Ty jsi čarodějnice?“, světla potemní. Mluví cizím jazykem, kreslí prstem na zrcadlo a její obličej se změní.
-6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu.
+6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu. V dopise stojí (schváleno): „Služka nám překáží. Získala si důvěru dívky. Nesmíš jí to dovolit.“
 
 ### Instrukce pro herce
 

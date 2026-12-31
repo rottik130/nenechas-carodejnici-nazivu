@@ -20,6 +20,7 @@ Seznam všeho, co je potřeba sehnat, vyrobit nebo vytisknout. Doplňuje se prů
 - [ ] Svíčky na baterky, náhradní baterie
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Vytisknout [znak covenu](znak-covenu.md), lunici: velké díly na dveře a stan, šablonu na kůži. Kam přesně patří, je u zastávek 8, 9, 11 a u kostýmů
+- [ ] Znak alchymisty: kámen, odkaz na kámen mudrců. Kresba se teprve navrhne, do té doby netisknout nic, co ho má nést (deník, protokol, dopis katovi, lékařský záznam)
 
 ## Nápovědy v přízemí
 
@@ -170,7 +171,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Zrcadlo
 - [ ] Sklenka na víno
 - [ ] Deník milenky, na druhé straně hádanka
-- [ ] Dopis od matky. Obviněná je v něm „služka“, ne „služebná“ jako v podkladech: „Služka nám překáží…“
+- [ ] Dopis od matky, znění schválené: „Služka nám překáží. Získala si důvěru dívky. Nesmíš jí to dovolit.“
 - [ ] Seznam členek covenu
 - [ ] Kozí nebo beraní hlava jako dekorace a látka přes ni
 - [ ] UV líčení a UV světlo k zrcadlu **[N]**

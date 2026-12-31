@@ -36,7 +36,7 @@ Rekvizita pro zastávku 4. Hráči ji najdou v laboratoři a přečtou asi za dv
 >
 > **Noc 9.** Subjekt B – dívka. Proces probíhá. Je nutné zvýšit dávkování.
 >
-> **Noc 12.** Někdo mi kazí práci. Mezi mými vzorky krve stojí cizí a je na něm vážka. Hlupáci léčí jednoho člověka. Já vyléčím všechny.
+> **Noc 12.** Mezi mými vzorky krve stojí cizí a je na něm vážka.
 >
 > **Noc 14.** Sirup vyzkoušen ve vsi na dítěti. Příliš silný. Jedno dítě za tisíce zachráněných, to je levné. Rodiče mi ještě děkovali.
 >
@@ -64,7 +64,8 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 | Noc 13 | Svíticí kámen, který hráči dostanou, patří jemu. |
 | Noc 20 | Přízrak ve skladu je komorná, kterou zabila její proměněná paní. |
 | Noc 1 (B) | Proměnu dívky začal někdo jiný. Deník neříká kdo, že to byl coven, hráči zjistí až u milenky a v lese. |
-| Noc 12 a 17 | Vážka je služka a snažila se pomoct. Deník ji schválně nejmenuje, vážku na ní hráči uvidí až u soudu. |
+| Noc 12 | Někdo s vážkou byl u vzorků dívčiny krve. Deník schválně neříká, kdo to byl ani co tam dělal. |
+| Noc 17 | Vážka je člověk, kterého odvedli, a vinu za dítě nese neprávem. Deník ji nejmenuje. |
 | Noc 14 | Dítě z první scény nezabila čarodějnice. |
 | Dnes | „Léčivý“ lektvar, se kterým právě pomohli, je další dávka pro dceru. |
 
@@ -90,5 +91,5 @@ Podle Michalova zadání: považuje se za génia a chce lidi zachraňovat, aby z
 ## Jak ho použít
 
 - **Kdy ho najdou:** nejlépe až po namíchání lektvaru, jinak poslední zápis prozradí pointu dřív. Může ležet pod kočkou nebo pod stojanem s lahvičkami, který alchymista zvedne až na konci.
-- **Znak:** na deskách je nahoře volné místo, kam patří alchymistův znak. Stejný má být na ampulce a na mašli.
+- **Znak:** na deskách je nahoře volné místo, kam patří alchymistův znak. Je to kámen, odkaz na kámen mudrců (rozhodl Michal), kresba se teprve navrhne. Stejný má být na ampulce a na mašli.
 - **Tisk:** čtyři strany A5 na nažloutlý papír. V areálu jsou dvě skupiny, takže se hodí i náhradní výtisk.
