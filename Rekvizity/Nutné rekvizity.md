@@ -18,19 +18,23 @@ Sedm artefaktů, které hráči během hry posbírají, u soudu je položí na s
 | 6 | Kůstka od kata | 9. Mučírna, dá ji kat |
 | 7 | Panenka z větviček | 11. Temný les, jedna z panenek podle seznamu |
 
-Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu opravdu spálí. Zbylých šest průvodce po soudu sebere a vrátí hercům, postup je v [instrukcích pro průvodce](../Texty/pruvodce.md). **Návrh:** stačí tak dvě celé sady v oběhu a náhradní kusy od každého druhu.
+Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu opravdu spálí. **Artefakty se vyrobí s velkou rezervou, proto jsou jednoduché a levné (rozhodnuto).** Zbylé kusy průvodce po soudu sebere a vrátí hercům, postup je v [instrukcích pro průvodce](../Texty/pruvodce.md).
+
+**Návrh počtu [N]:** od každého druhu dva kusy na skupinu, při pěti skupinách tedy deset.
 
 ### Jak je vyrobit
 
-**Návrh provedení [N].** Všechno je ze dřeva, papíru, slaného těsta, bavlny nebo bylin. Nepatří sem plast, uzavřené sklo, drátky, tavné lepidlo, lak ani barvy ve spreji. Od každého druhu předem spalte jeden kus venku u hasiče.
+**Celý postup je návrh [N].** Každý druh se dělá najednou v jedné várce a nic se nevyřezává ani nevypaluje. Do ohně nesmí plast, uzavřené sklo, drátky, tavné lepidlo, lak ani barvy ve spreji. Od každého druhu předem spalte jeden hotový kus venku u hasiče.
 
-- [ ] Prsten vévodkyně **[S]**: dřevěný kroužek obarvený čajem nebo mořidlem na vodní bázi, vypálený ornament a místo drahokamu vyřezaný výstupek obarvený potravinářskou barvou **[N]**. Hráč z komory prsten nosí až k soudu, proto má být dost velký na prst a hladký. Komu nesedí, ten ho má na zápěstí na bavlněné šňůrce **[N]**
-- [ ] Ampulka s krví a s malou vážkou, bez znaku alchymisty **[S]**: bambusová nebo dřevěná trubička s korkem, uvnitř vytřená včelím voskem, znak vypálený do dřeva. Krev je voda se škrobem a potravinářskou barvou, stačí na pár kapek pro alchymistu. Před vhozením do ohně se vytáhne korek, jinak by v ní pára mohla zvednout tlak. Těsnost předem vyzkoušejte **[N]**
-- [ ] Svíticí kámen **[S]**, se znakem alchymisty **[N]**: kus měkkého dřeva obroušený do tvaru oblázku, natřený škrobovým lepidlem s fotoluminiscenčním práškem (hlinitan strontnatý). Prášek sám nehoří, dřevo pod ním ano. Při míchání noste respirátor, kámen nesmí zmoknout a před každou skupinou se nasvítí lampou **[N]**
-- [ ] Svazek sušených bylin **[S]**: jen kuchyňské byliny svázané bavlněnou nití, nic jedovatého **[N]**
-- [ ] Mašle se zaschlou krví, bez znaku **[S]**: čistá bavlna nebo len, ne saténová stuha z polyesteru, krev z potravinářské barvy. Vzplane rychle **[N]**
-- [ ] Kůstka od kata **[S]**, s cedulkou s číslem dodávky **[N]**: slané těsto usušené úplně doprostřed, protože vlhké může v ohni praskat, nebo vyřezaná ze dřeva. Cedulka papírová na bavlněné niti **[N]**
-- [ ] Panenka z větviček **[S]**: suché větvičky svázané jutovým nebo bavlněným provázkem **[N]**
+- [ ] Prsten vévodkyně **[S]**: hotový nelakovaný dřevěný kroužek na prst, namočený do silného čaje. Místo drahokamu má tečku červené potravinářské barvy. Hráč z komory ho nosí na ruce až k soudu, proto musí být hladký, a barva zaschlá, aby nepouštěla. Komu nesedí, ten ho má na zápěstí na bavlněné šňůrce
+- [ ] Ampulka s krví a s vážkou, bez znaku alchymisty **[S]**: kus bambusové tyče na rostliny, asi 8 cm dlouhý a 2 cm silný. Uřízněte ho těsně pod kolénkem, kolénko je dno, a nahoru patří korek. Vážku otiskněte razítkem 16 mm. Krev je voda se škrobem a potravinářskou barvou, lžička se nalije těsně před hrou. Každý kus předem zkuste s vodou, jestli neteče. **Před vhozením do ohně se vytáhne korek a na kusu nesmí zůstat druhá uzavřená komůrka, jinak bambus v ohni praskne**
+- [ ] Svíticí kámen **[S]**, se znakem alchymisty: špalíček ze silnější větve bez kůry, asi 4 cm, s hranami sraženými smirkem a obarvený čajem. Svítí jen znak: natřete ho přes papírovou šablonu ze [zjednodušeného znaku](znak-alchymisty.md) směsí škrobového lepidla a svíticího prášku. Prášku je tak potřeba málo. Při míchání noste respirátor, kámen nesmí zmoknout a před každou skupinou se nasvítí
+- [ ] Svazek sušených bylin **[S]**: hrst kuchyňských bylin svázaná bavlněnou nití, nic jedovatého
+- [ ] Mašle se zaschlou krví, bez znaku **[S]**: pruh natržený ze starého bavlněného prostěradla, pocákaný potravinářskou barvou a usušený. Nepoužívejte polyesterovou stuhu. Bavlna vzplane rychle
+- [ ] Kůstka od kata **[S]**, s cedulkou s číslem dodávky: slané těsto (dva díly mouky, jeden díl soli, voda podle potřeby), váleček do tloušťky 1,5 cm s vymáčknutými konci. Musí být vysušená až doprostřed, vlhká může v ohni praskat. Cedulka je papírová na bavlněné niti
+- [ ] Panenka z větviček **[S]**: dvě suché větvičky do kříže, omotané jutovým nebo bavlněným provázkem. Symbol a část zprávy jsou na papírové cedulce
+
+**Nákup na celou várku:** dřevěné kroužky, bambusové tyče, korky, svíticí prášek (hlinitan strontnatý), juta, bavlněná nit a potravinářská barva. Ostatní se najde doma nebo na zahradě.
 
 ## Jak číst
 

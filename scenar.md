@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 11:42
+Stav k 31. 12. 2026, 13:12
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -14,9 +14,9 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 4. Vévodkyně se promění ve strigu a zakousne svou komornou, dnešní přízrak. Vévoda ji zavře do sklepa a všem řekne, že zemřela.
 5. Služka, která od covenu odešla, chce vévodkyni pustit ven. Vévoda jí v tom zabrání.
 6. Onemocní dcera a lékaři nepomohou. **Schváleno:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
-7. Služka chodí tajně za dcerou a kuchařka jí každou noc dává bylinkový odvar, který proměnu zpomaluje.
+7. Služka chodí každou noc tajně za dcerou a nosí jí bylinkový odvar, který proměnu zpomaluje. **Schváleno:** odvar vařila kuchařka podle instrukcí služky.
 8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Schváleno:** dítě zabil sirup, který rodičům poslal alchymista. **Návrh:** služka to zjistila a přišla pozdě.
-9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí.
+9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí. Od zatčení služky dcera odvar nedostává.
 10. Přijíždějí hráči.
 
 **Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
