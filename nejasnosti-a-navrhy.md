@@ -222,7 +222,7 @@ Soud má na starosti Michal, jsou tu proto jen body, které už otevřené jsou.
 **12.8 Má dav zmlknout, když soudce pokládá svou otázku?** Dav jinak během soudu vykřikuje drby. Návrh: ano, aby otázku všichni slyšeli.
 - Rozhodnutí:
 
-**12.9 Platí výkřiky davu?** Jsou vybrané z pomluv, které už ve hře zazněly, a jejich seznam je ve [scénáři](scenar.md#12-soud-michal-anička-pohunci-lynčující-dav).
+**12.9 Platí výkřiky davu?** Jsou vybrané z pomluv, které už ve hře zazněly, a jejich seznam je v [textu pro soud](Texty/12-soud.md#dav-tahák).
 - Rozhodnutí:
 
 **12.10 Platí nové repliky a pokyny u soudu?** Jsou označené [N] v [textu pro soud](Texty/12-soud.md) a ve [verzi soudce pro skupinu žen](Texty/12-soudce-sestry.md).

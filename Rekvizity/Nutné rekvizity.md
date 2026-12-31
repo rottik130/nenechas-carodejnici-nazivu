@@ -229,10 +229,14 @@ Používá klec ze zastávky 1, nic dalšího není potřeba.
 
 - [ ] Stůl a židle pro soudce
 - [ ] Pevný stupínek pod stůl i židli, ideálně, aby soudce seděl nad hráči. Kolem okrajů lišta, aby z něj židle nesjela
+- [ ] Dřevěné kladívko s podložkou pro soudce, zaklepáním ztichne dav
+- [ ] Malá lampička na baterie na soudcův stůl **[N]**
+- [ ] Desky na listy soudce, vypadají jako spis obviněné **[N]**
 - [ ] Do kůlny přímotop, venkovní prodlužovačka a deka, ostatní si Anička zařídí sama
 - [ ] Měkká podložka před soudce, schovaná pod látkou, a chrániče kolen pro služku
 - [ ] Světla podél cesty od kůlny k soudu
 - [ ] Hnědý pečicí papír a silný fix na vážku **[S]**
+- [ ] Závaží na pečicí papír, aby ho neodnesl vítr **[N]**
 - [ ] Hořící kříž, hotový z minulé únikovky
 - [ ] Kovový koš nebo ohniště na pálení artefaktů
 - [ ] Hasicí přístroj a kbelík vody, na dosah hasiče, který u soudu hraje
