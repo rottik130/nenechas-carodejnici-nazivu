@@ -14,7 +14,7 @@ Rekvizita pro víc místností. Znak je půlměsíc rohy dolů se sedmi vypuklin
 | [Plný znak na A3](znak-covenu-plny-a3.pdf) | Menší znak na jeden list, 29 cm široký. |
 | [Šablona na kůži](znak-covenu-sablona-na-kuzi.pdf) | Zjednodušený znak v šířkách 9, 7, 5 a 3 cm. |
 | [Plný znak SVG](znak-covenu-plny.svg), [zjednodušený znak SVG](znak-covenu-zjednoduseny.svg) | Pro tiskárnu, plotr nebo vypalování v libovolné velikosti. |
-| [Přívěsek na náhrdelník](znak-covenu-privesek.3mf) | Oboustranný model pro 3D tisk nastojato, 8 × 7 cm, i s odlamovací oporou a chladicí věží. Tiskne se po jednom, potřebujete dva. |
+| [Přívěsek na náhrdelník](znak-covenu-privesek.3mf) | Oboustranný model pro 3D tisk nastojato, 8 × 7 cm, bez podpěr. Tiskne se po jednom, potřebujete dva. |
 | [Obrázek šperku](znak-covenu-sperk.jpg) | Do deníku, dopisů nebo jako předloha. |
 
 Soubory PDF tiskněte na 100 %, ne „přizpůsobit stránce“. Velké díly ustřihněte podle čárkovaného rámečku a slepte.
@@ -44,18 +44,16 @@ Na ruku stačí šířka 7 cm. Znak 3 cm je v šeru špatně vidět. Použijte b
 
 Lunice je stejná z obou stran, takže nevadí, když se přívěsek na krku přetočí.
 
-![Přívěsek nastojato na podložce, opora a chladicí věž jsou modré](znak-covenu-privesek-tisk.jpg)
+![Přívěsek nastojato na podložce, obě strany](znak-covenu-privesek-tisk.jpg)
 
 **Tisk nastojato na Bambu Lab P2S:**
 
-1. Model otevřete a neotáčejte ho. Stojí na oušku, hroty míří nahoru, opora i chladicí věž jsou jeho součástí. Nepoužívejte automatickou orientaci.
-2. Podpěry ve sliceru vypněte. Tryska 0,4 mm, vrstva 0,12 mm, plná výplň, okraj (brim) 5 mm.
-3. Vnější stěny tiskněte pomalu, zhruba 50 mm/s.
-4. V nastavení filamentu na kartě chlazení nechte zapnuté zpomalování kvůli chlazení a čas vrstvy, pod kterým tiskárna zpomaluje, zvyšte na 12 sekund. Ventilátor nechte na 100 %.
-5. Věž vedle přívěsku nemažte. Nahoře se tisknou už jen dva úzké hroty, a zatímco tryska objíždí věž, hroty vychladnou.
-6. Po vychladnutí oporu odlomte do stran, ne dopředu ani dozadu. Dotýká se jen úzké vnější hrany v osmi malých bodech, reliéfu ani na jedné straně. Stopy na hraně začistěte jemným brusným papírem.
+1. Model stojí na oušku a hroty míří nahoru. Nepoužívejte automatickou orientaci.
+2. Podpěry v modelu nejsou, přidejte si je ve sliceru. Potřebuje je hlavně spodní vnější oblouk po obou stranách ouška. Ať se dotýkají jen úzké hrany, ne reliéfu.
+3. Tryska 0,4 mm, vrstva 0,12 mm, plná výplň, okraj (brim) 5 mm. Vnější stěny tiskněte pomalu, zhruba 50 mm/s.
+4. Nahoře se tisknou už jen dva úzké hroty. V chlazení filamentu proto nechte zapnuté zpomalování a čas vrstvy, pod kterým tiskárna zpomaluje, zvyšte na 12 sekund.
 
-Přívěsek váží asi 13 g, opora s věží 14 g. Nejlepší je žluté nebo hnědé PLA, protože případný oděrek pak není tolik vidět. Nastojato jsou kapky a hroty křehčí na ohnutí, proto s nimi zacházejte opatrně. Model je zkontrolovaný po vrstvách v počítači, vytištěný zatím ne.
+Přívěsek váží asi 13 g. Nejlepší je žluté nebo hnědé PLA, protože případný oděrek pak není tolik vidět. Nastojato jsou kapky a hroty křehčí na ohnutí, proto s nimi zacházejte opatrně. Model je zkontrolovaný v počítači, vytištěný zatím ne.
 
 **Zlatý povrch ze spreje:**
 
