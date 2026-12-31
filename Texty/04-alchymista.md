@@ -6,7 +6,7 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 ## Tahák
 
-Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. **[N3]** a **[N5]** ještě nejsou rozhodnuté. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
+Číslované body říká nebo hraje alchymista. Kurzíva popisuje, co kdo dělá mezi nimi. Značka **[N5]** ukazuje, co Michal ještě nerozhodl: kde leží deník. Verze k tisku na jednu stranu A4: [04-alchymista-tahak.pdf](04-alchymista-tahak.pdf).
 
 **Kam s tahákem:** Tanyny má tahák v kožených deskách s nápisem „Receptura“. Alchymista desky nosí v ruce nebo desky opře o stojánek textem k sobě. Když chce hráč do desek nahlédnout, alchymista desky zaklapne: „Do mých receptur smí nahlížet jen dějiny.“
 
@@ -151,7 +151,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Písek běží!
 
-*Alchymista otočí sypací hodiny. Hráč ve skladu hledá lahvičku podle popisu od hráče u stolu. [N3] Eliška popis slyší přes pootevřené dveře taky, takže od alchymisty žádný signál nepotřebuje. Přízrak zařve, až hráč ve skladu vezme správnou lahvičku do ruky.*
+*Alchymista otočí sypací hodiny. Hráč ve skladu hledá lahvičku podle popisu od hráče u stolu. Eliška popis slyší přes pootevřené dveře taky, takže od alchymisty žádný signál nepotřebuje. Přízrak zařve, až hráč ve skladu vezme správnou lahvičku do ruky. Lahvičky se od sebe dají poznat hmatem, třeba hranatá, kulatá s dlouhým hrdlem a omotaná provázkem.*
 
 ## 4. Pitva a písek
 
@@ -336,5 +336,4 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
-| [N3] | Eliška pozná správnou lahvičku z popisu, který slyší přes pootevřené dveře, a zařve, až hráč ve skladu vezme správnou lahvičku do ruky. | Eliška zařve, až hráč ve skladu s lahvičkou zamíří ke dveřím. |
 | [N5] | Deník leží pod podnosem spolu s dopisem a protokolem. Dopis pod podnosem Michal schválil, místo pro deník ještě není rozhodnuté. | Deník leží jinde a pod podnosem zůstane jen dopis a protokol. |
