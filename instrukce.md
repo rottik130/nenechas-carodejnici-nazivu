@@ -40,11 +40,11 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 
 V areálu jsou vždy dvě skupiny hráčů, a proto každý herec zůstává ve své místnosti. Co se má z jiné postavy ozvat jinde, jde z reproduktoru. Mezi místnostmi chodí jen průvodci a kněz, který je putovní už v podkladech.
 
-**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce přes Messenger, ne hodiny.
+**Návrh, kdy pustit další skupinu:** když předchozí skupina vejde k milence (zastávka 8). Rozhoduje hlášení průvodce přes Messenger, ne hodiny. Od třetí skupiny musí být navíc předchozí skupina po soudu a artefakty vrácené na místech.
 
 - **Vesničan:** druhá skupina projde kolem klece dřív, než první přijde k mučírně. Než průvodce přivede svou skupinu ke kleci, ověří u druhého, že je volná.
 - **Kněz:** nejdřív odbaví první skupinu v mučírně a u lana, pak jde k dceři. Když nestihne dojít, scéna u dcery proběhne bez něj.
-- **Průvodci:** jsou potřeba dva, jeden na skupinu po celou cestu.
+- **Průvodci:** jsou potřeba dva, jeden na skupinu po celou cestu. Jejich práci popisují [instrukce pro průvodce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/pruvodce.md).
 - **Příprava po odchodu skupiny:** herec vrátí místnost do původního stavu sám. Vejce, provaz, lahvičky, kostičky, panenky a důkaz v hrobě mají náhradní sadu po ruce.
 
 ## Plánek 1. patra
@@ -150,7 +150,7 @@ Sedm artefaktů zůstává podle podkladů. Poslední sloupec říká, co má hr
 - [ ] Cedulka s číslem dodávky na kůstku a stejné číslo na účet kata
 - [ ] Seznam covenu se symboly a jedním škrtnutým jménem, dvakrát
 - [ ] Pět panenek podle seznamu a tři až čtyři falešné
-- [ ] Sada sedmi spalitelných artefaktů pro každou skupinu, provedení je v Nutných rekvizitách
+- [ ] Sada sedmi spalitelných artefaktů pro každou skupinu, provedení je v Nutných rekvizitách. Po soudu je průvodce sebere a vrátí hercům, spálený kus nahradí náhradním
 - [ ] Nahrávky: škrábání, dech, podprahový tón, smích, křik a věta alchymisty k soudu
 
 ## Co zbývá rozhodnout
