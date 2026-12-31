@@ -18,7 +18,7 @@ Sedm artefaktů, které hráči během hry posbírají, u soudu je položí na s
 | 6 | Kůstka od kata | 9. Mučírna, dá ji kat |
 | 7 | Panenka z větviček | 11. Temný les, jedna z panenek podle seznamu |
 
-Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu opravdu spálí. Zbylých šest se dá vrátit do hry jako záloha.
+Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu opravdu spálí. Zbylých šest průvodce po soudu sebere a vrátí hercům, postup je v [instrukcích pro průvodce](../Texty/pruvodce.md). **Návrh:** stačí tak dvě celé sady v oběhu a náhradní kusy od každého druhu.
 
 ### Jak je vyrobit
 
@@ -49,6 +49,13 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Malé reproduktory do místností, kde hraje nahrávka **[N]**
 - [ ] Vytisknout [znak covenu](znak-covenu.md), lunici: velké díly na dveře a stan, šablonu na kůži. Kam přesně patří, je u zastávek 8, 9, 11 a u kostýmů
 - [ ] Vytisknout [znak alchymisty](znak-alchymisty.md), kámen mudrců. V deníku, protokolu a dopisu katovi už je, ty stačí vytisknout. Zvlášť je potřeba na lékařský záznam, svíticí kámen a lahvičku od sirupu
+
+## Průvodci
+
+- [ ] Vytištěný tahák pro každého průvodce, tvrdé desky a tužka
+- [ ] Bílá páska na rukáv pro hráče, který jde sám, jedna pro každou skupinu **[N]**
+- [ ] Krabice na náhradní artefakty do komory v přízemí **[N]**
+- [ ] Powerbanka pro telefony průvodců **[N]**
 
 ## Nápovědy v přízemí
 
