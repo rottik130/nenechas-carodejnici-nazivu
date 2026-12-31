@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 15:59
+Stav k 31. 12. 2026, 16:01
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -279,7 +279,7 @@ Nejsilnější strach v domě a zároveň nejsmutnější scéna. Hráči přijd
 
 **Dvě místnosti:** sklep tvoří kotelna a sklad uhlí. Striga patří do skladu, vychází z něj k hráčům a po složení obrazce se tam zase schová.
 
-**Návrh:** bedna s vínem i kostičky jsou v kotelně, bedna naproti průchodu do skladu. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
+**Rozhodnuto:** bedna s vínem stojí v kotelně vedle průchodu do skladu uhlí. **Návrh:** kostičky jsou také v kotelně. Když je obrazec hotový dřív než hádanka, striga hádanku dokončí ze tmy skladu a klíč posune hráčům po zemi.
 
 **Světlo a zvuk:** světlo na schodech ovládá průvodce. Zhasne, až když jsou všichni dole, a rozsvítí, než někdo vstoupí na schody. Kdo bude ovládat zvuk, se teprve rozhodne.
 
@@ -299,7 +299,7 @@ Podprahová hudba (z podkladů), velmi hluboká a tichá. Tesařská svítilna s
 
 ### Lekačka
 
-Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga zatím nehybně čeká ve tmě skladu uhlí, v průchodu za jejich zády. Když se první z nich dotkne zámku, řekne klidným hlasem za jejich zády: „To je moje.“
+Hráči se dívají na bednu, odkud se škrábání ozývá z reproduktoru. Striga zatím nehybně čeká ve tmě skladu uhlí, dva kroky za průchodem. Když se první z nich dotkne zámku, řekne klidným hlasem hned vedle nich: „To je moje.“ Vyjde, až když hráči od bedny ucouvnou.
 
 ### Nápověda
 
