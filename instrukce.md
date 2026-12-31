@@ -56,7 +56,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 **Co z plánku plyne, návrh**
 
 - **V patře je vždy jen jedna skupina.** Druhá tam přijde, až když je první u milenky, takže se na chodbě nepotkají. Patro musí být prázdné, než průvodce další skupinu pustí po schodech nahoru.
-- **Prsten v komoře:** rozhodnuto. Komoda s vážkou a hlavolamem stojí v komoře, ne za zástěnou. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout.
+- **Prsten v komoře:** rozhodnuto. Komoda s vážkou a hlavolamem stojí v komoře, ne za zástěnou. Je tam tma na UV světlo a hráč je opravdu sám. Podklady tam UV lampičku už mají. Dveře zůstanou pootevřené a nejdou zamknout. Hráče do komory vybírá vévoda, tento hráč pak nosí prsten až k soudu a do skladu k přízraku jde jiný (rozhodnuto).
 - **Průvodce na chodbě:** když hráči odcházejí od dcery, stojí mezi jejími dveřmi a schody, aby nikdo vyděšený neběžel dolů.
 - **Sklad:** hráč z něj uteče vždy do laboratoře, nikdy ke schodům. Cesta od skladu přes laboratoř na chodbu proto musí zůstat volná a obě dveře odemčené, i kvůli Elišce. Sklad nemá okno ani topení, takže je v něm úplná tma a zima.
 - **Tenká stěna:** pokoj dcery sousedí se skladem. Dokud jsou hráči u dcery, je přízrak potichu.

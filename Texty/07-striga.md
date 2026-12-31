@@ -16,7 +16,7 @@ U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi čí
 
 **STRIGA: ČÍHÁ, VÍTÁ, ZKOUŠÍ, VZPOMÍNÁ, PROSÍ.**
 
-*Striga je schovaná ve skladu uhlí. Průvodce rozsvítí schody a hráči sejdou do kotelny. Když poslední hráč stojí na rovné zemi, průvodce světlo na schodech ztlumí.*
+*Striga je schovaná ve skladu uhlí. Průvodce rozsvítí schody a hráči sejdou do kotelny. Když poslední hráč stojí na rovné zemi, průvodce na schodech zhasne.*
 
 **1. Číhá:** Striga mlčí a ve skladu uhlí pomalu škrábe drápy po podlaze [N1].
 
@@ -52,7 +52,7 @@ U číslovaných bodů mluví striga. Kurzíva popisuje, co kdo dělá mezi čí
 
 *Hráči odemknou bednu, vezmou víno a jdou ke schodům.*
 
-**10. Prosí:** Striga potichu: „Neříkejte doktorovi, že já mluvím.“
+**10. Prosí:** Striga potichu, dřív než první hráč vstoupí na schody: „Neříkejte doktorovi, že já mluvím.“ Průvodce hned nato na schodech rozsvítí.
 
 *Striga mlčí a nehýbe se, dokud hráči nejsou nahoře. Pak striga připraví sklep pro další skupinu.*
 
@@ -81,7 +81,7 @@ Striga je vévodkyně, o které vévoda všem řekl, že zemřela. Hráči se ma
 
 *Podprahová hudba hraje celou dobu, velmi hluboko a tiše. Striga je schovaná ve tmě ve skladu uhlí. Průvodce otevře dveře pod schody, rozsvítí schodiště a zůstane nahoře u otevřených dveří. Hráči sejdou do kotelny.*
 
-*Průvodce počká, až poslední hráč stojí na rovné zemi. Teprve potom průvodce světlo na schodech ztlumí. Striga mlčí a pomalu škrábe drápy po podlaze [N1], takže hráči slyší, že ve skladu uhlí něco je.*
+*Průvodce počká, až poslední hráč stojí na rovné zemi. Teprve potom průvodce na schodech zhasne. Striga mlčí a pomalu škrábe drápy po podlaze [N1], takže hráči slyší, že ve skladu uhlí něco je.*
 
 ## 2. Lekačka
 
@@ -162,7 +162,7 @@ Text nápovědy se doplní, až bude hádanka.
 
 > Neříkejte doktorovi, že já mluvím. **(scénář)**
 
-*Průvodce rozsvítí schody naplno a hráči odejdou. Dokud hráči stoupají po schodech, striga mlčí a nehýbe se, na schodech se nikdo leknout nesmí.*
+*Průvodce na schodech naplno rozsvítí a teprve potom hráči vstoupí na schody. Dokud hráči stoupají po schodech, striga mlčí a nehýbe se, na schodech se nikdo leknout nesmí.*
 
 ## Na co se hráči můžou zeptat
 
@@ -188,7 +188,7 @@ Všechny odpovědi v tabulce jsou nové **[N5]**.
 
 ## Bezpečí
 
-- **Schody** mají při příchodu i odchodu hráčů rozsvíceno, zábradlí a svítící pásku. Světlo na schodech ovládá průvodce, během hry světlo jen ztlumí a nikdy úplně nezhasne. Lekačka přijde až na rovné zemi.
+- **Schody** mají při příchodu i odchodu hráčů rozsvíceno, zábradlí a svítící pásku. Světlo na schodech ovládá průvodce, zhasne až ve chvíli, kdy na schodech nikdo není, a rozsvítí dřív, než na schody někdo vstoupí. Průvodce stojí celou dobu u vypínače. Lekačka přijde až na rovné zemi.
 - **Cesta ven:** striga nikdy nestojí mezi hráči a schody. Dveře nahoře zůstanou otevřené a průvodce stojí u dveří.
 - **Odstup:** striga se hráčů nedotýká a drží se dva metry od hráčů. Drápy jsou z pěny nebo z měkkého plastu.
 - **Kostičky** jsou vyvařené, vybělené a usušené, nebo plastové. Striga kostičky rozhází po zemi stranou od cesty ke schodům a nikdy kostičky nehází po hráčích.

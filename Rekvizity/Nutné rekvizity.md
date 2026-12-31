@@ -24,7 +24,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 
 **Návrh provedení [N].** Všechno je ze dřeva, papíru, slaného těsta, bavlny nebo bylin. Nepatří sem plast, uzavřené sklo, drátky, tavné lepidlo, lak ani barvy ve spreji. Od každého druhu předem spalte jeden kus venku u hasiče.
 
-- [ ] Prsten vévodkyně **[S]**: dřevěný kroužek obarvený čajem nebo mořidlem na vodní bázi, vypálený ornament a místo drahokamu vyřezaný výstupek obarvený potravinářskou barvou **[N]**
+- [ ] Prsten vévodkyně **[S]**: dřevěný kroužek obarvený čajem nebo mořidlem na vodní bázi, vypálený ornament a místo drahokamu vyřezaný výstupek obarvený potravinářskou barvou **[N]**. Hráč z komory prsten nosí až k soudu, proto má být dost velký na prst a hladký. Komu nesedí, ten ho má na zápěstí na bavlněné šňůrce **[N]**
 - [ ] Ampulka s krví a s malou vážkou, bez znaku alchymisty **[S]**: bambusová nebo dřevěná trubička s korkem, uvnitř vytřená včelím voskem, znak vypálený do dřeva. Krev je voda se škrobem a potravinářskou barvou, stačí na pár kapek pro alchymistu. Před vhozením do ohně se vytáhne korek, jinak by v ní pára mohla zvednout tlak. Těsnost předem vyzkoušejte **[N]**
 - [ ] Svíticí kámen **[S]**, se znakem alchymisty **[N]**: kus měkkého dřeva obroušený do tvaru oblázku, natřený škrobovým lepidlem s fotoluminiscenčním práškem (hlinitan strontnatý). Prášek sám nehoří, dřevo pod ním ano. Při míchání noste respirátor, kámen nesmí zmoknout a před každou skupinou se nasvítí lampou **[N]**
 - [ ] Svazek sušených bylin **[S]**: jen kuchyňské byliny svázané bavlněnou nití, nic jedovatého **[N]**
@@ -53,7 +53,6 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 ## Průvodci
 
 - [ ] Vytištěný tahák pro každého průvodce, tvrdé desky a tužka
-- [ ] Bílá páska na rukáv pro hráče, který jde sám, jedna pro každou skupinu **[N]**
 - [ ] Krabice na náhradní artefakty do komory v přízemí **[N]**
 - [ ] Powerbanka pro telefony průvodců **[N]**
 

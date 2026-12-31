@@ -28,7 +28,7 @@ U číslovaných bodů mluví vévoda. Kurzíva popisuje, co vévoda a hráči d
 
 **5. Prsten:** „Prsten mé ženy jsem zamkl v komoře na chodbě. Vy máte klidné oči. Vy tam půjdete za mě.“
 
-*Jeden hráč odejde do komory. Vévoda počká, až bude tento hráč pryč.*
+*Vévoda ukáže na kteréhokoli hráče. Když tento hráč nechce, vévoda ukáže na jiného. Hráč odejde do komory. Vévoda počká, až bude tento hráč pryč.*
 
 **6. Ostatní hráči:** „Vy ostatní zůstaňte se mnou. Klíč k prstenu leží tady. Klidně tu hledejte.“
 
@@ -40,9 +40,9 @@ U číslovaných bodů mluví vévoda. Kurzíva popisuje, co vévoda a hráči d
 
 *Hráč z komory přinese prsten a podá prsten vévodovi.*
 
-**8. Vrácení prstenu:** „Ten prsten je studený.“ Vévoda dlouho mlčí. „Já se na ten prsten nemohu dívat. Mějte prsten u sebe až do soudu.“
+**8. Vrácení prstenu:** „Ten prsten je studený.“ Vévoda dlouho mlčí. „Já se na ten prsten nemohu dívat. Noste prsten na ruce až do soudu.“
 
-*Vévoda vrátí prsten hráčům a vstane. Účet a dopis leží na stole navrchu.*
+*Vévoda vrátí prsten hráči z komory a vstane. Podle prstenu alchymista pozná, koho už nemá poslat do skladu. Účet a dopis leží na stole navrchu.*
 
 **9. Odchod:** „Jděte za mou dcerou. Pokoj mé dcery je naproti. Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Dveře otevře slovo ze svitku, ne čísla z komory. Nápověda: „Vraťte se ke svitku. To slovo je ve svitku.“
 
@@ -106,7 +106,7 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 >
 > Prsten jsem zamkl v komoře na chodbě. Zamkl jsem ho sám před sebou. Já do té komory nedojdu, nohy mě tam nenesou.
 
-*Vévoda vybere jednoho hráče a ukáže na něj.*
+*Vévoda vybere kteréhokoli hráče a ukáže na něj. Průvodce Milanovi předem napíše, když někdo do komory nesmí. Když vybraný hráč nechce, vévoda ho nepřemlouvá a ukáže na jiného.*
 
 > Vy máte klidné oči. Vy tam půjdete za mě. V komoře leží lampa a ta lampa ukáže, co oko nevidí. Dobře se dívejte.
 
@@ -180,11 +180,11 @@ Vévodovy věty hráče jen postrčí. Skutečnou nápovědu dává pro všechny
 
 > Ten prsten je studený. Na ruce mé ženy ten prsten nikdy studený nebyl.
 
-*Vévoda se na prsten podívá a pak prsten rychle vrátí hráčům.*
+*Vévoda se na prsten podívá a pak prsten rychle vrátí hráči z komory, nikomu jinému. Hráč z komory prsten nosí až k soudu a alchymista podle prstenu pozná, koho už nemá poslat do skladu.*
 
 > Ne. Vezměte si ten prsten. Myslel jsem, že mi prsten uleví, ale já se na něj nemohu dívat.
 >
-> Mějte prsten u sebe až do soudu. Ať je tam s vámi i kousek mé ženy.
+> Noste ten prsten na ruce až do soudu. Ať je tam s vámi i kousek mé ženy.
 
 ## 6. Odchod k dceři
 

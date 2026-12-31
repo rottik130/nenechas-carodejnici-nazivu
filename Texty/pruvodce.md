@@ -6,13 +6,13 @@ Pro oba průvodce, každý vede jednu skupinu od vchodu až po soud. V textu je 
 
 ## Tahák
 
-Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Průvodce má tahák v deskách a hráčům desky nepůjčuje. Značky **[N1]** až **[N8]** jsou návrhy, které Michal ještě neschválil. Jejich seznam je na konci.
+Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Průvodce má tahák v deskách a hráčům desky nepůjčuje. Značky **[N1]** a **[N3]** až **[N8]** jsou návrhy, které Michal ještě neschválil. Jejich seznam je na konci.
 
 **Před každými dveřmi průvodce udělá čtyři věci:**
 
 1. **Artefakt:** průvodce zkontroluje, že hráči mají artefakt z místnosti, ze které odcházejí.
 2. **Volno:** průvodce ověří přes Messenger, že další místo je volné.
-3. **Sám:** před vévodou a před alchymistou průvodce vybere hráče, který půjde sám.
+3. **Sám:** před alchymistou průvodce zkontroluje, že prsten má hráč, který byl v komoře. Hráč s prstenem do skladu nejde.
 4. **Hlášení:** průvodce napíše, kam skupina jde, a poznamená si čas.
 
 **Pět míst, kde průvodce čeká na zprávu:**
@@ -25,7 +25,9 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 | sejít z patra pro nápovědu | „Chodba je volná“ |
 | vyjít se skupinou do tunelu | „Zahrada je volná“ |
 
-**Kdo jde sám:** jeden hráč do komory (zastávka 2) a jiný hráč do skladu k přízraku (zastávka 5). Nikdo jiný a nikam jinam. Kdo nechce, nejde.
+**Kdo jde sám:** do komory (zastávka 2) hráč, kterého si vybere vévoda. Tenhle hráč potom nosí prsten. Do skladu k přízraku (zastávka 5) jiný hráč, **bez prstenu**. Kdo nechce, nejde.
+
+**Schody do sklepa:** průvodce rozsvítí, než hráči vstoupí na schody. Průvodce zhasne, až když poslední hráč stojí dole. Před odchodem průvodce zase rozsvítí. Dokud je na schodech kdokoli, průvodce nezhasíná.
 
 **Tempo:** jedno zaklepání na dveře znamená „zrychlit“, dvě zaklepání znamenají „zpomalit“ [N4].
 
@@ -34,7 +36,7 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 | Zastávka | Hráči odejdou, když | Hráči mají |
 | --- | --- | --- |
 | 1. Brána | vesničan přijal kříž s vážkou | nic |
-| 2. Vévoda | „Ta dívka je pořád moje dcera.“ | prsten |
+| 2. Vévoda | „Ta dívka je pořád moje dcera.“ | prsten, nosí ho hráč z komory |
 | 3. Dcera | „Nedávejte všechnu moji krev tomu, kdo ji chce.“ | ampulku, papír s vážkou |
 | 4. a 5. Alchymista | hráči řekli „žlutá“ a doktor je poslal do kuchyně | kámen, ampulku |
 | 6. Kuchyně | „Včera to dole zpívalo.“ | byliny, obrázek z vejce |
@@ -51,12 +53,12 @@ Verze k tisku na jednu stranu A4: [pruvodce-tahak.pdf](pruvodce-tahak.pdf). Prů
 
 ## Kdo je průvodce ve hře
 
-**Návrh [N1]:** průvodce hraje písaře řádu, který vyšetřovatele doprovází a zapisuje důkazy. Písař má důvod počítat artefakty, popohánět hráče i určovat, kdo kam půjde. Desky s tahákem a časy jsou písařovy zápisky.
+**Návrh [N1]:** průvodce hraje písaře řádu, který vyšetřovatele doprovází a zapisuje důkazy. Písař má důvod počítat artefakty, popohánět hráče i hlídat, kdo kam půjde. Desky s tahákem a časy jsou písařovy zápisky.
 
 - Průvodce říká alchymistovi **doktor**, slovo alchymista před hráči nepoužívá.
 - Průvodce nikdy neřekne, kdo je viník, a hráče neupozorňuje na stopy, které hráči ve sklepě přehlédli.
 - Průvodce v běžné řeči neříká slovo „světlo“, protože je to stop slovo. Místo něj říká „lampa“ nebo „svíce“.
-- Během scény průvodce stojí za dveřmi. Do místnosti průvodce vstoupí jen kvůli bezpečí nebo když hráče odvádí.
+- Během scény průvodce stojí za dveřmi. Do místnosti průvodce vstoupí jen kvůli bezpečí, když hráče odvádí nebo když herci ukazuje, kdo už byl sám.
 
 ## Než hra začne
 
@@ -90,13 +92,13 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 ### 2. Vévoda Perington a komora
 
-**Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory a pod UV lampou najde vážku s čísly. Ostatní podle čísel najdou v šatně svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráčům, protože se na něj nemůže dívat.
+**Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory a pod UV lampou najde vážku s čísly. Ostatní podle čísel najdou v šatně svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat.
 
-**Průvodce:** Průvodce dá před dveřmi vybranému hráči pásku. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel.
+**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho.
 
-> **ODCHOD:** Vévoda vrátil hráčům prsten a u dveří řekl: **„Ta dívka je pořád moje dcera.“**
+> **ODCHOD:** Vévoda vrátil prsten hráči z komory a u dveří řekl: **„Ta dívka je pořád moje dcera.“**
 >
-> Hráči mají **prsten** a znají slovo STRIGA, protože otevírá i pokoj dcery.
+> Hráč z komory má **prsten na sobě** a hráči znají slovo STRIGA, protože otevírá i pokoj dcery.
 
 ### 3. Dcera
 
@@ -112,7 +114,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Veselý „doktor“ chystá lektvar pro dceru a chybí mu přísada. Jeden hráč jde sám do tmavého skladu a po hmatu hledá lahvičku, kterou mu jiný hráč popisuje podle nákresu a přitom pitvá kočku. Ve skladu straší přízrak komorné. Hráči se dozvědí žlutou barvu, dostanou kámen a najdou deník, ze kterého je poznat, co doktor dívce doopravdy dělá.
 
-**Průvodce:** Průvodce dá před dveřmi pásku jinému hráči než u vévody a předem napíše Elišce, jestli se ho přízrak smí dotknout. Když hráči začnou pracovat, průvodce pomůže Ele vrátit postel nad vážku, zavře dveře a rozhází zámek. Pak se průvodce vrátí ke dveřím laboratoře. Cesta ze skladu na chodbu zůstává volná. Nakonec se průvodce zeptá Elišky, jestli jí není zima.
+**Průvodce:** Průvodce před dveřmi zkontroluje, že prsten má hráč z komory, protože alchymista do skladu pošle hráče bez prstenu. Ve dveřích průvodce alchymistovi ještě za zády hráčů ukáže na toho, kdo už byl sám. Tanyny průvodce předem napíše, koho do skladu poslat nesmí, a Elišce, jestli se přízrak hráče smí dotknout. Když hráči začnou pracovat, průvodce pomůže Ele vrátit postel nad vážku, zavře dveře a rozhází zámek. Pak se průvodce vrátí ke dveřím laboratoře. Cesta ze skladu na chodbu zůstává volná. Nakonec se průvodce zeptá Elišky, jestli jí není zima.
 
 > **ODCHOD:** Hráči odpověděli, že správná barva je **žlutá**, a alchymista je poslal do kuchyně. Alchymista za hráči ještě volá: „Až se soudce zeptá, kdo tu dívku každou noc léčí, řekněte, že já.“ **[N]**
 >
@@ -132,9 +134,16 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Hráči jdou pro víno a najdou strigu, tedy vévodkyni, která měla být mrtvá. Striga dá hádanku a za správnou odpověď vydá klíč od bedny s vínem. Z kostiček hráči skládají obrazec, který strigu zažene do skladu uhlí. Striga vzpomíná na svou dceru.
 
-**Průvodce:** Průvodce rozsvítí schody, zůstane nahoře u otevřených dveří a schody ztlumí, až když poslední hráč stojí dole na rovné zemi. Před odchodem hráčů průvodce schody zase naplno rozsvítí. Obrázek z vejce si průvodce od hráčů vezme a později ho vrátí do kuchyně.
+**Průvodce:** Průvodce stojí celou scénu nahoře u otevřených dveří s rukou u vypínače a ovládá světlo na schodech:
 
-> **ODCHOD:** Bedna je otevřená a striga potichu řekla: **„Neříkejte doktorovi, že já mluvím.“** Průvodce rozsvítí schody naplno a teprve potom jdou hráči nahoru.
+1. **Rozsvítí,** než první hráč vstoupí na schody.
+2. **Zhasne,** až když poslední hráč stojí dole na rovné zemi. Teprve potom začne striga strašit.
+3. **Rozsvítí,** jakmile striga řekne „Neříkejte doktorovi, že já mluvím“, a hráči jdou nahoru.
+4. **Zhasne,** až když je nahoře poslední hráč.
+
+**Dokud je na schodech kdokoli, průvodce nikdy nezhasíná.** Průvodce rozsvítí hned i tehdy, když někdo zamíří ke schodům dřív, když jdou hráči pro nápovědu, nebo když někdo řekne stop slovo. Po návratu z nápovědy zase zhasne, až když jsou všichni dole. Obrázek z vejce si průvodce od hráčů vezme a později ho vrátí do kuchyně.
+
+> **ODCHOD:** Bedna je otevřená a striga potichu řekla: **„Neříkejte doktorovi, že já mluvím.“** **Průvodce na schodech rozsvítí** a teprve potom jdou hráči nahoru.
 >
 > Hráči mají **lahev vína**. Artefakt tu žádný není.
 
@@ -180,7 +189,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Pohunci přivlečou služku před soudce. Hráči nakreslí vážku a na jejích sedm konců položí sedm artefaktů. Potom rozhodnou: služku odsoudí, nebo spálí artefakt toho, koho považují za viníka.
 
-**Průvodce:** Než hráči předstoupí před soudce, průvodce spočítá všech sedm artefaktů a zkontroluje papír s vážkou. Během soudu průvodce stojí stranou a mlčí.
+**Průvodce:** Než hráči předstoupí před soudce, průvodce spočítá všech sedm artefaktů, připomene hráči s prstenem, aby prsten sundal, a zkontroluje papír s vážkou. Během soudu průvodce stojí stranou a mlčí.
 
 > **ODCHOD:** **Konec dozněl a soudce soud ukončil.** Dokud soudce mluví, průvodce nezasahuje. Potom následuje sběr artefaktů.
 
@@ -216,14 +225,17 @@ Jedna společná konverzace, krátké a pořád stejné zprávy. Na začátku je
 
 Sám jde hráč jen dvakrát za hru. **Kdo nechce jít sám, nemusí**, a průvodce ho nepřemlouvá.
 
-| Kam | Koho průvodce vybere [N6] | Koho průvodce nevybere |
-| --- | --- | --- |
-| **Komora na chodbě** (zastávka 2) | Klidného a všímavého hráče, který zatím spíš mlčí. V komoře je šero, ale nikdo tam neleká. Dveře zůstávají pootevřené. | Hráče s klaustrofobií |
-| **Sklad s přízrakem** (zastávka 5) | Hráče, který řekl, že mu tma nevadí a že chce zažít něco silného. Je to jiný hráč než v komoře. | Hráče s klaustrofobií, astmatem, srdečními potížemi, epilepsií, těhotnou hráčku a každého, kdo váhá |
+**Pravidlo (rozhodnuto):** do komory a do skladu nejde stejný hráč. Poznávacím znamením je prsten.
 
-**Jak herec pozná, koho poslat [N2]:** průvodce dá vybranému hráči před dveřmi bílou pásku na rukáv, například se slovy: „Vy dnes povedete vyšetřování.“ Vévoda a alchymista potom ukážou na hráče s páskou. Po zastávce 2 si průvodce pásku vezme zpátky a před zastávkou 4 ji dá jinému hráči.
+1. **Komora na chodbě (zastávka 2):** hráče vybere vévoda, komu ukáže, je na něm. Průvodce Milanovi předem napíše jen to, koho vybrat nesmí, tedy hráče s klaustrofobií. Když vybraný hráč nechce, vévoda ukáže na jiného.
+2. **Prsten:** vévoda vrátí prsten hráči, který byl v komoře. Tenhle hráč nosí prsten na prstu nebo na šňůrce na zápěstí až k soudu a nikomu ho nepůjčuje.
+3. **Sklad s přízrakem (zastávka 5):** alchymista vybere hráče, který prsten nemá. **Průvodce před dveřmi laboratoře zkontroluje, že prsten má opravdu hráč z komory.** Když ho má někdo jiný, průvodce prsten vrátí hráči z komory.
+4. **Pojistka (rozhodnuto):** když hráči vejdou do laboratoře, průvodce zůstane chvíli ve dveřích a za zády hráčů nenápadně ukáže alchymistovi na hráče, který už byl někde sám. Platí to i tehdy, když prsten není vidět.
+5. **Před soudem** hráč prsten sundá, protože prsten je jeden ze sedmi artefaktů.
 
-**Než skupina přijde k alchymistovi,** průvodce napíše Elišce, jestli se přízrak hráče smí dotknout. Když průvodce nic nenapíše, platí „bez doteku“.
+**Do skladu nesmí [N6]** ani hráč s klaustrofobií, astmatem, srdečními potížemi nebo epilepsií, těhotná hráčka a nikdo, kdo váhá. Průvodce to Tanyny napíše předem a popíše hráče podle oblečení, bez zdravotního důvodu: „Ne ten v zelené bundě.“
+
+**Dotek:** průvodce napíše Elišce „dotek ano“ jen tehdy, když s dotekem souhlasili všichni hráči, kteří můžou do skladu jít. Jinak platí „bez doteku“.
 
 **Když do skladu nechce nikdo:** hráč dostane slabou svíticí tyčinku, nebo jdou dva hráči spolu.
 
@@ -293,7 +305,7 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 **Kolik kusů, návrh [N8]:** ve hře jsou dvě celé sady, jedna pro každou skupinu, která je v areálu. K tomu je v komoře v přízemí krabice s náhradními kusy. Předem se neví, co hráči spálí, proto je od každého druhu aspoň jeden náhradní kus.
 
-**Spolu s artefakty průvodce posbírá:** lana, karabiny a opasky (zpátky do komory v přízemí), obrázek z vejce (Verče), bílou pásku a papír s vážkou.
+**Spolu s artefakty průvodce posbírá:** lana, karabiny a opasky (zpátky do komory v přízemí), obrázek z vejce (Verče) a papír s vážkou.
 
 **Po poslední skupině** průvodci společně spočítají obě sady i náhradní kusy, uloží je do krabice a zapíšou, co je potřeba vyrobit znovu.
 
@@ -310,14 +322,15 @@ Dohromady je to 165 minut a k tomu přechody. **Nejtěsnější místo je brána
 
 ## Návrhy, které čekají na schválení
 
+**Rozhodnuto Michalem 31. 12. 2026:** hráče do komory vybírá vévoda, stejný hráč nejde do skladu a pozná se podle prstenu. Bílá páska [N2] proto odpadla.
+
 | Značka | Návrh | Když návrh neplatí |
 | --- | --- | --- |
 | [N1] | Průvodce hraje písaře řádu. | Průvodce je jen organizátor bez role. |
-| [N2] | Hráč, který jde sám, má bílou pásku na rukávu. | Vévoda a alchymista si hráče vyberou sami, průvodce jim předem napíše, koho nevybírat. |
 | [N3] | Průvodce pustí další skupinu, až když je předchozí u milenky a artefakty jsou vrácené. | Průvodci pouštějí skupiny podle domluveného času. |
 | [N4] | Jedno zaklepání znamená zrychlit, dvě zpomalit. | Průvodce vejde a řekne to větou v roli. |
 | [N5] | Společná konverzace a pevné zprávy. | Průvodci si píšou volně. |
-| [N6] | Koho průvodce vybírá do komory a do skladu. | Průvodce vybere podle svého uvážení, zdravotní omezení ale platí vždy. |
+| [N6] | Kdo do skladu nesmí a jak to průvodce hercům napíše. | Průvodce to hercům řekne jinak, zdravotní omezení ale platí vždy. |
 | [N7] | Minuty a způsoby zrychlení a zpomalení po místnostech. | Doplní se po první zkoušce. |
 | [N8] | Artefakty se sbírají po svolení hasiče, obíhají dvě sady a náhradní kusy. | Každá skupina má vlastní novou sadu. Svolení hasiče platí i tak. |
 
