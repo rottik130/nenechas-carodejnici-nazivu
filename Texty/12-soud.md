@@ -20,7 +20,7 @@ Soudce text čte za stolem. Listy se tisknou jednostranně a patří do desek ja
 ## Jak číst
 
 - Odsazený text říká soudce nahlas. *Kurzíva* popisuje, co kdo dělá.
-- **(rozhodnuto)** znamená, že znění schválil Michal.
+- **(rozhodnuto)** znamená, že repliku nebo její obsah schválil Michal.
 - **[N]** je nová replika nebo pokyn, které Michal ještě neschválil a jdou škrtnout. V souborech k tisku značky nejsou.
 - Upálení služky tu chybí schválně, rozhodne o něm schůze (body 12.1 a 12.6 v [nejasnostech](../nejasnosti-a-navrhy.md)).
 
@@ -90,7 +90,7 @@ Soudce text čte za stolem. Listy se tisknou jednostranně a patří do desek ja
 
 *Dav jsou tři lidé, jeden z nich je hasič. Po přivedení služky se k davu přidají oba pohunci. Hasič stojí u ohně a oheň má vždycky přednost před hraním.*
 
-**Hlavní pravidlo:** Soudce zvedne ruku: dav okamžitě ztichne a mlčí, dokud je ruka nahoře.
+**Hlavní pravidlo:** Soudce zaklepe kladívkem: dav okamžitě ztichne. Po zaklepání dav mlčí, dokud soudce nedomluví nebo nahrávka nedohraje.
 
 **1. Hráči přicházejí:** Dav křičí všichni najednou: „Čarodějnice!“ „Na hranici s ní!“ [N] a drby ze seznamu.
 
@@ -104,15 +104,15 @@ Soudce text čte za stolem. Listy se tisknou jednostranně a patří do desek ja
 - „Nosí stejné znamení jako ty čarodějnice!“
 - „Vždycky se chová tak mile a vždycky jí to projde!“
 
-**3. Otázka soudce:** „Neptám se, kdo tu hřešil…“ Dav mlčí, dokud soudce nespustí ruku. [N]
+**3. Otázka soudce:** „Neptám se, kdo tu hřešil…“ Dav mlčí, dokud soudce neřekne „Soud počká.“ [N]
 
 **4. Hráči moc dlouho váhají:** Soudce řekne: „Kdo mlčí, nechá mluvit lid.“ Dav rychle vykřikne tři drby a pak společně třikrát: „Vinna! Vinna! Vinna!“ [N]
 
-**5. Rozsudek:** Hned po rozsudku dav křičí, ať hráči služku odsoudí, nebo ne. Služka odsouzená: „Na hranici s ní!“ Služka neodsouzená: „Upalte ji!“ [N] Soudce zvedne ruku a dav ztichne.
+**5. Důvod a rozsudek:** Když hráč soudu říká, proč má služka nebo předmět hořet, dav mlčí. Hned po rozsudku dav křičí, ať hráči služku odsoudí, nebo ne. Služka odsouzená: „Na hranici s ní!“ Služka neodsouzená: „Upalte ji!“ [N] Soudce zaklepe kladívkem a dav ztichne.
 
 *Předmět hoří v ohni, dav mlčí.*
 
-**KONEC 2, spálený nevinný:** Po výkřiku služky „…navždy prokletý!“ dav sám začne řvát, dokud soudce nezvedne ruku. Další průběh určí schůze.
+**KONEC 2, spálený nevinný:** Po výkřiku služky „…navždy prokletý!“ dav sám začne řvát, dokud soudce nezaklepe kladívkem. Další průběh určí schůze.
 
 **KONEC 3 a 4:** Dav mlčí až do konce.
 
@@ -141,13 +141,13 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 *Hasič stojí u ohně. Hasicí přístroj a kbelík s vodou má na dosah.*
 
-*Znamení pro dav: soudce zvedne ruku a dav ztichne. Dokud má soudce ruku nahoře, dav mlčí.*
+*Znamení pro dav: soudce zaklepe kladívkem a dav ztichne. Kladívko leží po ruce vedle listů.*
 
 *Velké písmo soudce čte nahlas. Text v šedém rámečku soudce jen dělá.*
 
 ### 1. Příchod
 
-*Hráči přijdou s průvodcem. Dav křičí. Soudce nechá dav chvíli křičet, pak zvedne ruku. Dav ztichne.*
+*Hráči přijdou s průvodcem. Dav křičí. Soudce nechá dav chvíli křičet, pak zaklepe kladívkem. Dav ztichne.*
 
 > Ticho! Tady se bude soudit, ne křičet. **[N]**
 
@@ -185,7 +185,7 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 ### 4. Sedm předmětů
 
-*Hráči pokládají předměty jeden po druhém. Soudce se u všech předmětů ptá stejně, aby nenapověděl. Důkazy soudce nezpochybňuje. Když dav hráče překřikuje, soudce zvedne ruku.*
+*Hráči pokládají předměty jeden po druhém. Soudce se u všech předmětů ptá stejně, aby nenapověděl. Důkazy soudce nezpochybňuje. Když dav hráče překřikuje, soudce zaklepe kladívkem.*
 
 **Soudce vybírá podle potřeby**
 
@@ -207,7 +207,7 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 ### 5. Otázka soudce
 
-*Soudce zvedne ruku a počká na úplné ticho. Tahle strana musí zaznít vždy a celá.*
+*Soudce zaklepe kladívkem a počká na úplné ticho. Tahle strana musí zaznít vždy a celá.*
 
 > Neptám se, kdo tu hřešil. To bych musel spálit celý zámek. Ptám se, čí ruka tu dívku proměňuje. Oheň vezme jen jednoho. **(rozhodnuto)**
 
@@ -215,7 +215,7 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 > Buď tuto služku odsoudíte, nebo ukážete jiného viníka. Poraďte se, bratři. Soud počká. **[N]**
 
-*Soudce spustí ruku. Hráči se radí a dav znovu vykřikuje drby.*
+*Hráči se radí a dav znovu vykřikuje drby.*
 
 ### 6. Když se skupina neshodne nebo váhá
 
@@ -237,7 +237,7 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 > Kdo mlčí, nechá mluvit lid. **[N]**
 
-*Na tuto větu dav vykřikne drby a pak společně třikrát „Vinna!“. Když skupina rozhodne ještě předtím, platí rozhodnutí skupiny. Jinak soudce zvedne ruku:*
+*Na tuto větu dav vykřikne drby a pak společně třikrát „Vinna!“. Když skupina rozhodne ještě předtím, platí rozhodnutí skupiny. Jinak soudce zaklepe kladívkem:*
 
 > Lid promluvil za vás. **[N]**
 
@@ -247,17 +247,23 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 > Bratři, ptám se vás. Je tato služka vinna? **[N]**
 
-*ANO: soudce otočí na KONEC 1.   NE: soudce čte dál.*
+*NE: soudce otočí na stranu 8. ANO: soudce čte dál.*
+
+> Řekněte soudu, proč má tato služka hořet. **(rozhodnuto)**
+
+*Dav mlčí. Jeden z hráčů řekne důvod. Soudce důvod vyslechne a otočí na KONEC 1.*
+
+### 8. Viník do ohně
 
 > Tuto služku tedy soud neodsoudí. **[N]**
 
-*Dav křičí. Služka vstane a ustoupí stranou. Soudce zvedne ruku a dav ztichne.*
+*Dav křičí. Služka vstane a ustoupí stranou. Soudce zaklepe kladívkem a dav ztichne.*
 
 > Oheň ale čeká na viníka. Vezměte ze znamení předmět toho, čí ruka tu dívku proměňuje. **[N]**
 
-> K ohni půjde jen jeden z vás. Než ten předmět hodíte do ohně, řekněte nahlas, od koho ten předmět je. **[N]**
+> K ohni půjde jen jeden z vás. Než ten předmět hodíte do ohně, řekněte soudu, od koho ten předmět je a proč má shořet. **(rozhodnuto)**
 
-*Soudce si podle odpovědi připraví nahrávku a stranu. Rozhoduje předmět, který opravdu shoří, ne jméno, které zaznělo.*
+*Soudce si podle odpovědi připraví nahrávku a stranu. Dav mlčí. Rozhoduje předmět, který opravdu shoří, ne jméno, které zaznělo.*
 
 | Předmět | Od koho | Strana |
 | --- | --- | --- |
@@ -275,17 +281,19 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 *Dav křičí. Pohunci odtáhnou služku stranou od ohně. Upálení se doplní po schůzi. Vzplane kříž.*
 
-*Soudce zvedne ruku a dav ztichne. Teprve potom soudce pustí nahrávku 12-odsouzena-sluzka (12 vteřin) a nechá ji dohrát.*
+*Soudce zaklepe kladívkem a dav ztichne. Teprve potom soudce pustí nahrávku 12-odsouzena-sluzka (12 vteřin) a nechá ji dohrát.*
 
 **Podle situace**
 
 > Ten hlas nepatřil té služce. **[N]**
 
-> Sedm konců. Sedm předmětů. A oheň. Bratři, čí rituál jsme to právě dokončili? **[N]**
+> Odsoudili jste nevinnou! **[N]**
 
-**Konec soudu, znamení pro průvodce**
+**Soudce skupinu vyžene, znamení pro průvodce**
 
-> Soud skončil. Odejděte, dokud můžete. **[N]**
+> Ještě dnes v noci píšu arcibiskupovi. Arcibiskup se dozví jméno každého z vás i to, co jste tu způsobili! **(rozhodnuto)**
+
+> Soud skončil. Ven! Všichni ven! **(rozhodnuto)**
 
 ### KONEC 2: Spálený nevinný
 
@@ -297,7 +305,7 @@ Každý oddíl je v souboru k tisku na vlastní straně.
 
 *Dav začne sám řvát. Pohunci odtáhnou služku. Upálení se doplní po schůzi. Vzplane kříž.*
 
-*Soudce zvedne ruku a dav ztichne. Soudce pustí nahrávku 12-spaleny-nevinny (7 vteřin).*
+*Soudce zaklepe kladívkem a dav ztichne. Soudce pustí nahrávku 12-spaleny-nevinny (7 vteřin).*
 
 **Podle situace**
 
@@ -376,6 +384,7 @@ Služka odpovídá krátce, nikoho nejmenuje a neobhajuje se. Všechny odpovědi
 ## Mezi skupinami
 
 - [ ] Soudce srovná listy od první strany a vybere verzi pro další skupinu.
+- [ ] Soudce položí kladívko a podložku pod kladívko vedle listů.
 - [ ] Soudce zkontroluje baterii telefonu i reproduktoru.
 - [ ] Pohunci položí před soudce čistý pečicí papír a fix a papír zatíží, aby ho neodnesl vítr. **[N]**
 - [ ] Anička zkontroluje, že podložka leží na místě a vážka i lunice pod rukávem jsou čitelné. Anička se vrátí do kůlny, až když je zahrada prázdná.

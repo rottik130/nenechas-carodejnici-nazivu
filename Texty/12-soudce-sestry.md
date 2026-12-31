@@ -27,13 +27,13 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 *Hasič stojí u ohně. Hasicí přístroj a kbelík s vodou má na dosah.*
 
-*Znamení pro dav: soudce zvedne ruku a dav ztichne. Dokud má soudce ruku nahoře, dav mlčí.*
+*Znamení pro dav: soudce zaklepe kladívkem a dav ztichne. Kladívko leží po ruce vedle listů.*
 
 *Velké písmo soudce čte nahlas. Text v šedém rámečku soudce jen dělá.*
 
 ### 1. Příchod
 
-*Hráčky přijdou s průvodcem. Dav křičí. Soudce nechá dav chvíli křičet, pak zvedne ruku. Dav ztichne.*
+*Hráčky přijdou s průvodcem. Dav křičí. Soudce nechá dav chvíli křičet, pak zaklepe kladívkem. Dav ztichne.*
 
 > Ticho! Tady se bude soudit, ne křičet. **[N]**
 
@@ -85,7 +85,7 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 ### 4. Sedm předmětů
 
-*Hráčky pokládají předměty jeden po druhém. Soudce se u všech předmětů ptá stejně, aby nenapověděl. Důkazy soudce nezpochybňuje. Když dav hráčky překřikuje, soudce zvedne ruku.*
+*Hráčky pokládají předměty jeden po druhém. Soudce se u všech předmětů ptá stejně, aby nenapověděl. Důkazy soudce nezpochybňuje. Když dav hráčky překřikuje, soudce zaklepe kladívkem.*
 
 **Soudce vybírá podle potřeby**
 
@@ -107,7 +107,7 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 ### 5. Otázka soudce
 
-*Soudce zvedne ruku a počká na úplné ticho. Tahle strana musí zaznít vždy a celá.*
+*Soudce zaklepe kladívkem a počká na úplné ticho. Tahle strana musí zaznít vždy a celá.*
 
 > Naposledy se vás ptám, sestry. Dokážete soudit bez soucitu a bez strachu? **[N]**
 
@@ -117,7 +117,7 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 > Buď tuto služku odsoudíte, nebo ukážete jiného viníka. Poraďte se, sestry. Soud počká. **[N]**
 
-*Soudce spustí ruku. Hráčky se radí a dav znovu vykřikuje drby.*
+*Hráčky se radí a dav znovu vykřikuje drby.*
 
 ### 6. Když se skupina neshodne nebo váhá
 
@@ -141,7 +141,7 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 > Kdo mlčí, nechá mluvit lid. **[N]**
 
-*Na tuto větu dav vykřikne drby a pak společně třikrát „Vinna!“. Když skupina rozhodne ještě předtím, platí rozhodnutí skupiny. Jinak soudce zvedne ruku:*
+*Na tuto větu dav vykřikne drby a pak společně třikrát „Vinna!“. Když skupina rozhodne ještě předtím, platí rozhodnutí skupiny. Jinak soudce zaklepe kladívkem:*
 
 > Lid promluvil za vás. **[N]**
 
@@ -151,17 +151,23 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 > Sestry, ptám se vás. Je tato služka vinna? **[N]**
 
-*ANO: soudce otočí na KONEC 1.   NE: soudce čte dál.*
+*NE: soudce otočí na stranu 8. ANO: soudce čte dál.*
+
+> Řekněte soudu, proč má tato služka hořet. **(rozhodnuto)**
+
+*Dav mlčí. Jeden z hráček řekne důvod. Soudce důvod vyslechne a otočí na KONEC 1.*
+
+### 8. Viník do ohně
 
 > Tuto služku tedy soud neodsoudí. **[N]**
 
-*Dav křičí. Služka vstane a ustoupí stranou. Soudce zvedne ruku a dav ztichne.*
+*Dav křičí. Služka vstane a ustoupí stranou. Soudce zaklepe kladívkem a dav ztichne.*
 
 > Oheň ale čeká na viníka. Vezměte ze znamení předmět toho, čí ruka tu dívku proměňuje. **[N]**
 
-> K ohni půjde jen jeden z vás. Než ten předmět hodíte do ohně, řekněte nahlas, od koho ten předmět je. **[N]**
+> K ohni půjde jen jeden z vás. Než ten předmět hodíte do ohně, řekněte soudu, od koho ten předmět je a proč má shořet. **(rozhodnuto)**
 
-*Soudce si podle odpovědi připraví nahrávku a stranu. Rozhoduje předmět, který opravdu shoří, ne jméno, které zaznělo.*
+*Soudce si podle odpovědi připraví nahrávku a stranu. Dav mlčí. Rozhoduje předmět, který opravdu shoří, ne jméno, které zaznělo.*
 
 | Předmět | Od koho | Strana |
 | --- | --- | --- |
@@ -179,19 +185,21 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 *Dav křičí. Pohunci odtáhnou služku stranou od ohně. Upálení se doplní po schůzi. Vzplane kříž.*
 
-*Soudce zvedne ruku a dav ztichne. Teprve potom soudce pustí nahrávku 12-odsouzena-sluzka (12 vteřin) a nechá ji dohrát.*
+*Soudce zaklepe kladívkem a dav ztichne. Teprve potom soudce pustí nahrávku 12-odsouzena-sluzka (12 vteřin) a nechá ji dohrát.*
 
 **Podle situace**
 
 > Ten hlas nepatřil té služce. **[N]**
 
-> Sedm konců. Sedm předmětů. A oheň. Sestry, čí rituál jsme to právě dokončili? **[N]**
+> Odsoudily jste nevinnou! **[N]**
 
 > Bál jsem se vašeho soucitu. Měl jsem se bát toho, že žádný nemáte. **[N]**
 
-**Konec soudu, znamení pro průvodce**
+**Soudce skupinu vyžene, znamení pro průvodce**
 
-> Soud skončil. Odejděte, dokud můžete. **[N]**
+> Ještě dnes v noci píšu arcibiskupovi. Arcibiskup se dozví jméno každé z vás i to, co jste tu způsobily! **(rozhodnuto)**
+
+> Soud skončil. Ven! Všechny ven! **(rozhodnuto)**
 
 ### KONEC 2: Spálený nevinný
 
@@ -203,7 +211,7 @@ Zastávka 12. Stejný soud jako v [12-soud.md](12-soud.md), kde jsou i taháky p
 
 *Dav začne sám řvát. Pohunci odtáhnou služku. Upálení se doplní po schůzi. Vzplane kříž.*
 
-*Soudce zvedne ruku a dav ztichne. Soudce pustí nahrávku 12-spaleny-nevinny (7 vteřin).*
+*Soudce zaklepe kladívkem a dav ztichne. Soudce pustí nahrávku 12-spaleny-nevinny (7 vteřin).*
 
 **Podle situace**
 
