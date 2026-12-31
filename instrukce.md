@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 13:27
+Stav k 31. 12. 2026, 13:35
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -15,7 +15,7 @@ Pět míst může hráče zmást. Všechna jdou spravit jednou větou nebo malou
 | Striga ve sklepě mluví, ale podle deníku „pravděpodobně není schopna lidské řeči“. | Striga mlčí jen před alchymistou. Jeho protokol přiznává, že si subjekt „zachoval vzpomínky“, takže se v deníku zkrátka spletl. Slovo „pravděpodobně“ (změna od Michala) ukazuje, že si nebyl jistý. | Připsat do deníku: „Mlčí. Nebo mlčí jen přede mnou?“ |
 | Vévoda pozval alchymistu kvůli dceři, ten ale předtím proměnil její matku. | Schváleno: alchymista přijel dvakrát, nejdřív k manželce, pak k dceři. | Vévoda se přeřekne: „Když tu byl poprvé…“ Účet za nákupy dostane dvě data. |
 | Důkazy z lesa viní i coven, dobrý konec uznává jen alchymistu. | Schváleno: soudce se neptá, kdo je zlý. Ptá se, čí ruka dívku proměňuje. Návod na kletbu říká, že je třeba opakovaných dávek, a ty podává jen alchymista. | Přesná otázka soudce a nový poloviční konec pro mašli a panenku. |
-| Alchymistův znak byl v podkladech na ampulce i na mašli, od něj samotného mají hráči kámen. | Rozhodnuto: na mašli znak nebude a na ampulce bude vážka. | Znak dát i na kámen. Alchymista ho předá slovy: „Nosím ho u sebe od prvního pokusu.“ |
+| Alchymistův znak byl v podkladech na ampulce i na mašli, od něj samotného mají hráči kámen. | Rozhodnuto: na mašli znak nebude a na ampulce bude vážka. | Znak dát i na kámen. Alchymista ho předá jako odměnu za pomoc a řekne: „Ukažte kámen soudci, ať soudce ví, s kým má tu čest.“ (rozhodnuto) |
 | Není jasné, kdo zabil dítě z první scény. | Schváleno: sirup od alchymisty. | Otec se o sirupu zmíní a prázdná lahvička se znakem je v dečce. |
 
 ## Pravidla pro všechny scény
