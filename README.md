@@ -6,6 +6,7 @@
 
 - [Scénář po místnostech](scenar.md): co se na zámku opravdu stalo a jednotlivé místnosti. Každá místnost má oddíly Co se stane, Instrukce pro herce, Repliky, Atmosféra, Lekačka a Nápověda. Kde je hotový text pro herce, je místo replik odkaz
 - [Instrukce](instrukce.md): pravidla a bezpečí, plánky, pohyb dvou skupin, nápovědy, kněz, artefakty a co zbývá rozhodnout
+- Plánky areálu: [k tisku, tři strany A4](Planky/planky-arealu.pdf), obrázky [přízemí](Planky/prizemi.png), [1. patro](Planky/patro.png), [sklep a venku](Planky/sklep-a-venku.png). V každé místnosti je napsané, co v ní je a kdo tam hraje
 - [Alchymistův deník](Rekvizity/04-denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](Rekvizity/04-denik-alchymisty.pdf)
 - [Alchymistův protokol](Rekvizity/04-protokol.md): krátká rekvizita pro zastávku 4, [verze k tisku](Rekvizity/04-protokol.pdf)
 - [Alchymistův dopis katovi](Rekvizity/04-dopis-katovi.md): krátká rekvizita pro zastávku 4, [verze k tisku](Rekvizity/04-dopis-katovi.pdf)
