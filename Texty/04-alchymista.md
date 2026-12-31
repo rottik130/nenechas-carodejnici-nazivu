@@ -139,7 +139,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 > Chybí mi ještě jedna přísada. Ta přísada je ve skladu. Do skladu nechodím, ve skladu je tma a já mám příliš cenné oči.
 
-*Alchymista si hráče prohlédne a ukáže na hráče, který nemá prsten. Hráč s prstenem už byl sám v komoře u vévody, proto do skladu nejde, ani když se sám hlásí. Průvodce stojí ve dveřích a nenápadně ukáže za zády hráčů na toho, kdo už byl sám. Průvodce Tanyny předem napíše, když do skladu nesmí ještě někdo další. Když se hráč tmy opravdu bojí, alchymista vybere jiného hráče, nebo dá hráči slabou svíticí tyčinku.*
+*Alchymista si hráče prohlédne a ukáže na hráče, který nemá prsten. Hráč s prstenem už byl sám v komoře u vévody, proto do skladu nejde, ani když se sám hlásí. Průvodce stojí ve dveřích a nenápadně ukáže za zády hráčů na toho, kdo už byl sám. Průvodce Tanyny předem napíše, když do skladu nesmí ještě někdo další. Když se hráč tmy opravdu bojí, do skladu nejde a alchymista vybere jiného hráče.*
 
 > Vy máte chytré prsty. Vy půjdete do skladu a budete hledat po hmatu.
 

@@ -26,15 +26,15 @@ U číslovaných bodů mluví vévoda. Kurzíva popisuje, co vévoda a hráči d
 
 *Vévoda se odmlčí a tře si prst, na kterém vévodovi chybí prsten.*
 
-**5. Prsten:** „Prsten mé ženy jsem zamkl v komoře na chodbě. Vy máte klidné oči. Vy tam půjdete za mě.“
+**5. Prsten:** „Prsten mé ženy jsem zamkl v komoře na chodbě. Vy máte klidné oči. Vy tam půjdete za mě. U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“
 
 *Vévoda ukáže na kteréhokoli hráče. Když tento hráč nechce, vévoda ukáže na jiného. Hráč odejde do komory. Vévoda počká, až bude tento hráč pryč.*
 
 **6. Ostatní hráči:** „Vy ostatní zůstaňte se mnou. Klíč k prstenu leží tady. Klidně tu hledejte.“
 
-*Hráč v komoře najde čísla na křídlech vážky. Hráči v pokoji najdou podle těch čísel v šatně správný svitek a z velkých písmen ve svitku složí slovo. Hráč v komoře tím slovem otevře hlavolam s prstenem. Vévoda zatím sedí u stolu a přebírá papíry.*
+*V šatně se svítí, jen dokud hráč v komoře drží knoflík. Hráč v komoře najde čísla na křídlech vážky. Hráči v pokoji najdou podle těch čísel v šatně správný svitek, odnesou svitek ke stolu a z velkých písmen složí slovo. Hráč v komoře pak pustí knoflík a tím slovem otevře hlavolam s prstenem. Vévoda zatím sedí u stolu a přebírá papíry.*
 
-**7. Nápovědy:** Vévoda řekne vždy jen jednu: ať se hráči zeptají kolegy v komoře / ať hráči hledají stejné číslo / ať si hráči všimnou velkých písmen / ať hráči najdou předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. V přízemí je někdo, kdo radí těm, kdo zabloudili.“
+**7. Nápovědy:** Vévoda řekne vždy jen jednu: ať kolega v komoře drží knoflík / ať se hráči zeptají kolegy v komoře / ať hráči hledají stejné číslo / ať si hráči všimnou velkých písmen / ať hráči najdou předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. V přízemí je někdo, kdo radí těm, kdo zabloudili.“
 
 *Vévoda sleduje šatnu. Hráč sáhne do truhly: vévoda bouchne do stolu, „To bylo její! Ta truhla patřila mé ženě.“ Hráči najdou účet: „Já jsem se doktora neptal.“ Hráči najdou dopis: „To psala má žena.“ Hráč přečte slovo nahlas: „To slovo se v tomhle domě neříká.“*
 
@@ -109,6 +109,10 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 *Vévoda vybere kteréhokoli hráče a ukáže na něj. Průvodce Milanovi předem napíše, když někdo do komory nesmí. Když vybraný hráč nechce, vévoda ho nepřemlouvá a ukáže na jiného.*
 
 > Vy máte klidné oči. Vy tam půjdete za mě. V komoře leží lampa a ta lampa ukáže, co oko nevidí. Dobře se dívejte.
+>
+> A ještě něco. U dveří komory je knoflík. Dokud ten knoflík budete držet, vaši bratři v mé šatně uvidí. Když ten knoflík pustíte, bude v šatně tma.
+
+*Že světlo v šatně drží rozsvícené hráč v komoře, je rozhodnuto. Znění věty o knoflíku je návrh.*
 
 *Vybraný hráč odejde do komory. Vévoda počká, až bude tento hráč pryč, a pak se obrátí na hráče v pokoji.*
 
@@ -120,10 +124,10 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 
 *Vévoda sedí u stolu a přebírá papíry. Vévoda nevstává a hráčům nepomáhá, dokud se hráči nezaseknou. Správný postup je:*
 
-1. Hráč v komoře posvítí UV lampou do komody a uvidí vážku se čtyřmi čísly v křídlech. Slovo hráč v komoře nenajde.
-2. Hráči v pokoji najdou v šatně bednu a podle stejných čísel poznají správný svitek.
+1. Hráč v komoře jednou rukou drží knoflík a druhou rukou posvítí UV lampou do vytažené zásuvky komody. Hráč v komoře uvidí vážku se čtyřmi čísly v křídlech a zavolá čísla ostatním. Slovo hráč v komoře nenajde.
+2. Hráči v pokoji najdou v osvětlené šatně bednu a podle stejných čísel poznají správný svitek. Hráči odnesou svitek ke stolu, kde svítí svíce.
 3. Hráči v pokoji složí z velkých písmen ve svitku slovo STRIGA.
-4. Hráč v komoře slovem STRIGA otevře hlavolam. V hlavolamu je prsten. Stejné slovo pak hráčům otevře i pokoj dcery.
+4. Hráč v komoře pustí knoflík, protože na hlavolam potřebuje obě ruce. Slovem STRIGA hráč v komoře otevře hlavolam. V hlavolamu je prsten. Stejné slovo pak hráčům otevře i pokoj dcery.
 
 *Šatna a komora mají společnou stěnu. Když na sebe hráči přes stěnu volají, vévoda dělá, že hráče neslyší.*
 
@@ -133,6 +137,7 @@ Vévodovy věty hráče jen postrčí. Skutečnou nápovědu dává pro všechny
 
 | Kde se hráči zasekli | Co vévoda řekne |
 | --- | --- |
+| V šatně je tma | „V šatně bude tma, dokud váš kolega ten knoflík nepodrží.“ |
 | Hráči v pokoji nemluví s hráčem v komoře | „Já být na vašem místě, šel bych se vašeho kolegy zeptat, co tam vidí.“ **(podklady)** |
 | Hráči mají čísla a nevědí, co s čísly dělat | „Zkusil bych hledat něco se stejným číslem.“ **(podklady)** |
 | Hráči mají svitek a nevidí ve svitku slovo | „Ten svitek jsem psal já třesoucí se rukou. Některá písmena jsou větší než jiná.“ |
@@ -242,12 +247,14 @@ Vévoda z komnaty neodchází ani mezi skupinami. V areálu jsou vždy dvě skup
 - [ ] Milan vrátí svitek do bedny a bednu na místo v šatně.
 - [ ] Milan vrátí účet a dopis mezi papíry na stole.
 - [ ] Milan zavře truhlu v šatně. Truhla stojí naproti průchodu a stůl stojí tak, aby Milan na truhlu viděl.
+- [ ] Milan odsune harampádí v šatně ke stěnám. Cesta od průchodu k truhle a k bedně zůstává volná, protože lampa v šatně může kdykoli zhasnout.
 - [ ] Milan rozsvítí svíce.
 
 **Průvodce připraví komoru na chodbě:**
 
 - [ ] Průvodce vloží do hlavolamu nový prsten. Každá skupina si prsten odnáší, takže každá skupina potřebuje svůj.
 - [ ] Průvodce hlavolam zamkne a uloží do komody.
-- [ ] Průvodce vrátí na místo UV lampu.
+- [ ] Průvodce vytáhne zásuvku s vážkou a položí UV lampu na komodu, aby hráči v komoře stačila jedna ruka.
+- [ ] Průvodce zkusí knoflík. Milan z pokoje potvrdí, že se v šatně rozsvítilo.
 
 **Bezpečnostní slovo:** podle návrhu ve scénáři slovo „SVĚTLO“ okamžitě zastaví hru. V replikách vévody proto toto slovo není a Milan při improvizaci říká raději „svíce“ nebo „lampa“.
