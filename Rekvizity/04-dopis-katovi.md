@@ -18,5 +18,5 @@ Rekvizita pro zastávku 4, leží v laboratoři u [deníku](04-denik-alchymisty.
 
 - Text je beze změny z podkladů. Nadpis „Katovi“ je doplněný, aby hráči poznali, komu alchymista píše.
 - Dopis navazuje na deník (noc 4 u subjektu B) a na účet za tři těla v mučírně.
-- Nahoře je místo pro alchymistův znak.
+- Nahoře je [alchymistův znak](znak-alchymisty.md).
 - V areálu jsou dvě skupiny, takže se hodí náhradní výtisk.

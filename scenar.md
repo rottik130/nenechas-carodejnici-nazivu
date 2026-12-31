@@ -25,7 +25,7 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 
 **Alchymista se vydává za doktora (rozhodnuto).** Všichni, kdo pravdu neznají, mu říkají doktor a on sám slovo „alchymista“ nikdy neřekne. Pravdu zná coven, který ho tak jmenuje v útržku zprávy v lese. Hráči si oba spojí z písemností a podle znaku.
 
-**Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců. Kresba znaku se teprve navrhne.
+**Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců, kresba je [tady](Rekvizity/znak-alchymisty.md).
 
 ## 1. Manželský pár a brána (Adél, Tonda, Jarda)
 

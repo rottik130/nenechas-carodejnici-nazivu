@@ -9,6 +9,7 @@
 - [Alchymistův deník](Rekvizity/04-denik-alchymisty.md): text rekvizity pro zastávku 4 a poznámky k použití, [verze k tisku](Rekvizity/04-denik-alchymisty.pdf)
 - [Alchymistův protokol](Rekvizity/04-protokol.md): krátká rekvizita pro zastávku 4, [verze k tisku](Rekvizity/04-protokol.pdf)
 - [Alchymistův dopis katovi](Rekvizity/04-dopis-katovi.md): krátká rekvizita pro zastávku 4, [verze k tisku](Rekvizity/04-dopis-katovi.pdf)
+- [Znak alchymisty](Rekvizity/znak-alchymisty.md): kámen mudrců, soubory k tisku a na malé rekvizity
 - [Znak covenu](Rekvizity/znak-covenu.md): lunice, soubory k tisku na dveře, stan a kůži
 - [Text pro manžele](Texty/01-manzele.md): repliky a pokyny pro zastávku 1, [tahák k tisku](Texty/01-manzele-tahak.pdf)
 - [Text pro vévodu](Texty/02-vevoda.md): repliky a pokyny pro zastávku 2 od příchodu po odchod hráčů
