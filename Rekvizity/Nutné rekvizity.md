@@ -87,14 +87,14 @@ Postup je schválený, jen ampulku si Michal vyrobí po svém. Každý druh se d
 - [ ] Pracovní stůl, knihy a rozházené dokumenty
 - [ ] Svíčky na dálkové ovládání
 - [ ] Komoda do komory na chodbě v 1. patře
-- [ ] UV lampička
+- [ ] UV lampa do komory, připevněná nad zásuvkou s vážkou, zapojená na stejný vypínač jako světlo v šatně
 - [ ] Vážka v komodě, UV inkoustem na papíře (razítko 120 mm), v křídlech čtyři čísla UV fixem
 - [ ] Bedna se svitkem do vévodovy šatny, na svitku stejná čtyři čísla a velká písmena STRIGA
 - [ ] Další svitky s jinými čísly, aby bylo z čeho vybírat
 - [ ] Da Vinciho hlavolam s heslem STRIGA, uvnitř prsten
 - [ ] Truhla s nechutným obsahem (sliz, vlasy z paruky) a pojistkou víka, do šatny u průchodu
 - [ ] Harampádí do vévodovy šatny, nic ostrého, jen ke stěnám
-- [ ] Světlo do vévodovy šatny a zvonkový vypínač do komory na chodbě, na dosah komody. Svítí se, jen dokud ho hráč v komoře drží. Zapojení ať udělá elektrikář, nebo použijte bezpečné nízké napětí
+- [ ] Světlo do vévodovy šatny a zvonkový vypínač do komory na chodbě, vedle komody. Dokud ho hráč v komoře drží, svítí UV lampa v komoře i světlo v šatně. Zapojení ať udělá elektrikář, nebo použijte bezpečné nízké napětí
 - [ ] Účet za alchymistovy nákupy
 - [ ] Dopis od manželky
 - [ ] Vytištěný tahák pro vévodu

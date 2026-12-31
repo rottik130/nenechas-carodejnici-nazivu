@@ -92,9 +92,9 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 ### 2. Vévoda Perington a komora
 
-**Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory. Dokud tam drží vypínač, svítí se u vévody v šatně. Pod UV lampou najde vážku s čísly. Ostatní podle čísel najdou v šatně svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat.
+**Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory. Dokud tam drží vypínač, svítí v komoře UV lampa a u vévody v šatně světlo. Hráč v komoře uvidí vážku s čísly. Ostatní si všimnou, že se v šatně rozsvítilo, podle čísel tam najdou svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat.
 
-**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho. Když hráč neví, že má vypínač držet, průvodce mu to ode dveří řekne. Vypínač smí hráč pustit, až když mají ostatní svitek u stolu.
+**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho. Když hráč vypínač nenajde nebo ho hned pustí, průvodce mu ode dveří řekne: „Ten knoflík držte.“ Vypínač smí hráč pustit, až když mají ostatní svitek u stolu. Hlavolam hráč otevírá u pootevřených dveří, kam je vidět z chodby.
 
 > **ODCHOD:** Vévoda vrátil prsten hráči z komory a u dveří řekl: **„Ta dívka je pořád moje dcera.“**
 >
@@ -104,7 +104,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Dívka leží přivázaná za kotník, upadá do transu a světlo zhasíná. Ve tmě pod postelí svítí znak vážky. Hráči postel odsunou a vážku obkreslí, dívka se jim ve tmě přibližuje. Nakonec provaz praskne, ale dívka jen řekne „Pomozte mi“ a zhroutí se. Hráči si vezmou ampulku s její krví.
 
-**Průvodce:** Zámek otvírají hráči. Dokud jsou hráči uvnitř, průvodce připraví komoru: vytáhne zásuvku s vážkou, položí UV lampu na komodu, zamkne hlavolam a vloží do něj prsten z rezervy, kterou má u sebe. Pak se průvodce postaví mezi dveře a schody, aby nikdo vyděšený neběžel dolů.
+**Průvodce:** Zámek otvírají hráči. Dokud jsou hráči uvnitř, průvodce připraví komoru: vytáhne zásuvku s vážkou, zkontroluje UV lampu, zamkne hlavolam a vloží do něj prsten z rezervy, kterou má u sebe. Pak se průvodce postaví mezi dveře a schody, aby nikdo vyděšený neběžel dolů.
 
 > **ODCHOD:** Dívka se zhroutila a řekla: **„Nedávejte všechnu moji krev tomu, kdo ji chce.“** Dívka zavřela oči.
 >

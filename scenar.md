@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 16:01
+Stav k 31. 12. 2026, 16:04
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -79,10 +79,10 @@ Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči p�
 Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
 
 1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
-2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. V komoře je zvonkový vypínač a jen dokud ho tam hráč drží, svítí se u vévody v šatně (rozhodnuto).
-3. Hráč v komoře jednou rukou drží vypínač, druhou svítí UV lampou do otevřené komody. Najde vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
-4. Hráč u vévody hledá v šatně bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
-5. Slovo otevře hlavolam v komodě a v něm je prsten. Na hlavolam jsou potřeba obě ruce, světlo v šatně už ale nikdo nepotřebuje.
+2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. Ostatní si vévoda zavolá k sobě ke stolu, odkud je vidět do tmavé šatny.
+3. V komoře je zvonkový vypínač. Dokud ho hráč drží, svítí v komoře UV lampa a u vévody v šatně světlo (rozhodnuto). Hráč v komoře uvidí v komodě vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
+4. Hráči u vévody stojí tak, aby si všimli, že se v šatně rozsvítilo (rozhodnuto). Jdou tam a hledají bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
+5. Slovo otevře hlavolam v komodě a v něm je prsten. Po puštění vypínače obě světla zhasnou, hráč si proto s hlavolamem stoupne k pootevřeným dveřím do chodby (návrh).
 6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
 7. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
 
@@ -92,7 +92,7 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 - Vévoda mluví pomalu a zdvořile. Truhlu v šatně celou dobu sleduje od stolu.
 - Skutečnou nápovědu nedává, hráče jen postrčí větou z textu.
 
-**Bezpečí:** UV baterkou se nesvítí do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého. Světlo v šatně může kdykoli zhasnout, proto je cesta od průchodu k truhle a k bedně volná a harampádí stojí jen u stěn.
+**Bezpečí:** UV lampa je připevněná a míří jen do zásuvky komody, ne do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého. Světlo v šatně může kdykoli zhasnout, proto je cesta od průchodu k truhle a k bedně volná a harampádí stojí jen u stěn.
 
 ### Repliky
 
