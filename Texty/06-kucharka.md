@@ -6,7 +6,7 @@ Zastávka 6, kuchyně v přízemí. Kuchařku hraje Karol, kuchtičku hraje Ver�
 
 ## Tahák
 
-U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]** až **[N6]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [06-kucharka-tahak.pdf](06-kucharka-tahak.pdf).
+U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo dělá mezi číslovanými body. **[N1]** až **[N4]** jsou návrhy, které Michal ještě neschválil. Verze k tisku na jednu stranu A4: [06-kucharka-tahak.pdf](06-kucharka-tahak.pdf).
 
 **Kam s tahákem:** tahák visí nad sporákem mezi utěrkami. Ke sporáku hráči nesmějí, takže tahák nepřečtou. Kuchařka i kuchtička se na tahák podívají, když jdou zamíchat guláš.
 
@@ -52,7 +52,7 @@ U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo 
 
 *Kuchtička se podívá, jestli mají hráči obrázek i byliny. Hráči otevírají dveře.*
 
-**11. Poslední slova:** [N6] Kuchtička: „Včera to dole zpívalo.“ Kuchařka kuchtičku okřikne: „Cicho!“
+**11. Poslední slova:** Kuchtička: „Kdo jde do sklepa, ten si vždycky zpívá.“ Kuchařka kuchtičku okřikne: „Cicho!“
 
 *Průvodce odvede hráče do sklepa. Kuchařka a kuchtička připraví kuchyni pro další skupinu.*
 
@@ -63,7 +63,7 @@ U číslovaných bodů je vždy napsané, kdo mluví. Kurzíva popisuje, co kdo 
 - Odsazený text říká kuchařka nebo kuchtička nahlas, jméno je vždy na začátku. Karol ani Verča nemusí text umět slovo od slova, důležité je pořadí a smysl.
 - *Kurzíva* popisuje, co kdo dělá.
 - **(podklady)** označuje větu z původních podkladů, **(scénář)** repliku navrženou ve scénáři. Ostatní repliky jsou nové.
-- **[N1]** až **[N8]** jsou neschválené návrhy, [N5] už Michal schválil. Seznam návrhů je na konci i s tím, co hrát místo nich.
+- **[N1]** až **[N8]** jsou neschválené návrhy, kromě [N5] a [N6], o kterých už Michal rozhodl. Seznam návrhů je na konci i s tím, co hrát místo nich.
 - Karol a Verča se v mluvení můžou střídat. Když Karol potřebuje pauzu, řekne kuchtička kteroukoli českou větu kuchařky s dovětkem „říká kuchařka“.
 
 ## Kdo jsou kuchařka a kuchtička
@@ -273,9 +273,9 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 
 ## 9. Odchod
 
-*Hráči otevírají dveře. Kuchtička zapomene, že o tom nemá mluvit [N6]:*
+*Hráči otevírají dveře. Kuchtička to řekne úplně samozřejmě, jako by to na zámku věděl každý:*
 
-> **Kuchtička:** Včera to dole zpívalo. **(scénář)**
+> **Kuchtička:** Kdo jde do sklepa, ten si vždycky zpívá.
 
 *Kuchařka kuchtičku okřikne:*
 
@@ -295,6 +295,7 @@ Kuchařka a kuchtička hráče jen postrčí, vždy jednou větou. Skutečnou n�
 | Co je ve sklepě? | Kuchařka: „Ve sklepě je víno. Víc o sklepě vědět nechci.“ |
 | Kdo je „ona“, co všechno slyší? | Kuchtička: „Komtesa. Komtesa všechno slyší.“ *Kuchtička to řekne moc rychle.* |
 | Na co zemřela vévodkyně? | Kuchařka: „Prý na horečku. Já jsem vévodkyni ten týden vařila vývar a vývar se vracel studený.“ |
+| Proč si máme ve sklepě zpívat? | Kuchtička: „To já nevím. Do sklepa se bez zpívání nechodí.“ |
 | Kdo je komtesa? | Kuchařka: „Komtesa je návštěva. Návštěva, která neodjíždí.“ |
 | Odkud jste? | Kuchařka: „Z Polska. Tam slepice nosí vejce, a ne tohle.“ |
 | Co se vaří? | Kuchtička: „Guláš. Ale ten je až po soudu.“ |
@@ -340,7 +341,6 @@ Kuchařka ani kuchtička z kuchyně neodcházejí ani mezi skupinami. V areálu 
 | [N2] | Škrábání dělá kuchtička vidličkou o dlaždici, takže se nikdo nemusí domlouvat se sklepem. | Škrábání pustí kuchtička z malého reproduktoru u podlahy. |
 | [N3] | Chleba „czerstwy“, který hráči pochopí jako čerstvý. | Kuchařka chleba nepodává. |
 | [N4] | Kuchařce uklouzne polsky, že sirup zabíjí děti. | Kuchařka jen řekne: „O doktorovi v mé kuchyni nemluvte.“ |
-| [N6] | „Včera to dole zpívalo“ jsou poslední slova, než hráči jdou do sklepa. Vévodkyně si tam brouká ukolébavku. | Kuchařka hráčům jen popřeje: „Nezdržujte se tam.“ |
 | [N7] | Recept na odvar je zastrčený v otevřené kuchařské knize na lince, dopis o mléku leží pod platem s vejci. | Papíry leží volně na lince. |
 | [N8] | Kuchařka má v kapse zástěry mateřídoušku a voní po ní. Kdo si pamatuje, co slečna zašeptala („Voníš jako naše kuchařka“), si obě ženy spojí. | Mateřídouška se vynechá, v textu se nic nemění. |
 
