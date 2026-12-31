@@ -135,7 +135,7 @@ Každá skupina potřebuje vlastní sadu, protože se vybraný artefakt u soudu 
 - [ ] Vytištěný deník alchymisty, jeden výtisk navíc
 - [ ] Vytištěný dopis katovi (04-dopis-katovi.pdf)
 - [ ] Vytištěný rozpracovaný protokol (04-protokol.pdf)
-- [ ] Podnos pod kočku, který nepropouští vlhkost a schová pod sebou deník, dopis i protokol **[N]**
+- [ ] Podnos pod kočku, který nepropouští vlhkost a schová pod sebou dopis katovi i protokol, případně i deník (místo pro deník ještě není rozhodnuté)
 - [ ] Miska na vnitřnosti z kočky, jednorázové rukavice pro hráče **[S]** a utěrky
 - [ ] Neprůhledný kotlík nebo hrnec na lektvar a míchátko
 - [ ] Průhledná plastová zkumavka s víčkem a žluté potravinářské barvivo do víčka **[N]**

@@ -42,9 +42,9 @@ Zastávka 4, laboratoř v patře, vpravo na konci chodby. Text jde v pořadí, j
 
 **8. Barva:** [N4] Alchymista zavře zkumavku připraveným víčkem a zatřepe: „Žlutá! Pamatujte si žlutou. Až budete vybírat, vyberte žlutou.“
 
-*[N5] Alchymista odnese podnos s kočkou stranou. Pod podnosem leží deník, dopis katovi a protokol. Alchymista si papírů nevšímá.*
+*Alchymista odnese podnos s kočkou stranou. Pod podnosem leží dopis katovi, protokol a [N5] deník. Alchymista si papírů nevšímá.*
 
-**9. Míchání zády:** [N5] „Dokud se sype písek, nesmím od lektvaru zvednout oči. Na nic nesahejte.“ Alchymista otočí hodiny, otočí se k hráčům zády a píská si.
+**9. Míchání zády:** „Dokud se sype písek, nesmím od lektvaru zvednout oči. Na nic nesahejte.“ Alchymista otočí hodiny, otočí se k hráčům zády a píská si.
 
 *Hráči čtou. Alchymista se neotočí, dokud hráči nedočtou. Když hráči alchymistu obviní: „Kdo čteš a nejsi já, stejně neporozumíš.“ Otázka na vévodkyni: „Vévodkyně zemřela na horečku. Tak to stojí v knihách.“*
 
@@ -218,7 +218,7 @@ Alchymista není zlý se zlým smíchem. Alchymista je nadšený a nechápe, pro
 
 *Tohle je zlom celé scény. Do téhle chvíle se hráči alchymistovi smáli. Teď hráči dostanou čas zjistit, komu pomáhali.*
 
-*[N5] Alchymista zvedne podnos s kočkou a odnese podnos na polici. Na stole pod podnosem leží deník, dopis katovi a rozpracovaný protokol. Alchymista papíry přehlédne.*
+*Alchymista zvedne podnos s kočkou a odnese podnos na polici. Na stole pod podnosem leží dopis katovi, rozpracovaný protokol a [N5] deník. Alchymista papíry přehlédne.*
 
 > Teď to nejdůležitější. Dokud se sype písek, nesmím od lektvaru zvednout oči. Jediná chyba a všechno je ztracené. Na nic mi tu nesahejte.
 
@@ -325,7 +325,7 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 
 - [ ] Tanyny podá Elišce ve dveřích skladu použitou lahvičku a Eliška vrátí lahvičku na polici.
 - [ ] Tanyny srovná nákresy podle čísel, nákres číslo jedna leží navrchu.
-- [ ] Tanyny položí na stůl deník, dopis katovi a protokol a přikryje papíry podnosem.
+- [ ] Tanyny položí na stůl dopis katovi, protokol a [N5] deník a přikryje papíry podnosem.
 - [ ] Tanyny naplní kočku novou náplní, položí kočku na podnos a zkontroluje vlasec.
 - [ ] Tanyny kápne do víčka zkumavky žluté barvivo a připraví čistou zkumavku.
 - [ ] Tanyny dá do kapsy nový svíticí kámen. Každá skupina si kámen odnáší.
@@ -340,6 +340,6 @@ Alchymista z laboratoře neodchází ani mezi skupinami. V areálu jsou vždy dv
 | [N2] | Kočka při pitvě škubne tlapkou, za kterou alchymista táhne vlascem. | Alchymista lekačku vynechá. |
 | [N3] | Alchymista hlasitě volá číslo nákresu a Eliška podle čísla pozná správnou lahvičku. | Eliška musí správnou lahvičku poznat jinak, třeba z popisu hráče u stolu. |
 | [N4] | Žlutá se objeví zatřepáním zkumavky, barvivo je ukryté ve víčku. | Alchymista slovo „žlutá“ jen řekne. |
-| [N5] | Deník, dopis a protokol leží pod podnosem s kočkou. Alchymista papíry odkryje až nakonec a otočí se zády. | Papíry leží volně v laboratoři a hráči je můžou najít kdykoli. |
+| [N5] | Deník leží pod podnosem spolu s dopisem a protokolem. Dopis pod podnosem Michal schválil, místo pro deník ještě není rozhodnuté. | Deník leží jinde a pod podnosem zůstane jen dopis a protokol. |
 | [N9] | Alchymista se hráčům představí: „Jsem zdejší doktor.“ | Alchymista větu vynechá. Že je doktor, vědí hráči od rodičů a od vévody. |
 | [N10] | Na otázku, jestli je alchymista, odpoví narážkou na kámen, který má v kapse. | Alchymista řekne jen: „Já jsem doktor.“ |
