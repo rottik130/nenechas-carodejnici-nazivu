@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: instrukce
 
-Stav k 31. 12. 2026, 16:08
+Stav k 31. 12. 2026, 16:10
 
 Hráči přijíždějí odsoudit služku a cestou zjistí, že dívku proměňuje ten, kdo ji má léčit. Scénář vede herce dvanácti zastávkami: co se děje, co říct, kdy vylekat a jak při tom nikomu neublížit.
 
@@ -64,7 +64,7 @@ V patře jsou zastávky 2 až 5. Všechno se točí kolem jedné chodby se schod
 
 **Jak využít šatny, návrh**
 
-- **Vévodova šatna** je komůrka z podkladů: harampádí a truhla. Truhla stojí hned u průchodu a vévoda má stůl natočený tak, aby na ni viděl. Jen tak pozná, kdy má bouchnout. Harampádí stojí jen u stěn, cesta k truhle a k bedně je volná. Zvonkový vypínač v komoře (rozhodnuto): dokud ho tam hráč drží, svítí UV lampa v komoře a zároveň světlo v šatně. Hráči u vévody musí stát tak, aby si rozsvícení všimli (rozhodnuto). Návrh: vévoda si je zavolá k sobě ke stolu, odkud je průchod do šatny přímo před nimi. Předtím je v šatně tma, v průchodu nic nevisí a svíčky stojí dál od něj. UV lampa je připevněná nad vytaženou zásuvkou s vážkou a vypínač je hned vedle, aby hráč při držení na čísla viděl. V komoře je k židli přivázaná normální dětská panenka, za ní je schovaný reproduktor a při každém stisknutí vypínače se panenka směje (rozhodnuto). Předem to jednou vyzkoušejte.
+- **Vévodova šatna** je komůrka z podkladů: harampádí a truhla. Truhla stojí hned u průchodu a vévoda má stůl natočený tak, aby na ni viděl. Jen tak pozná, kdy má bouchnout. Harampádí stojí jen u stěn, cesta k truhle a k bedně je volná. Zvonkový vypínač v komoře (rozhodnuto): dokud ho tam hráč drží, svítí UV lampa v komoře a zároveň světlo v šatně. Hráči u vévody musí stát tak, aby si rozsvícení všimli (rozhodnuto). Návrh: vévoda si je zavolá k sobě ke stolu, odkud je průchod do šatny přímo před nimi. Předtím je v šatně tma, v průchodu nic nevisí a svíčky stojí dál od něj. UV lampa je připevněná nad vytaženou zásuvkou s vážkou a vypínač je hned vedle, u dveří komory, aby hráč při držení na čísla viděl. V komoře je k židli přivázaná normální dětská panenka, za ní je schovaný reproduktor a při každém stisknutí vypínače se panenka směje (rozhodnuto). Předem to jednou vyzkoušejte.
 - **Domluva přes zeď:** šatna sousedí s komorou, kde je hráč s vážkou. Bedna se svitkem je v šatně (rozhodnuto), takže si hráči můžou čísla říkat přes stěnu. Předem vyzkoušejte, jestli je slyšet. Jinak si je řeknou pootevřenými dveřmi komory.
 - **Šatna dcery** je její úkryt ve tmě. Hráči do ní nechodí a světlo tam nesvítí, takže nevidí, jak je hluboká.
 - **Dveře pokoje dcery** jsou hned vedle průchodu do šatny. Ela proto nikdy nestojí mezi hráči a dveřmi a zkolabuje směrem do šatny.

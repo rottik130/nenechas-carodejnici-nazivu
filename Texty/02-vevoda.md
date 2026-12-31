@@ -26,7 +26,7 @@ U číslovaných bodů mluví vévoda. Kurzíva popisuje, co vévoda a hráči d
 
 *Vévoda se odmlčí a tře si prst, na kterém vévodovi chybí prsten.*
 
-**5. Prsten:** „Prsten mé ženy jsem zamkl v komoře na chodbě. Vy máte klidné oči. Vy tam půjdete za mě. U dveří je knoflík. Držte ho, jinak tam nic neuvidíte.“
+**5. Prsten:** „Prsten mé ženy jsem zamkl v komoře na chodbě. Vy máte klidné oči. Vy tam půjdete za mě.“ O knoflíku vévoda zatím mlčí.
 
 *Vévoda ukáže na kteréhokoli hráče. Když tento hráč nechce, vévoda ukáže na jiného. Hráč odejde do komory.*
 
@@ -34,7 +34,7 @@ U číslovaných bodů mluví vévoda. Kurzíva popisuje, co vévoda a hráči d
 
 *Hráč v komoře stiskne knoflík a v šatně se rozsvítí. Hráči si toho mají všimnout sami. V šatně se svítí, jen dokud hráč v komoře knoflík drží. Hráč v komoře najde čísla na křídlech vážky. Hráči v pokoji najdou podle těch čísel v šatně správný svitek, odnesou svitek ke stolu a z velkých písmen složí slovo. Hráč v komoře pak pustí knoflík a tím slovem otevře hlavolam s prstenem. Vévoda zatím sedí u stolu a přebírá papíry.*
 
-**7. Nápovědy:** Vévoda řekne vždy jen jednu: „V mé šatně se svítí. Já jsem tam svíčku nenechal.“ / ať kolega v komoře drží knoflík / ať se hráči zeptají kolegy v komoře / ať hráči hledají stejné číslo / ať si hráči všimnou velkých písmen / ať hráči najdou předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. V přízemí je někdo, kdo radí těm, kdo zabloudili.“
+**7. Nápovědy:** Vévoda řekne vždy jen jednu. Hráč v komoře neví, co dělat: „U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“ / „V mé šatně se svítí. Já jsem tam svíčku nenechal.“ / ať se hráči zeptají kolegy v komoře / ať hráči hledají stejné číslo / ať si hráči všimnou velkých písmen / ať hráči najdou předmět, do kterého jde slovo napsat. Když to nestačí: „Sejděte do přízemí. V přízemí je někdo, kdo radí těm, kdo zabloudili.“
 
 *Vévoda sleduje šatnu. Hráč sáhne do truhly: vévoda bouchne do stolu, „To bylo její! Ta truhla patřila mé ženě.“ Hráči najdou účet: „Já jsem se doktora neptal.“ Hráči najdou dopis: „To psala má žena.“ Hráč přečte slovo nahlas: „To slovo se v tomhle domě neříká.“*
 
@@ -108,9 +108,9 @@ Vévoda je zlomený, zdvořilý muž, který celou dobu něco tají. Vévoda mlu
 
 *Vévoda vybere kteréhokoli hráče a ukáže na něj. Průvodce Milanovi předem napíše, když někdo do komory nesmí. Když vybraný hráč nechce, vévoda ho nepřemlouvá a ukáže na jiného.*
 
-> Vy máte klidné oči. Vy tam půjdete za mě. U dveří komory je knoflík. Dokud ten knoflík budete držet, lampa vám ukáže, co oko nevidí. Dobře se dívejte.
+> Vy máte klidné oči. Vy tam půjdete za mě. Dobře se tam dívejte.
 
-*Knoflík rozsvítí UV lampu v komoře a zároveň světlo ve vévodově šatně (rozhodnuto). Při každém stisknutí knoflíku se navíc rozesměje dětská panenka přivázaná k židli (rozhodnuto). O světle v šatně ani o panence vévoda hráčům neřekne. Znění věty o knoflíku je návrh.*
+*Knoflík rozsvítí UV lampu v komoře a zároveň světlo ve vévodově šatně (rozhodnuto). Při každém stisknutí knoflíku se navíc rozesměje dětská panenka přivázaná k židli (rozhodnuto). O světle v šatně ani o panence vévoda hráčům neřekne. O knoflíku vévoda řekne, až když se hráči ztratí (rozhodnuto), viz tabulka nápověd.*
 
 *Vybraný hráč odejde do komory. Vévoda si hned zavolá ostatní hráče k sobě ke stolu. Hráči u stolu stojí čelem k průchodu do šatny a v šatně je zatím tma (rozhodnuto, že hráči musí rozsvícení vidět).*
 
@@ -136,7 +136,7 @@ Vévodovy věty hráče jen postrčí. Skutečnou nápovědu dává pro všechny
 | Kde se hráči zasekli | Co vévoda řekne |
 | --- | --- |
 | V šatně se svítí a hráči si toho nevšimli | *Vévoda se zadívá do šatny:* „V mé šatně se svítí. Já jsem tam svíčku nenechal.“ |
-| V šatně je tma | „V šatně bude tma, dokud váš kolega ten knoflík nepodrží.“ |
+| Hráč v komoře knoflík nenašel nebo ho pustil a v šatně je tma | „U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“ **(rozhodnuto)** *Vévoda větu řekne hráči z komory, když se hráč vrátí. Jinak ji řekne ostatním a ti ji hráči v komoře vyřídí.* |
 | Hráči v pokoji nemluví s hráčem v komoře | „Já být na vašem místě, šel bych se vašeho kolegy zeptat, co tam vidí.“ **(podklady)** |
 | Hráči mají čísla a nevědí, co s čísly dělat | „Zkusil bych hledat něco se stejným číslem.“ **(podklady)** |
 | Hráči mají svitek a nevidí ve svitku slovo | „Ten svitek jsem psal já třesoucí se rukou. Některá písmena jsou větší než jiná.“ |

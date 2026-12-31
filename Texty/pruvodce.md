@@ -94,7 +94,7 @@ U každé zastávky je souhrn děje, práce průvodce navíc ke čtyřem věcem 
 
 **Co se tu děje:** Vévoda vypráví o mrtvé ženě a nemocné dceři a přeřekne se, že doktor na zámku už jednou byl. Jeden hráč jde sám do komory. Dokud tam drží vypínač, svítí v komoře UV lampa a u vévody v šatně světlo. Při každém stisknutí se rozesměje dětská panenka přivázaná k židli. Hráč v komoře uvidí vážku s čísly. Ostatní si všimnou, že se v šatně rozsvítilo, podle čísel tam najdou svitek a složí z něj slovo STRIGA. Slovo otevře hlavolam s prstenem. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat.
 
-**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho. O panence průvodce hráči předem nic neřekne. Když hráč vypínač nenajde nebo ho leknutím pustí, průvodce mu ode dveří řekne: „Ten knoflík držte.“ Vypínač smí hráč pustit, až když mají ostatní svitek u stolu. Hlavolam hráč otevírá u pootevřených dveří, kam je vidět z chodby.
+**Průvodce:** Hráče do komory vybírá vévoda. Během scény průvodce stojí na chodbě u komory, aby hráče uvnitř slyšel, a zapamatuje si ho. O panence průvodce hráči předem nic neřekne. Když hráč vypínač nenajde nebo ho leknutím pustí, průvodce nenapovídá a pošle hráče zpátky za vévodou. Vévoda má pro hráče nápovědu: „U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“ Vypínač smí hráč pustit, až když mají ostatní svitek u stolu. Hlavolam hráč otevírá u pootevřených dveří, kam je vidět z chodby.
 
 > **ODCHOD:** Vévoda vrátil prsten hráči z komory a u dveří řekl: **„Ta dívka je pořád moje dcera.“**
 >

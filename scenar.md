@@ -1,6 +1,6 @@
 # Nenecháš čarodějnici naživu: scénář po místnostech
 
-Stav k 31. 12. 2026, 16:08
+Stav k 31. 12. 2026, 16:10
 
 Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru jsou v [instrukcích](instrukce.md).
 
@@ -109,6 +109,8 @@ Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 **V šatně:** v truhle je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 ### Nápověda
+
+Když se hráči ztratí, vévoda napoví: „U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“ (rozhodnuto). Sám od sebe o vypínači předem nemluví.
 
 Skupinu pošlete k herci v přízemí, když nepomohly ani vévodovy věty. První stupeň, **návrh**: „Co mají společného křídla a svitek?“
 

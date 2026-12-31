@@ -97,7 +97,7 @@ Postup je schválený, jen ampulku si Michal vyrobí po svém. Každý druh se d
 - [ ] Da Vinciho hlavolam s heslem STRIGA, uvnitř prsten
 - [ ] Truhla s nechutným obsahem (sliz, vlasy z paruky) a pojistkou víka, do šatny u průchodu
 - [ ] Harampádí do vévodovy šatny, nic ostrého, jen ke stěnám
-- [ ] Světlo do vévodovy šatny a zvonkový vypínač do komory na chodbě, vedle komody. Dokud ho hráč v komoře drží, svítí UV lampa v komoře i světlo v šatně. Zapojení ať udělá elektrikář, nebo použijte bezpečné nízké napětí
+- [ ] Světlo do vévodovy šatny a zvonkový vypínač do komory na chodbě, u dveří a hned vedle komody. Dokud ho hráč v komoře drží, svítí UV lampa v komoře i světlo v šatně. Zapojení ať udělá elektrikář, nebo použijte bezpečné nízké napětí
 - [ ] Účet za alchymistovy nákupy
 - [ ] Dopis od manželky
 - [ ] Vytištěný tahák pro vévodu
