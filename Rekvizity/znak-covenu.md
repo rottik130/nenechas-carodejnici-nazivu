@@ -26,7 +26,7 @@ Soubory PDF tiskněte na 100 %, ne „přizpůsobit stránce“. Velké díly us
 | Dveře na zahradu | plný znak |
 | Vchod do stanu v lese | zjednodušený znak, je čitelnější z dálky |
 | Kůže milenky, vězeňkyně a služky | zjednodušený znak podle šablony |
-| Zlatý přívěsek na krku | plný znak. **Návrh:** nosí ho milenka a čarodějnice z lesa. Služka od covenu odešla, takže přívěsek nemá |
+| Zlatý přívěsek na krku | plný znak. Nosí ho milenka a čarodějnice z lesa. Služka od covenu odešla, takže přívěsek nemá |
 | Nápis na obraze u milenky | zjednodušený znak, stačí obrys měsíce a tři kapky |
 
 ## Jak znak nakreslit na kůži
