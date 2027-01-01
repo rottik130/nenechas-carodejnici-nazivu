@@ -34,7 +34,7 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 **Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců, kresba je [tady](Rekvizity/znak-alchymisty.md).
 
 
-<ins># 1. Manželský pár a brána (Adél, Tonda, Jarda)</ins>
+# <ins> 1. Manželský pár a brána (Adél, Tonda, Jarda)</ins>
 
 ### Co se stane
 1. Adél drží mrtvé dítě a pláče. Tonda ji utěšuje a prosí hráče o spravedlnost, protože vévoda je odmítá přijmout.
