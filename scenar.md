@@ -8,15 +8,21 @@ Pravidla, plánky, pohyb skupin, nápovědy a další poznámky pro celou hru js
 
 Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořadí.
 
-1. Coven chce panství. Matka milenky, mocná čarodějnice, učí dceru, že vévoda je slabý muž. **Návrh:** matka je přímo čarodějnice z temného lesa, takže hráči na konci potkají autorku dopisů z obýváku.
-2. **Návrh:** coven dá alchymistovi návod na kletbu a on za to dostane lidi na pokusy. Coven získá vévodu bez manželky a bez dědičky.
-3. Vévodkyně onemocní. **Schváleno:** vévoda si k ní alchymistu pozve poprvé. Ten jí každou noc podává lektvar, po kterém ztrácí vůli, jak píše ve svém dopise.
+1. Coven chce panství. Matka milenky, mocná čarodějnice, učí dceru, že vévoda je slabý muž. **Návrh:** Matka je přímo čarodějnice z Temného lesa, takže hráči na konci potkají autorku dopisů z místnosti s milenkou.
+2. **Návrh:** Coven dá alchymistovi návod na kletbu a on za to dostane lidi na pokusy. Coven získá vévodu bez manželky a bez dědičky. ***AR. jiný návrh - co kdyby coven nevěděl, jak přeměny udělat, zato alchymista ano. Dají se dohromady a vytvoří tak happy trojku family a coven i alchymista dostanou své - ony panství, on neomezené možnosti při pokusech (je tu možnost, že alchymista od nich dostává né běžně sehnatelné suroviny)*** 
+3. **Schváleno:** Vévodkyně onemocní. Vévoda si k ní alchymistu pozve poprvé. Ten jí každou noc podává lektvar, po kterém ztrácí vůli, jak píše ve svém dopise.
 4. Vévodkyně se promění ve strigu a zakousne svou komornou, dnešní přízrak. Vévoda ji zavře do sklepa a všem řekne, že zemřela.
 5. Služka, která od covenu odešla, chce vévodkyni pustit ven. Vévoda jí v tom zabrání.
-6. Onemocní dcera a lékaři nepomohou. **Schváleno:** vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
-7. Služka chodí každou noc tajně za dcerou a nosí jí bylinkový odvar, který proměnu zpomaluje. **Schváleno:** odvar vařila kuchařka podle instrukcí služky.
-8. Ve vsi zemře dítě a rodiče vidí u okna služku. **Schváleno:** dítě zabil sirup, který rodičům poslal alchymista. **Návrh:** služka to zjistila a přišla pozdě.
-9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí. Od zatčení služky dcera odvar nedostává.
+>[!IMPORTANT]
+> Proč chce proboha služka-vážka pustit ven strigu?? Je normální??
+6.**Schváleno:** Onemocní dcera a lékaři nedokáží pomoct. Vévoda si alchymistu pozve podruhé, protože tu nemoc už viděl, a před hráči to zatají.
+> [!IMPORTANT]
+> Proč si vévoda pozval na panství toho samého alchymistu-doktora, když se žena po jeho "léčení" proměnila ve strigu?
+7. **Schváleno:** Služka chodí každou noc tajně za dcerou a nosí jí bylinkový odvar, který proměnu zpomaluje. ***AR. Proč tu proměnu odvar rovnou nepřeruší?*** Odvar vařila kuchařka podle instrukcí služky.
+8. **Schváleno:** Ve vsi zemře dítě a rodiče vidí u okna služku. Dítě zabil sirup, který rodičům poslal alchymista (jde o jeho další pokus, ten ale nevyšel - viz. alchymistův deník). **Návrh:** služka to zjistila a přišla pozdě.
+9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí. Od zatčení služky dcera odvar nedostává a na dceři se to začíná projevovat.
+> [!IMPORTANT]
+> u čeho vévada služku přistihnul, u kouzlení, u malování ochranného znaku anebo při podávání léčivého byliného odvaru?
 10. Přijíždějí hráči.
 
 **Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
@@ -323,7 +329,7 @@ Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zá
 6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu. V dopise stojí (schváleno): „Služka nám překáží. Získala si důvěru dívky. Nesmíš jí to dovolit.“
 
 >[!CAUTION]
->Nutné - vytvoření dopisů mezi milenkou a čarodejnictví z Temného lesa
+>**Nutné - vytvoření dopisů mezi milenkou a čarodejnictví z Temného lesa**
 
 ### Instrukce pro herce
 
