@@ -33,17 +33,17 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 
 **Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců, kresba je [tady](Rekvizity/znak-alchymisty.md).
 
-## 1. Manželský pár a brána (Adél, Tonda, Jarda)
+
+<ins># 1. Manželský pár a brána (Adél, Tonda, Jarda)</ins>
 
 ### Co se stane
-
-Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim rodičů bude líto, tím lépe zafunguje zvrat.
-
 1. Adél drží mrtvé dítě a pláče. Tonda ji utěšuje a prosí hráče o spravedlnost, protože vévoda je odmítá přijmout.
 2. Ukážou kresbu služky a černé kočičí chlupy z parapetu.
 3. **Schváleno:** Tonda mimochodem zmíní sirup od doktora a ukáže prázdnou lahvičku s doktorovým znakem, kterou mají v dečce. Hráči tomu teď nemají přikládat váhu, vrátí se jim to v laboratoři.
-4. Hráči hledají mezi kříži ten s vážkou. Schváleno: kříže visí na zdi a nechali je tu ti, které vévoda odmítl. Na ostatních jsou obrázky bez křídel, třeba ryba, had a klas.
+4. **Schváleno:** Hráči hledají mezi kříži ten s vážkou. Kříže visí na zdi a nechali je tu ti, které vévoda odmítl. Na ostatních jsou obrázky bez křídel, třeba ryba, had a klas.
 5. Za dveřmi je v kleci vesničan a bez správného kříže je dál nepustí.
+
+Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim rodičů bude líto, tím lépe zafunguje zvrat.
 
 ### Instrukce pro herce
 
@@ -78,7 +78,7 @@ Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči p�
 3. „Hledejte kříž, který má křídla.“
 4. „Vážku, bratře. Hledejte kříž s vážkou.“
 
-## 2. Vévoda Perington (Milan)
+# 2. Vévoda Perington (Milan)
 
 ### Co se stane
 
@@ -120,7 +120,7 @@ Když se hráči ztratí, vévoda napoví: „U dveří je knoflík. Držte ho, 
 
 Skupinu pošlete k herci v přízemí, když nepomohly ani vévodovy věty. První stupeň, **návrh**: „Co mají společného křídla a svitek?“
 
-## 3. Dcera (Ela)
+# 3. Dcera (Ela)
 
 ### Co se stane
 
@@ -158,7 +158,7 @@ První dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji p
 
 Skupinu pošlete k herci v přízemí, když hráče nenapadne odsunout postel, i když jim to Ela naznačila. První stupeň, **návrh**: „Co je pod postelí?“
 
-## 4. Alchymista (Tanyny)
+# 4. Alchymista (Tanyny)
 
 ### Co se stane
 
@@ -198,7 +198,7 @@ Skupinu pošlete k herci v přízemí, když hodiny doběhly podruhé. První st
 
 Než skupina odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
-## 5. Přízrak ve skladu (Eliška)
+# 5. Přízrak ve skladu (Eliška)
 
 ### Co se stane
 
@@ -237,7 +237,7 @@ Přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví 
 
 Nápověda je společná se zastávkou 4 a dává ji jen herec v přízemí. Hráč se pro ni vrací do laboratoře ke kolegovi. Správnou lahvičku pozná podle kolegova popisu, a když přinese špatnou, alchymista ho pošle zpátky.
 
-## 6. Kuchyně (Karol, Verča)
+# 6. Kuchyně (Karol, Verča)
 
 ### Co se stane
 
@@ -272,7 +272,7 @@ Jen malá. Když se kuchařka v řeči dostane ke sklepu, sama se zarazí a ztic
 
 Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vejce (z podkladů). První stupeň, **návrh**: „Jakou barvu vám dal doktor?“
 
-## 7. Šlechtična ve sklepě (maminka Elišky)
+# 7. Šlechtična ve sklepě (maminka Elišky)
 
 ### Co se stane
 
@@ -315,7 +315,7 @@ Hráči jdou za škrábáním až k bedně. Jakmile u ní stojí, striga přesta
 
 Skupinu pošlete k herci v přízemí, když neuhodne hádanku. Striga jí mezitím rozhází kostičky (z podkladů). Text nápovědy se doplní, až bude hádanka.
 
-## 8. Milenka (Bára)
+# 8. Milenka (Bára)
 
 ### Co se stane
 
@@ -362,7 +362,7 @@ Zrcadlo. Milenka kreslí znak zády k hráčům a její odraz se na ně dívá. 
 
 Skupinu pošlete k herci v přízemí, když hráči nevědí, co je v hádance. První stupeň, **návrh**: „Co je na obraze i v pokoji?“
 
-## 9. Mučírna (Standa, Danča)
+# 9. Mučírna (Standa, Danča)
 
 ### Co se stane
 
@@ -410,7 +410,7 @@ Chybějící efekt může být ticho. Kat přiloží cejch, zasyčí to a věze�
 
 Skupinu pošlete k herci v přízemí, když se hráči ptají pořád jen na služku. První stupeň, **schváleno**: „Na koho jste se jí ještě nezeptali?“
 
-## 10. Bláznivý vesničan (Jarda)
+# 10. Bláznivý vesničan (Jarda)
 
 ### Co se stane
 
@@ -443,7 +443,7 @@ Nic nového. Druhé setkání je děsivější, když je vesničan klidný, sed�
 
 Hráči tu neplní žádný úkol. **Schváleno:** kdo se v jeho řečech ztratí, dostane od průvodce větu „Dívejte se mu na ruce.“
 
-## 11. Temný les (Dana)
+# 11. Temný les (Dana)
 
 ### Co se stane
 
@@ -494,7 +494,7 @@ Jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem
 
 Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá přes Messenger. První stupeň, **schváleno**: „Co mají seznam a panenky společného?“
 
-## 12. Soud (Michal, Anička, pohunci, lynčující dav)
+# 12. Soud (Michal, Anička, pohunci, lynčující dav)
 
 ### Co se stane
 
