@@ -25,13 +25,12 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 > U čeho vévoda služku přistihnul? U kouzlení, u malování ochranného znaku anebo při podávání léčivého byliného odvaru?
 10. Přijíždějí hráči.
 
-**Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
 
-**Vážka je osobní znak služky (rozhodnuto).** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Pod postelí dcery slouží jako ochranný znak (rozhodnuto). **Návrh:** kde je vážka, tam služka pomáhala. Dceru chrání svým vlastním znakem, a když služka zemře, ochrana padne. Hráči to pochopí až u soudu, když vážku uvidí na obviněné.
-
-**Alchymista se vydává za doktora (rozhodnuto).** Všichni, kdo pravdu neznají, mu říkají doktor a on sám slovo „alchymista“ nikdy neřekne. Pravdu zná coven, který ho tak jmenuje v útržku zprávy v lese. Hráči si oba spojí z písemností a podle znaku.
-
-**Znak alchymisty je kámen (rozhodnuto).** Odkazuje na kámen mudrců, kresba je [tady](Rekvizity/znak-alchymisty.md).
+**Schválené věci:**
+**Znak covenu je lunice.** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
+**Vážka je osobní znak služky.** V podkladech je vážka na kříži, v UV kresbě, na lžičce, na jedné ampulce i na služce samotné. Pod postelí dcery slouží jako ochranný znak (rozhodnuto). **Návrh:** Kde je vážka, tam služka pomáhala. Dceru chrání svým vlastním znakem, a když bude odsouzena za čarodějnictví, ochrana padne. Hráči to pochopí až u soudu, když vážku uvidí na obviněné.
+**Alchymista se vydává za doktora.** Všichni, kdo pravdu neznají, mu říkají doktor a on sám slovo „alchymista“ nikdy neřekne. Pravdu zná jen coven, který ho tak jmenuje v útržku zprávy v lese. Hráči si oba spojí z písemností a podle znaku.
+**Znak alchymisty je kámen.** Odkazuje na kámen mudrců, kresba je [tady](Rekvizity/znak-alchymisty.md).
 
 
 # <ins> 1. Manželský pár a brána (Adél, Tonda, Jarda)</ins>
