@@ -22,7 +22,7 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 8. **Schváleno:** Ve vsi zemře dítě a rodiče vidí u okna služku. Dítě zabil sirup, který rodičům poslal alchymista (jde o jeho další pokus, ten ale nevyšel - viz. alchymistův deník). **Návrh:** služka to zjistila a přišla pozdě.
 9. Vévoda přistihne služku u dcery a obviní ji z čarodějnictví. Alchymistovi i covenu se to hodí. Od zatčení služky dcera odvar nedostává a na dceři se to začíná projevovat.
 > [!IMPORTANT]
-> u čeho vévada služku přistihnul, u kouzlení, u malování ochranného znaku anebo při podávání léčivého byliného odvaru?
+> U čeho vévoda služku přistihnul? U kouzlení, u malování ochranného znaku anebo při podávání léčivého byliného odvaru?
 10. Přijíždějí hráči.
 
 **Znak covenu je lunice (rozhodnuto).** Je to měsíc rohy dolů se sedmi vypuklinami a třemi kapkami.
