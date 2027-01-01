@@ -40,10 +40,10 @@ Tohle znají jen herci. Kdo se ztratí v improvizaci, vrátí se k tomuto pořad
 1. Adél drží mrtvé dítě a pláče. Tonda ji utěšuje a prosí hráče o spravedlnost, protože vévoda je odmítá přijmout.
 2. Ukážou kresbu služky a černé kočičí chlupy z parapetu.
 3. **Schváleno:** Tonda mimochodem zmíní sirup od doktora a ukáže prázdnou lahvičku s doktorovým znakem, kterou mají v dečce. Hráči tomu teď nemají přikládat váhu, vrátí se jim to v laboratoři.
-4. **Schváleno:** Hráči hledají mezi kříži ten s vážkou. Kříže visí na zdi a nechali je tu ti, které vévoda odmítl. Na ostatních jsou obrázky bez křídel, třeba ryba, had a klas.
+4. **Schváleno:** Hráči hledají mezi kříži ten s vážkou. Kříže visí na zdi a nechali je tu ti, které vévoda odmítl. Na ostatních jsou obrázky bez křídel, třeba ryba, had a klas. ***AR. K čemu je ten správný kříž??***
 5. Za dveřmi je v kleci vesničan a bez správného kříže je dál nepustí.
 
-Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim rodičů bude líto, tím lépe zafunguje zvrat.
+<ins>Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim rodičů bude líto, tím lépe zafunguje zvrat.</ins>
 
 ### Instrukce pro herce
 
@@ -54,46 +54,42 @@ Hráči odcházejí přesvědčeni, že čarodějnice je služka. Čím víc jim
 **Bezpečí:** klec stojí pevně, mříž slouží jako dveře a není zamčená. Zavírání mříže je vyřešené (rozhodnuto). Jarda ji musí zevnitř kdykoli sám otevřít. Uvnitř má podložku a vodu. Dítě je panenka v dečce a obličej není vidět.
 
 ### Repliky
-
 **Adél a Tonda:** repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/01-manzele.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/01-manzele-tahak.pdf).
-
 **Vesničan, návrh**
-
 - U špatného kříže: „Tenhle nosí každej! Já chci ten, co má křídla!“
 
 ### Atmosféra
-
 Jedna lucerna, vítr z reproduktoru, tichá ukolébavka, kterou si Adél brouká (schváleno). Stejnou melodii si píská alchymista a hráči ji uslyší i ve sklepě, takže se na ní herci musí domluvit.
 
 ### Lekačka
-
 Vesničan mlčí schoulený pod dekou a vypadá jako hromada hadrů. Když se hráči přiblíží na dva metry, vrhne se na mříž.
 
 ### Nápověda
-
 Tady napovídají jen Adél a Tonda, protože k herci v přízemí se hráči přes klec nedostanou. Stupně podle jejich textu:
-
 1. „Podívejte se na ty kříže zblízka. Každý je jiný.“
 2. „Jeden kříž jako by chtěl uletět.“
 3. „Hledejte kříž, který má křídla.“
 4. „Vážku, bratře. Hledejte kříž s vážkou.“
 
-# 2. Vévoda Perington (Milan)
+
+# <ins>2. Vévoda Perington (Milan)</ins>
 
 ### Co se stane
 
-Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.
+<ins>Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zároveň mu přestat věřit.</ins>
 
-1. Přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři.
+1. Vévoda přivítá hráče, chvíli zdvořile mluví a pak se rozpovídá o mrtvé ženě a umírající dceři. ***AR. I o lékaři?***
 2. Zasteskne se mu po prstenu a kteréhokoli hráče pošle do komory na chodbě. Ostatní si vévoda zavolá k sobě ke stolu, odkud je vidět do tmavé šatny.
-3. V komoře je zvonkový vypínač. Dokud ho hráč drží, svítí v komoře UV lampa a u vévody v šatně světlo (rozhodnuto). Při každém stisknutí se navíc rozesměje dětská panenka přivázaná k židli (rozhodnuto). Hráč v komoře uvidí v komodě vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
-4. Hráči u vévody stojí tak, aby si všimli, že se v šatně rozsvítilo (rozhodnuto). Jdou tam a hledají bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu a velká písmena v textu dají slovo STRIGA. Teprve teď smí hráč v komoře vypínač pustit.
-5. Slovo otevře hlavolam v komodě a v něm je prsten. Po puštění vypínače obě světla zhasnou, hráč si proto s hlavolamem stoupne k pootevřeným dveřím do chodby (návrh).
-6. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
-7. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat. Hráči u něj najdou účet za nákupy a dopis od manželky.
+3. **Schváleno:** V komoře na chodbě je zvonkový vypínač. Dokud ho hráč drží, svítí v komoře UV lampa a u vévody v šatně světlo. Při každém stisknutí se navíc rozesměje dětská panenka přivázaná k židli.***AR. Co kdyby panenka měla více zvuků, co by měnila?*** Hráč v komoře uvidí v komodě ***AR. komodě anebo na stole/na zdi?*** vážku se čtyřmi čísly v křídlech a zavolá je ostatním.
+5. **Schváleno:** Hráči u vévody stojí tak, aby si všimli, že se v šatně rozsvítilo. ***AR. Když jim to nedocvakne, ať na to upozorní vévoda "Konečně v komoře vyměnili žárovku".*** Jdou tam a hledají bednu se svitkem, na kterém jsou stejná čísla. Svitek si odnesou ke stolu. Hráč z komory na chodbě se může mezitím vrátit zpět ke své skupině. Velká písmena v textu dají slovo STRIGA.
+> [!CAUTION]
+> Co je ve svitku napsáno? ***AR. Návrh: Co kdyby svitek byl v "latině" a po vzoru starých, ručně psaných knih, byla velká písmena na začátku vět tím hledaným vodítkem. Může to být i text přímo o strigách ve starém písmu.***
+6. Hráči u něj najdou účet za nákupy a dopis od manželky.
+7. **Návrh:** Slovo otevře hlavolam v komodě a v něm je prsten. Po puštění vypínače obě světla zhasnou, hráč si proto s hlavolamem stoupne k pootevřeným dveřím do chodby. _ _Hlavolam je na písmena, né na čísla z křídel vážky_ _
+8. **Návrh:** když hráči přinesou prsten, vévoda je pošle za dcerou se slovy: „Slovo, které se v tomhle domě neříká, otevírá i dveře mé dcery.“ Kód k jejímu pokoji je STRIGA. Čísla z vážky slouží jen k nalezení správného svitku.
+9. Vévoda prsten vrátí hráči z komory, protože se na něj nemůže dívat
 
 ### Instrukce pro herce
-
 - Milan se řídí svým textem a tahákem.
 - Vévoda mluví pomalu a zdvořile. Truhlu v šatně celou dobu sleduje od stolu.
 - Skutečnou nápovědu nedává, hráče jen postrčí větou z textu.
@@ -101,41 +97,38 @@ Vévoda je zlomený, zdvořilý a něco tají. Hráči ho mají litovat a zárov
 **Bezpečí:** UV lampa je připevněná a míří jen do zásuvky komody, ne do očí. Truhla má pojistku víka, aby nespadlo na ruce. V truhle, v šatně ani v komoře nesmí být nic ostrého. Světlo v šatně může kdykoli zhasnout, proto je cesta od průchodu k truhle a k bedně volná a harampádí stojí jen u stěn.
 
 ### Repliky
-
 Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/02-vevoda.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/02-vevoda-tahak.pdf).
 
 ### Atmosféra
-
 Svíčky na dálkové ovládání zhasínají po jedné, kdykoli vévoda zalže.
 
 ### Lekačka
-
 **V komoře (rozhodnuto):** hráč je sám, stiskne vypínač a dětská panenka přivázaná k židli se rozesměje. Směje se při každém stisknutí. Reproduktor je schovaný za ní. **Návrh:** smích je krátký, asi tři vteřiny. Kdo se lekne a vypínač pustí, zhasne sobě i ostatním a musí ho stisknout podruhé, i když už ví, co přijde.
-
 **V šatně:** v truhle je mokrý sliz s vlasy z paruky, na který se musí sáhnout (schváleno). Truhla stojí u průchodu, aby na ni vévoda od stolu viděl. Když je v šatně zrovna tma, vévoda pozná truhlu podle vrznutí víka. Ve chvíli, kdy tam má hráč ruku, bouchne vévoda pěstí do stolu: „To bylo její!“ Tenhle výbuch je schválený.
 
 ### Nápověda
-
 Když se hráči ztratí, vévoda napoví: „U dveří je knoflík. Držte ho, jinak vaši bratři v šatně neuvidí.“ (rozhodnuto). Sám od sebe o vypínači předem nemluví.
 
 Skupinu pošlete k herci v přízemí, když nepomohly ani vévodovy věty. První stupeň, **návrh**: „Co mají společného křídla a svitek?“
 
-# 3. Dcera (Ela)
+
+# <ins>3. Dcera (Ela)</ins>
 
 ### Co se stane
 
 První velký strach večera. Hráči mají odejít s pocitem, že dívka je oběť, i když se jí bojí.
 
 1. Dcera leží v posteli, vnímá je a mluví normálně. Za kotník je přivázaná provazem.
-2. Upadne do transu a šeptá. Schváleno: třikrát pomalu přejede nehty po rámu postele.
-3. Světla zhasnou a nastane úplné ticho. **Na podlaze pod postelí je svíticí znak vážky (rozhodnuto).** Ve tmě září a vypadá jako namalovaný štětcem. Je to ochranný znak. Schváleno: světlo ovládá Ela sama ovladačem v dlani.
-4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici.
-5. Hráči odsunou postel a obkreslují vážku z podlahy. Za tmy se dcera blíží, za světla uskočí.
+2. **Schváleno:** Upadne do transu a šeptá. Třikrát pomalu přejede nehty po rámu postele. ***AR. Neříkejte tomu trans, mění se, jen né zatím fyzicky. Probudil se v ní dravec.***
+3. **Schváleno:** Světla zhasnou a nastane úplné ticho. Na podlaze pod postelí je svíticí znak vážky. Ve tmě září a vypadá jako namalovaný štětcem. Je to ochranný znak. _ _Světlo ovládá Ela sama ovladačem v dlani._ _
+4. Po rozsvícení je dcera jinde a její končetiny nejsou ve správné pozici. **AR. Návrh: může být na všech čtyřech, přikrčená, různě zprohýbaná.**
+5. Hráči najdou pod postelí ochranný znak a obkreslují vážku z podlahy do svého deníku. Za tmy se dcera blíží, za světla uskočí.
 6. **Schváleno:** při posledním zhasnutí provaz praskne. Po rozsvícení je dcera kousek od nich, ale jen řekne: „Pomozte mi.“ Teprve pak zkolabuje. Přetrhnout se má jen jednou a jako závěr scény.
 7. Podle seznamu přísad odnesou ampulku s krví pro laboratoř. Je na ní vážka, ne znak alchymisty (rozhodnuto). Na stole je lékařský záznam se znakem alchymisty.
+> [!IMPORTANT]
+> Kde vzali seznam přísad, proč by měli brát ampulku s krví?
 
 ### Instrukce pro herce
-
 - Ela se řídí svým textem a tahákem.
 - Ela ovládá světlo sama a u posledního zhasnutí nechá provaz povolit jen jednou, jako závěr scény.
 - Ela se hráčů nedotýká a nestojí mezi nimi a dveřmi.
@@ -143,22 +136,19 @@ První velký strach večera. Hráči mají odejít s pocitem, že dívka je ob�
 **Bezpečí:** provaz je na suchý zip a povolí tahem. Postel má pod nohama filc a odsouvají ji dva hráči za světla, zatímco Ela stojí stranou. Postel stojí u příčky blízko průchodu, provaz je jen tak dlouhý, aby Ela došla do šatny, a leží u příčky, kam hráči nechodí. Když je přivázaný k noze postele, potřebuje rezervu na její odsunutí. Svíticí vážka se pod postelí sama nenabije, před každou skupinou ji Ela nasvítí. Podlaha mezi postelí a šatnou je prázdná. Tma trvá nejvýš osm sekund a Ela se nikdy nepřiblíží víc než na metr. Ampulky jsou plastové s barvenou vodou.
 
 ### Repliky
-
 Repliky jsou v [textu pro herce](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/03-dcera.md) a na [taháku k tisku](https://github.com/rottik130/nenechas-carodejnici-nazivu/blob/main/Texty/03-dcera-tahak.pdf).
 
 ### Atmosféra
-
 Zatuchlá místnost, zakryté zrcadlo a pomalé kapání. V každé tmě o něco zesílí dech z reproduktoru pod postelí.
 
 ### Lekačka
-
 První dvě zhasnutí jsou prázdná a dcera se vůbec nepohne. Třetí už ji přemístí. Čekání udělá víc než samotný pohyb. Obojí je schválené: po třetím zhasnutí je postel prázdná, provaz vede za příčku do šatny a teprve po chvíli se odtamtud ozve dech. Ela stojí v průchodu.
 
 ### Nápověda
-
 Skupinu pošlete k herci v přízemí, když hráče nenapadne odsunout postel, i když jim to Ela naznačila. První stupeň, **návrh**: „Co je pod postelí?“
 
-# 4. Alchymista (Tanyny)
+
+# <ins>4. Alchymista (Tanyny)</ins>
 
 ### Co se stane
 
@@ -198,7 +188,7 @@ Skupinu pošlete k herci v přízemí, když hodiny doběhly podruhé. První st
 
 Než skupina odejde pro nápovědu, alchymista zastaví sypací hodiny.
 
-# 5. Přízrak ve skladu (Eliška)
+# <ins>5. Přízrak ve skladu (Eliška)</ins>
 
 ### Co se stane
 
@@ -237,7 +227,7 @@ Přízrak napodobí hlas kolegy ode dveří: „Tak máš to?“ Hráč odpoví 
 
 Nápověda je společná se zastávkou 4 a dává ji jen herec v přízemí. Hráč se pro ni vrací do laboratoře ke kolegovi. Správnou lahvičku pozná podle kolegova popisu, a když přinese špatnou, alchymista ho pošle zpátky.
 
-# 6. Kuchyně (Karol, Verča)
+# <ins>6. Kuchyně (Karol, Verča)</ins>
 
 ### Co se stane
 
@@ -272,7 +262,7 @@ Jen malá. Když se kuchařka v řeči dostane ke sklepu, sama se zarazí a ztic
 
 Skupinu pošlete k herci v přízemí, když hráči rozklepli dvě špatná vejce (z podkladů). První stupeň, **návrh**: „Jakou barvu vám dal doktor?“
 
-# 7. Šlechtična ve sklepě (maminka Elišky)
+# <ins>7. Šlechtična ve sklepě (maminka Elišky)</ins>
 
 ### Co se stane
 
@@ -315,7 +305,7 @@ Hráči jdou za škrábáním až k bedně. Jakmile u ní stojí, striga přesta
 
 Skupinu pošlete k herci v přízemí, když neuhodne hádanku. Striga jí mezitím rozhází kostičky (z podkladů). Text nápovědy se doplní, až bude hádanka.
 
-# 8. Milenka (Bára)
+# <ins>8. Milenka (Bára)</ins>
 
 ### Co se stane
 
@@ -362,7 +352,7 @@ Zrcadlo. Milenka kreslí znak zády k hráčům a její odraz se na ně dívá. 
 
 Skupinu pošlete k herci v přízemí, když hráči nevědí, co je v hádance. První stupeň, **návrh**: „Co je na obraze i v pokoji?“
 
-# 9. Mučírna (Standa, Danča)
+# <ins>9. Mučírna (Standa, Danča)</ins>
 
 ### Co se stane
 
@@ -410,7 +400,7 @@ Chybějící efekt může být ticho. Kat přiloží cejch, zasyčí to a věze�
 
 Skupinu pošlete k herci v přízemí, když se hráči ptají pořád jen na služku. První stupeň, **schváleno**: „Na koho jste se jí ještě nezeptali?“
 
-# 10. Bláznivý vesničan (Jarda)
+# <ins>10. Bláznivý vesničan (Jarda)</ins>
 
 ### Co se stane
 
@@ -443,7 +433,7 @@ Nic nového. Druhé setkání je děsivější, když je vesničan klidný, sed�
 
 Hráči tu neplní žádný úkol. **Schváleno:** kdo se v jeho řečech ztratí, dostane od průvodce větu „Dívejte se mu na ruce.“
 
-# 11. Temný les (Dana)
+# <ins>11. Temný les (Dana)</ins>
 
 ### Co se stane
 
@@ -494,7 +484,7 @@ Jedna z umělých rukou v tunelu je živá a pohne se až za posledním hráčem
 
 Z lesa se hráči k herci v přízemí nevracejí. Průvodce se ho zeptá přes Messenger. První stupeň, **schváleno**: „Co mají seznam a panenky společného?“
 
-# 12. Soud (Michal, Anička, pohunci, lynčující dav)
+# <ins>12. Soud (Michal, Anička, pohunci, lynčující dav)</ins>
 
 ### Co se stane
 
