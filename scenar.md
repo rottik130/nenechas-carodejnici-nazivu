@@ -321,7 +321,9 @@ Začíná jako komedie a končí jako rituál. Hráči zjistí, že coven na zá
 4. Na obraze termokamera ukáže nápis: „Podle (lunice) poznáš čarodějnici.“ Místo slova v závorce je nakreslená lunice, znak covenu. Milenka má lunici na sobě.
 5. Když se zeptají „Ty jsi čarodějnice?“, světla potemní. Mluví cizím jazykem, kreslí prstem na zrcadlo a její obličej se změní.
 6. Se smíchem je vyprovodí. Odnesou si mašli. K nalezení je dopis od matky a seznam covenu. V dopise stojí (schváleno): „Služka nám překáží. Získala si důvěru dívky. Nesmíš jí to dovolit.“
-[!CAUTION] Nutné - vytvoření dopisů mezi milenkou a čarodejnictví z Temného lesa
+
+[!CAUTION]
+Nutné - vytvoření dopisů mezi milenkou a čarodejnictví z Temného lesa
 
 ### Instrukce pro herce
 
